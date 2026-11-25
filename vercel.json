@@ -73,6 +73,11 @@
       "source": "/CAVA%20Vino.dc.html",
       "destination": "/industria-del-vino",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20El%20Patron.dc.html",
+      "destination": "/el-patron-del-sushi",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -99,6 +104,10 @@
     {
       "source": "/industria-del-vino",
       "destination": "/CAVA%20Vino.dc.html"
+    },
+    {
+      "source": "/el-patron-del-sushi",
+      "destination": "/CAVA%20El%20Patron.dc.html"
     }
   ]
 }

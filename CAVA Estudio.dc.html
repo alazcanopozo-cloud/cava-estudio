@@ -389,7 +389,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="reveal {{ revealClsCasosEstudio }}" style="{{ revealCasosEstudio }}">
       <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">CASOS DE ESTUDIO</div>
       <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">Distintas industrias. La misma forma de construir marca.</h2>
-      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">Profundiza en cómo llevamos tres marcas desde el desafío inicial hasta un sistema de identidad aplicado en cada punto de contacto.</p>
+      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">Profundiza en cómo llevamos cada marca desde el desafío inicial hasta un sistema aplicado en cada punto de contacto.</p>
       <div class="services-grid">
         <sc-for list="{{ caseStudies }}" as="cs" hint-placeholder-count="4">
           <a href="{{ cs.href }}" style="display:block; text-decoration:none; color:inherit;">
@@ -952,7 +952,8 @@ class Component extends DCLogic {
         { id: 'case-industria-vino', img: 'assets/case-industria-vino.webp', name: 'CAVA x Industria del Vino', desc: 'Branding, packaging y proyectos OEM para viñas y mercados internacionales.', href: '/industria-del-vino' },
         { id: 'case-smile-move', img: 'assets/case-smile-move.jpg', name: 'Smile & Move', desc: 'Rebranding y branding espacial para una clínica de odontología y kinesiología.', href: '/smileandmove' },
         { id: 'case-orgullo-cruzado', img: 'assets/case-orgullo-cruzado.jpg', name: 'Orgullo Cruzado', desc: 'Branding, packaging y e-commerce para una colección de vinos.', href: '/orgullo-cruzado' },
-        { id: 'case-agro', img: 'assets/case-agro.jpg', name: 'CAVA x Agro', desc: 'Estrategia, diseño y soporte creativo continuo para la industria agro.', href: '/agro' }
+        { id: 'case-agro', img: 'assets/case-agro.jpg', name: 'CAVA x Agro', desc: 'Estrategia, diseño y soporte creativo continuo para la industria agro.', href: '/agro' },
+        { id: 'case-el-patron', img: 'assets/case-el-patron.jpg', name: 'El Patrón del Sushi', desc: 'Gestión 360 de marca, canales y comunidad para 30 sucursales.', href: '/el-patron-del-sushi' }
       ],
       method: [
         { key: 'proceso-0', n: '01', title: 'Pensar', desc: 'Antes de diseñar, entendemos el contexto, el negocio, los públicos y los desafíos que hay que resolver.', panelStyle: panelStyle('proceso-0'), arrowStyle: arrowStyle('proceso-0') },
