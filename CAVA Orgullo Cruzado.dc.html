@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
 <script src="./support.js"></script>
 <script src="./image-slot.js"></script>
 <script>
@@ -180,33 +181,47 @@
   <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
     <a href="/" style="display:block; line-height:0;"><img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;"></a>
     <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">INICIO</a>
-      <a href="#capitulo-01" onClick="{{ navToHistoria }}" style="text-decoration:none;" style-hover="color:var(--text);">HISTORIA</a>
-      <a href="#coleccion" onClick="{{ navToColeccion }}" style="text-decoration:none;" style-hover="color:var(--text);">COLECCIÓN</a>
+      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
+      <a href="#capitulo-01" onClick="{{ navToHistoria }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navStory }}</a>
+      <a href="#coleccion" onClick="{{ navToColeccion }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navCollection }}</a>
       <a href="#digital" onClick="{{ navToDigital }}" style="text-decoration:none;" style-hover="color:var(--text);">DIGITAL</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
-    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="Abrir menú" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
   </nav>
   <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
     <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">INICIO</a>
-      <a href="#capitulo-01" onClick="{{ navToHistoria }}" style="text-decoration:none;" style-hover="color:var(--text);">HISTORIA</a>
-      <a href="#coleccion" onClick="{{ navToColeccion }}" style="text-decoration:none;" style-hover="color:var(--text);">COLECCIÓN</a>
+      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
+      <a href="#capitulo-01" onClick="{{ navToHistoria }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navStory }}</a>
+      <a href="#coleccion" onClick="{{ navToColeccion }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navCollection }}</a>
       <a href="#digital" onClick="{{ navToDigital }}" style="text-decoration:none;" style-hover="color:var(--text);">DIGITAL</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
   </sc-if>
 
@@ -216,17 +231,17 @@
       <video ref="{{ heroVideoRef }}" muted="muted" loop="loop" playsinline="playsinline" autoplay="autoplay" preload="none" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;"></video>
     </sc-if>
     <sc-if value="{{ heroHasImage }}" hint-placeholder-val="{{ true }}">
-      <image-slot id="oc-hero" src="{{ assets.heroImage }}" shape="rect" fit="cover" placeholder="Las cuatro botellas de Orgullo Cruzado" style="position:absolute; inset:0; width:100%; height:100%; background:var(--subtle); z-index:0;"></image-slot>
+      <image-slot id="oc-hero" src="{{ assets.heroImage }}" shape="rect" fit="cover" placeholder="{{ t.altHero }}" style="position:absolute; inset:0; width:100%; height:100%; background:var(--subtle); z-index:0;"></image-slot>
     </sc-if>
     <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,8,8,.32) 0%, rgba(8,8,8,.48) 50%, rgba(8,8,8,.6) 100%); z-index:1;"></div>
     <div class="reveal {{ revealClsHero }}" style="{{ revealHero }}; position:relative; z-index:2; width:100%; padding:clamp(24px,5vw,64px) clamp(24px,5vw,64px) clamp(40px,7vw,72px);">
       <div style="font-size:10px; letter-spacing:0.08em; color:rgba(255,255,255,.72); margin-bottom:20px;">CAVA CASE STUDY / VALLE SECRETO</div>
       <h1 style="font-size:clamp(52px,8vw,132px); line-height:0.92; letter-spacing:-0.045em; font-weight:400; margin:0 0 clamp(24px,3.5vw,36px); color:#fff;">Orgullo <span class="wm-word" data-text="Cruzado"><span class="wm-word-inner">Cruzado</span></span></h1>
       <div style="display:flex; gap:clamp(32px,6vw,96px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:15px; line-height:1.5; max-width:440px; color:rgba(255,255,255,.82); margin:0;">Una colección de vinos creada para transformar la historia de Universidad Católica en una experiencia de marca, producto y celebración.</p>
+        <p style="font-size:15px; line-height:1.5; max-width:440px; color:rgba(255,255,255,.82); margin:0;">{{ t.heroP }}</p>
         <div style="display:flex; flex-direction:column; gap:6px; font-size:10px; letter-spacing:0.04em; color:rgba(255,255,255,.72); text-align:right; margin-left:auto;">
           <span>Valle Secreto × Universidad Católica</span>
-          <span>Branding · Packaging · Dirección de arte · 3D · E-commerce · Desarrollo web</span>
+          <span>{{ t.heroTags }}</span>
           <span>Chile</span>
         </div>
       </div>
@@ -250,12 +265,12 @@
     <div class="reveal {{ revealClsFrase }}" style="{{ revealFrase }}">
       <div class="split-grid" style="grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(32px,5vw,64px); margin-bottom:clamp(48px,7vw,72px);">
         <div>
-          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">EL PROYECTO</div>
-          <h2 style="font-size:clamp(30px,4.2vw,58px); line-height:1.08; letter-spacing:-0.03em; font-weight:400; margin:0 0 28px; max-width:520px;">Cuatro campeonatos.<br/>Cuatro vinos.<br/>Una historia para convertir en colección.</h2>
-          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">Universidad Católica encadenó los campeonatos nacionales de 2018, 2019, 2020 y 2021 — uno de los períodos más importantes de su historia. Junto a Valle Secreto, el desafío fue traducir ese tetracampeonato en una colección capaz de vivir más allá de la cancha: como objeto, regalo, pieza de colección y experiencia de marca.</p>
+          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.projLabel }}</div>
+          <h2 style="font-size:clamp(30px,4.2vw,58px); line-height:1.08; letter-spacing:-0.03em; font-weight:400; margin:0 0 28px; max-width:520px;">{{ t.projH2a }}<br/>{{ t.projH2b }}<br/>{{ t.projH2c }}</h2>
+          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.projP }}</p>
         </div>
         <div>
-          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">ÍNDICE</div>
+          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.index }}</div>
           <sc-for list="{{ tocItems }}" as="toc" hint-placeholder-count="7">
             <a href="#" onClick="{{ navToSection }}" data-key="{{ toc.key }}" style="display:flex; align-items:baseline; gap:16px; padding:12px 0; border-top:1px solid var(--line); text-decoration:none; color:inherit; cursor:pointer;" style-hover="color:var(--secondary);">
               <span style="font-size:12px; color:var(--num);">{{ toc.n }}</span>
@@ -279,18 +294,18 @@
   <!-- 03 CAPÍTULO 01 — UNA HISTORIA QUE COMENZÓ ANTES -->
   <section id="capitulo-01" data-key="capitulo1" ref="{{ refCapitulo1 }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCapitulo1 }}" style="{{ revealCapitulo1 }}; max-width:680px;">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">ANTES DE ORGULLO CRUZADO</div>
-      <h2 style="font-size:clamp(28px,3.6vw,46px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">Antes de diseñar la colección, construimos cómo venderla.</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:520px; margin:0 0 24px;">Nuestra historia con Orgullo Cruzado comenzó con una edición anterior, vinculada a estadios relevantes de Universidad Católica: CAVA desarrolló el sitio y el sistema de e-commerce que llevó la colección desde el producto físico hasta la compra online.</p>
-      <p style="font-size:clamp(17px,1.8vw,21px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">La edición agotó su stock.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.ch1Label }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,46px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">{{ t.ch1H2 }}</h2>
+      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:520px; margin:0 0 24px;">{{ t.ch1P1 }}</p>
+      <p style="font-size:clamp(17px,1.8vw,21px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">{{ t.ch1P2 }}</p>
     </div>
   </section>
 
   <!-- 04 TRANSICIÓN -->
   <section id="transicion" data-key="transicion" ref="{{ refTransicion }}" style="padding:clamp(72px,11vw,140px) clamp(24px,5vw,64px);">
     <div class="reveal {{ revealClsTransicion }}" style="{{ revealTransicion }}; text-align:center; max-width:720px; margin:0 auto;">
-      <p style="font-size:clamp(28px,3.6vw,48px); line-height:1.15; letter-spacing:-0.025em; font-weight:400; margin:0 0 20px;">La segunda colección amplió el desafío.</p>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0 auto;">Esta vez no se trataba solamente de construir dónde vender el producto. También debíamos ayudar a construir el producto y todo el universo que lo rodeaba.</p>
+      <p style="font-size:clamp(28px,3.6vw,48px); line-height:1.15; letter-spacing:-0.025em; font-weight:400; margin:0 0 20px;">{{ t.transP1 }}</p>
+      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0 auto;">{{ t.transP2 }}</p>
     </div>
   </section>
 
@@ -298,13 +313,13 @@
   <section id="encargo" data-key="encargo" ref="{{ refEncargo }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsEncargo }}" style="{{ revealEncargo }}; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(32px,5vw,64px);">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">EL ENCARGO</div>
-        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:520px;">Convertir un tetracampeonato en una colección.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">Valle Secreto nos invitó a desarrollar un sistema visual capaz de representar los cuatro campeonatos consecutivos de Universidad Católica, equilibrando la historia del club con la identidad de una colección de vinos. Proyecto desarrollado para Valle Secreto en el marco de su colaboración con Universidad Católica.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.briefLabel }}</div>
+        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:520px;">{{ t.briefH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.briefP }}</p>
       </div>
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">NUESTRO ROL</div>
-        <p style="font-size:14px; line-height:1.7; letter-spacing:0.01em; margin:0;">Dirección visual de la colección · Desarrollo gráfico · Diseño de las cuatro etiquetas · Sistema de packaging · Diseño de cajas · Renders y visualización 3D · Dirección de aplicaciones · UX/UI · E-commerce · Desarrollo web · Cálculo de despacho por comuna.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.roleLabel }}</div>
+        <p style="font-size:14px; line-height:1.7; letter-spacing:0.01em; margin:0;">{{ t.roleP }}</p>
       </div>
     </div>
   </section>
@@ -313,8 +328,8 @@
   <section id="coleccion" data-key="coleccion" ref="{{ refColeccion }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsColeccion }}" style="{{ revealColeccion }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px);">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">LA SOLUCIÓN: LA COLECCIÓN</div>
-        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,64px); max-width:640px;">Una colección construida en cuatro capítulos.</h2>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.solLabel }}</div>
+        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,64px); max-width:640px;">{{ t.solH2 }}</h2>
         <div class="coleccion-grid">
           <sc-for list="{{ collection }}" as="w" hint-placeholder-count="4">
             <div>
@@ -341,22 +356,22 @@
   <section id="sistema-visual" data-key="sistemaVisual" ref="{{ refSistemaVisual }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsSistemaVisual }}" style="{{ revealSistemaVisual }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px); align-items:center;">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">EL SISTEMA VISUAL</div>
-        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">Diferentes historias. Un mismo sistema.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0;">Cada vino debía tener identidad propia, pero todos tenían que reconocerse inmediatamente como parte de Orgullo Cruzado. El trabajo consistió en construir una lógica visual compartida capaz de ordenar color, composición, información, símbolos y códigos asociados al universo cruzado.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.sysLabel }}</div>
+        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">{{ t.sysH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0;">{{ t.sysP }}</p>
       </div>
-      <image-slot id="oc-sistema-visual" src="{{ assets.sistemaVisual }}" shape="rect" fit="cover" placeholder="Las cuatro etiquetas de la colección" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle);"></image-slot>
+      <image-slot id="oc-sistema-visual" src="{{ assets.sistemaVisual }}" shape="rect" fit="cover" placeholder="{{ t.altLabels }}" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle);"></image-slot>
     </div>
   </section>
 
   <!-- 08 DEL DISEÑO AL OBJETO -->
   <section id="packaging" data-key="packaging" ref="{{ refPackaging }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsPackaging }}" style="{{ revealPackaging }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">DEL DISEÑO AL OBJETO</div>
-      <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">La identidad tenía que funcionar fuera de la etiqueta.</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 0 24px;">La colección no terminaba en la botella. El packaging debía reforzar su carácter de edición especial y construir una experiencia coherente desde el primer contacto hasta la apertura.</p>
-      <p style="font-size:13px; line-height:1.6; color:var(--subtle); max-width:560px; margin:0 0 clamp(40px,6vw,56px);">La colección se visualizó primero en 3D, lo que permitió validar aplicaciones y construir material de presentación antes de contar con todas las unidades físicas producidas.</p>
-      <image-slot id="oc-packaging-full" src="{{ assets.packagingFull }}" shape="rect" fit="cover" placeholder="Cajas de la colección Orgullo Cruzado" style="display:block; width:100%; aspect-ratio:16/9; background:var(--subtle);"></image-slot>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.pkLabel }}</div>
+      <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">{{ t.pkH2 }}</h2>
+      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 0 24px;">{{ t.pkP1 }}</p>
+      <p style="font-size:13px; line-height:1.6; color:var(--subtle); max-width:560px; margin:0 0 clamp(40px,6vw,56px);">{{ t.pkP2 }}</p>
+      <image-slot id="oc-packaging-full" src="{{ assets.packagingFull }}" shape="rect" fit="cover" placeholder="{{ t.altBoxes }}" style="display:block; width:100%; aspect-ratio:16/9; background:var(--subtle);"></image-slot>
     </div>
   </section>
 
@@ -364,11 +379,11 @@
   <section id="digital" data-key="digital" ref="{{ refDigital }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsDigital }}" style="{{ revealDigital }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px); align-items:center;">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">LA EXPERIENCIA DIGITAL</div>
-        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">La colección también necesitaba un lugar donde vivir.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0;">Diseñamos una experiencia digital capaz de presentar la historia, explicar los productos y convertir el interés en compra.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.digLabel }}</div>
+        <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">{{ t.digH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0;">{{ t.digP }}</p>
       </div>
-      <image-slot id="oc-digital-mockup" src="{{ assets.digitalDesktop }}" shape="rect" fit="contain" placeholder="Sitio de Orgullo Cruzado — desktop y mobile" style="display:block; width:100%; aspect-ratio:1400/2031; background:var(--subtle);"></image-slot>
+      <image-slot id="oc-digital-mockup" src="{{ assets.digitalDesktop }}" shape="rect" fit="contain" placeholder="{{ t.altSite }}" style="display:block; width:100%; aspect-ratio:1400/2031; background:var(--subtle);"></image-slot>
     </div>
   </section>
 
@@ -376,27 +391,27 @@
   <section id="ecommerce" data-key="ecommerce" ref="{{ refEcommerce }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsEcommerce }}" style="{{ revealEcommerce }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px);">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">DISEÑAR LA COMPRA</div>
-        <h2 style="font-size:clamp(26px,3.2vw,42px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">Diseñar la compra también era parte del proyecto.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); margin:0 0 clamp(32px,4.5vw,44px);">Detrás de la interfaz existe una operación real: calcular el despacho según la comuna de cada pedido, gestionar el envío a todo Chile vía FedEx, y ofrecer pago protegido con Webpay y atención personalizada por WhatsApp.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.ecLabel }}</div>
+        <h2 style="font-size:clamp(26px,3.2vw,42px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">{{ t.ecH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); margin:0 0 clamp(32px,4.5vw,44px);">{{ t.ecP }}</p>
         <div class="flow-chain">
-          <span class="step">PRODUCTO</span><span class="arrow">→</span>
-          <span class="step">CARRITO</span><span class="arrow">→</span>
-          <span class="step">COMUNA</span><span class="arrow">→</span>
-          <span class="step">CÁLCULO DE DESPACHO</span><span class="arrow">→</span>
-          <span class="step">PAGO</span><span class="arrow">→</span>
-          <span class="step">PEDIDO</span>
+          <span class="step">{{ t.flowProduct }}</span><span class="arrow">→</span>
+          <span class="step">{{ t.flowCart }}</span><span class="arrow">→</span>
+          <span class="step">{{ t.flowCommune }}</span><span class="arrow">→</span>
+          <span class="step">{{ t.flowShipping }}</span><span class="arrow">→</span>
+          <span class="step">{{ t.flowPay }}</span><span class="arrow">→</span>
+          <span class="step">{{ t.flowOrder }}</span>
         </div>
       </div>
       <div>
         <!-- Cuando Valle Secreto entregue datos verificables (unidades, tráfico,
              conversión), agregar aquí 2-4 indicadores siguiendo el patrón usado
              en 06/07/08. Hasta entonces, no se renderiza ningún placeholder. -->
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">RESULTADO</div>
-        <h2 style="font-size:clamp(26px,3.2vw,42px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">De una colaboración digital a un sistema integral de marca.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); margin:0 0 20px;">Orgullo Cruzado refleja una relación que evolucionó junto con el desafío. Lo que comenzó con el desarrollo de una experiencia digital terminó integrando branding, packaging, visualización y e-commerce bajo una misma dirección.</p>
-        <p style="font-size:13px; line-height:1.6; color:var(--subtle); margin:0 0 24px;">La colección del tetracampeonato se presenta en el sitio como una edición limitada de 2.008 packs.</p>
-        <p style="font-size:clamp(16px,1.7vw,19px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;"><span style="background:var(--text); color:var(--paper); padding:0 10px; box-decoration-break:clone; -webkit-box-decoration-break:clone;">La primera edición agotó su stock.</span></p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.resLabel }}</div>
+        <h2 style="font-size:clamp(26px,3.2vw,42px); line-height:1.05; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px;">{{ t.resH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); margin:0 0 20px;">{{ t.resP1 }}</p>
+        <p style="font-size:13px; line-height:1.6; color:var(--subtle); margin:0 0 24px;">{{ t.resP2 }}</p>
+        <p style="font-size:clamp(16px,1.7vw,19px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;"><span style="background:var(--text); color:var(--paper); padding:0 10px; box-decoration-break:clone; -webkit-box-decoration-break:clone;">{{ t.resP3 }}</span></p>
       </div>
     </div>
   </section>
@@ -404,8 +419,8 @@
   <!-- 15 METODOLOGÍA C.A.V.A. APLICADA -->
   <section id="metodologia" data-key="metodologia" ref="{{ refMetodologia }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsMetodologia }}" style="{{ revealMetodologia }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">METODOLOGÍA C.A.V.A.</div>
-      <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:640px;">De la historia a una experiencia capaz de activarse.</h2>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.methLabel }}</div>
+      <h2 style="font-size:clamp(30px,4vw,56px); line-height:1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:640px;">{{ t.methH2 }}</h2>
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(32px,4vw,40px) 28px;">
         <sc-for list="{{ methodology }}" as="m" hint-placeholder-count="4">
           <div>
@@ -421,7 +436,7 @@
   <!-- 16 CRÉDITOS -->
   <section id="creditos" data-key="creditos" ref="{{ refCreditos }}" style="padding:clamp(56px,9vw,104px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCreditos }}" style="{{ revealCreditos }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:clamp(32px,5vw,48px);">CRÉDITOS</div>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:clamp(32px,5vw,48px);">{{ t.creditsLabel }}</div>
       <sc-for list="{{ credits }}" as="cr" hint-placeholder-count="4">
         <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,2.4fr); gap:24px; padding:18px 0; border-top:1px solid var(--line);">
           <div style="font-size:11px; letter-spacing:0.04em; color:var(--secondary);">{{ cr.label }}</div>
@@ -435,13 +450,13 @@
   <section id="contacto" data-key="contacto" ref="{{ refContacto }}" style="position:relative; overflow:hidden; padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px) clamp(40px,6vw,64px); border-top:1px solid var(--line);">
     <img src="assets/logos/cava-sintesis.png" alt="" class="theme-invert" style="position:absolute; top:50%; right:clamp(-40px,2vw,40px); transform:translateY(-50%); width:clamp(280px,32vw,440px); height:auto; opacity:0.04; pointer-events:none;">
     <div class="reveal {{ revealClsContacto }}" style="{{ revealContacto }}; position:relative;">
-      <h2 style="font-size:clamp(36px,5.5vw,84px); line-height:0.98; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:820px;">Una marca puede comenzar en una etiqueta.</h2>
-      <p style="font-size:clamp(17px,1.8vw,22px); line-height:1.35; letter-spacing:-0.005em; color:var(--secondary); margin:0 0 28px; max-width:640px;">El desafío es hacer que todo lo demás hable el mismo idioma.</p>
+      <h2 style="font-size:clamp(36px,5.5vw,84px); line-height:0.98; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:820px;">{{ t.ctaH2 }}</h2>
+      <p style="font-size:clamp(17px,1.8vw,22px); line-height:1.35; letter-spacing:-0.005em; color:var(--secondary); margin:0 0 28px; max-width:640px;">{{ t.ctaSub }}</p>
       <div style="display:flex; gap:clamp(24px,5vw,64px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between; margin-bottom:clamp(32px,5vw,48px);">
-        <p style="font-size:14px; line-height:1.55; max-width:420px; color:var(--secondary); margin:0;">Ayudamos a empresas a conectar estrategia, identidad, producto y experiencia digital bajo una misma dirección.</p>
-        <a href="https://wa.me/56954621640" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">Hablemos de tu proyecto →</a>
+        <p style="font-size:14px; line-height:1.55; max-width:420px; color:var(--secondary); margin:0;">{{ t.ctaP }}</p>
+        <a href="https://wa.me/56954621640" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.ctaBtn }}</a>
       </div>
-      <a href="/#trabajos" style="font-size:10px; letter-spacing:0.05em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px;" style-hover="color:var(--text);">← Ver todos los proyectos</a>
+      <a href="/#trabajos" style="font-size:10px; letter-spacing:0.05em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px;" style-hover="color:var(--text);">{{ t.ctaAll }}</a>
     </div>
   </section>
 
@@ -452,7 +467,7 @@
       <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
       <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
     </div>
-    <span>Pensar / Decir / Hacer.</span>
+    <span>{{ t.footerTag }}</span>
   </footer>
 
 </div>
@@ -460,7 +475,268 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { visible: { hero: true }, mobileMenuOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), visible: { hero: true }, mobileMenuOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "navHome": "INICIO",
+      "navSupport": "SOPORTE",
+      "navContact": "CONTACTO",
+      "footerTag": "Pensar / Decir / Hacer.",
+      "navStory": "HISTORIA",
+      "navCollection": "COLECCIÓN",
+      "heroP": "Una colección de vinos creada para transformar la historia de Universidad Católica en una experiencia de marca, producto y celebración.",
+      "heroTags": "Branding · Packaging · Dirección de arte · 3D · E-commerce · Desarrollo web",
+      "projLabel": "EL PROYECTO",
+      "projH2a": "Cuatro campeonatos.",
+      "projH2b": "Cuatro vinos.",
+      "projH2c": "Una historia para convertir en colección.",
+      "projP": "Universidad Católica encadenó los campeonatos nacionales de 2018, 2019, 2020 y 2021 — uno de los períodos más importantes de su historia. Junto a Valle Secreto, el desafío fue traducir ese tetracampeonato en una colección capaz de vivir más allá de la cancha: como objeto, regalo, pieza de colección y experiencia de marca.",
+      "index": "ÍNDICE",
+      "ch1Label": "ANTES DE ORGULLO CRUZADO",
+      "ch1H2": "Antes de diseñar la colección, construimos cómo venderla.",
+      "ch1P1": "Nuestra historia con Orgullo Cruzado comenzó con una edición anterior, vinculada a estadios relevantes de Universidad Católica: CAVA desarrolló el sitio y el sistema de e-commerce que llevó la colección desde el producto físico hasta la compra online.",
+      "ch1P2": "La edición agotó su stock.",
+      "transP1": "La segunda colección amplió el desafío.",
+      "transP2": "Esta vez no se trataba solamente de construir dónde vender el producto. También debíamos ayudar a construir el producto y todo el universo que lo rodeaba.",
+      "briefLabel": "EL ENCARGO",
+      "briefH2": "Convertir un tetracampeonato en una colección.",
+      "briefP": "Valle Secreto nos invitó a desarrollar un sistema visual capaz de representar los cuatro campeonatos consecutivos de Universidad Católica, equilibrando la historia del club con la identidad de una colección de vinos. Proyecto desarrollado para Valle Secreto en el marco de su colaboración con Universidad Católica.",
+      "roleLabel": "NUESTRO ROL",
+      "roleP": "Dirección visual de la colección · Desarrollo gráfico · Diseño de las cuatro etiquetas · Sistema de packaging · Diseño de cajas · Renders y visualización 3D · Dirección de aplicaciones · UX/UI · E-commerce · Desarrollo web · Cálculo de despacho por comuna.",
+      "solLabel": "LA SOLUCIÓN: LA COLECCIÓN",
+      "solH2": "Una colección construida en cuatro capítulos.",
+      "sysLabel": "EL SISTEMA VISUAL",
+      "sysH2": "Diferentes historias. Un mismo sistema.",
+      "sysP": "Cada vino debía tener identidad propia, pero todos tenían que reconocerse inmediatamente como parte de Orgullo Cruzado. El trabajo consistió en construir una lógica visual compartida capaz de ordenar color, composición, información, símbolos y códigos asociados al universo cruzado.",
+      "pkLabel": "DEL DISEÑO AL OBJETO",
+      "pkH2": "La identidad tenía que funcionar fuera de la etiqueta.",
+      "pkP1": "La colección no terminaba en la botella. El packaging debía reforzar su carácter de edición especial y construir una experiencia coherente desde el primer contacto hasta la apertura.",
+      "pkP2": "La colección se visualizó primero en 3D, lo que permitió validar aplicaciones y construir material de presentación antes de contar con todas las unidades físicas producidas.",
+      "digLabel": "LA EXPERIENCIA DIGITAL",
+      "digH2": "La colección también necesitaba un lugar donde vivir.",
+      "digP": "Diseñamos una experiencia digital capaz de presentar la historia, explicar los productos y convertir el interés en compra.",
+      "ecLabel": "DISEÑAR LA COMPRA",
+      "ecH2": "Diseñar la compra también era parte del proyecto.",
+      "ecP": "Detrás de la interfaz existe una operación real: calcular el despacho según la comuna de cada pedido, gestionar el envío a todo Chile vía FedEx, y ofrecer pago protegido con Webpay y atención personalizada por WhatsApp.",
+      "flowProduct": "PRODUCTO",
+      "flowCart": "CARRITO",
+      "flowCommune": "COMUNA",
+      "flowShipping": "CÁLCULO DE DESPACHO",
+      "flowPay": "PAGO",
+      "flowOrder": "PEDIDO",
+      "resLabel": "RESULTADO",
+      "resH2": "De una colaboración digital a un sistema integral de marca.",
+      "resP1": "Orgullo Cruzado refleja una relación que evolucionó junto con el desafío. Lo que comenzó con el desarrollo de una experiencia digital terminó integrando branding, packaging, visualización y e-commerce bajo una misma dirección.",
+      "resP2": "La colección del tetracampeonato se presenta en el sitio como una edición limitada de 2.008 packs.",
+      "resP3": "La primera edición agotó su stock.",
+      "methLabel": "METODOLOGÍA C.A.V.A.",
+      "methH2": "De la historia a una experiencia capaz de activarse.",
+      "creditsLabel": "CRÉDITOS",
+      "ctaH2": "Una marca puede comenzar en una etiqueta.",
+      "ctaSub": "El desafío es hacer que todo lo demás hable el mismo idioma.",
+      "ctaP": "Ayudamos a empresas a conectar estrategia, identidad, producto y experiencia digital bajo una misma dirección.",
+      "ctaBtn": "Hablemos de tu proyecto →",
+      "ctaAll": "← Ver todos los proyectos",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "altHero": "Las cuatro botellas de Orgullo Cruzado",
+      "altLabels": "Las cuatro etiquetas de la colección",
+      "altBoxes": "Cajas de la colección Orgullo Cruzado",
+      "altSite": "Sitio de Orgullo Cruzado — desktop y mobile",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "docTitle": "Orgullo Cruzado — Branding y Packaging | CAVA Estudio",
+      "docDesc": "Caso de estudio de Orgullo Cruzado: branding, packaging, visualización 3D y e-commerce para Valle Secreto y Universidad Católica.",
+      "toc": ["Antes de Orgullo Cruzado", "El encargo", "La solución: la colección", "El sistema visual", "Del diseño al objeto", "La experiencia digital", "Diseñar la compra"],
+      "concepts": ["Este vino, de variedad Syrah, evoca el enorme esfuerzo que implica dar el primer paso hacia una gran hazaña. Poco de sensaciones superficiales; mucho de concentración, carácter y profundidad. Una fuerza que solo se descubre cuando la epopeya ha sido alcanzada.", "Este vino, de variedad Cabernet Sauvignon, evoca la excelencia que alcanzan quienes dominan su tiempo. La perfecta combinación de carácter, precisión y convicción que permite construir una obra capaz de elevarse por sobre el resto.", "Este vino, ensamblaje de Cabernet Sauvignon y Syrah, evoca la fuerza que nace de la unión frente a la adversidad. El equilibrio entre juventud y experiencia, ímpetu y pausa, cantera y refuerzos, dio forma a un equipo capaz de superar cada obstáculo y conquistar el primer tricampeonato de nuestra historia.", "Este vino, de variedad Carménère, evoca la emoción de alcanzar lo imposible. La intensidad de una hazaña única, donde la perseverancia, el carácter y la convicción se transforman en legado."],
+      "methodology": [
+        {"name": "Contexto", "desc": "Entender la colaboración Valle Secreto × Universidad Católica, el valor histórico del tetracampeonato y el comportamiento del producto como edición de colección."},
+        {"name": "Arquitectura", "desc": "Definir cómo convertir cuatro campeonatos en un sistema reconocible de cuatro vinos, articulando producto, packaging y experiencia comercial."},
+        {"name": "Visualización", "desc": "Desarrollar etiquetas, universo gráfico, cajas, renders y experiencia digital."},
+        {"name": "Activación", "desc": "Implementar el e-commerce, el flujo de compra, el despacho y los activos necesarios para llevar la colección al mercado."}
+      ],
+      "credits": [
+        {"label": "PROYECTO", "value": "Orgullo Cruzado"},
+        {"label": "CLIENTE", "value": "Viña Valle Secreto"},
+        {"label": "COLABORACIÓN", "value": "Valle Secreto × Universidad Católica / Cruzados"},
+        {"label": "CAVA", "value": "Dirección estratégica y creativa · Branding · Diseño de packaging · Dirección de arte · Visualización 3D · UX/UI · E-commerce · Desarrollo web"}
+      ]
+    },
+    en: {
+      "navHome": "HOME",
+      "navSupport": "SUPPORT",
+      "navContact": "CONTACT",
+      "footerTag": "Think / Say / Do.",
+      "navStory": "STORY",
+      "navCollection": "COLLECTION",
+      "heroP": "A wine collection created to turn the history of Universidad Católica into an experience of brand, product and celebration.",
+      "heroTags": "Branding · Packaging · Art direction · 3D · E-commerce · Web development",
+      "projLabel": "THE PROJECT",
+      "projH2a": "Four championships.",
+      "projH2b": "Four wines.",
+      "projH2c": "A story to turn into a collection.",
+      "projP": "Universidad Católica won back-to-back national championships in 2018, 2019, 2020 and 2021 — one of the most important periods in its history. Together with Valle Secreto, the challenge was to translate that four-title run into a collection able to live beyond the pitch: as an object, a gift, a collector’s piece and a brand experience.",
+      "index": "INDEX",
+      "ch1Label": "BEFORE ORGULLO CRUZADO",
+      "ch1H2": "Before designing the collection, we built how to sell it.",
+      "ch1P1": "Our history with Orgullo Cruzado began with an earlier edition, tied to key stadiums of Universidad Católica: CAVA developed the site and the e-commerce system that took the collection from the physical product to online purchase.",
+      "ch1P2": "The edition sold out.",
+      "transP1": "The second collection widened the challenge.",
+      "transP2": "This time it was not only about building where to sell the product. We also had to help build the product and the whole universe around it.",
+      "briefLabel": "THE BRIEF",
+      "briefH2": "Turning a four-title run into a collection.",
+      "briefP": "Valle Secreto invited us to develop a visual system able to represent Universidad Católica’s four consecutive championships, balancing the club’s history with the identity of a wine collection. Project developed for Valle Secreto as part of its collaboration with Universidad Católica.",
+      "roleLabel": "OUR ROLE",
+      "roleP": "Visual direction of the collection · Graphic development · Design of the four labels · Packaging system · Box design · Renders and 3D visualization · Applications direction · UX/UI · E-commerce · Web development · Shipping calculation by commune.",
+      "solLabel": "THE SOLUTION: THE COLLECTION",
+      "solH2": "A collection built in four chapters.",
+      "sysLabel": "THE VISUAL SYSTEM",
+      "sysH2": "Different stories. One system.",
+      "sysP": "Each wine had to have its own identity, yet all had to be recognized immediately as part of Orgullo Cruzado. The work consisted of building a shared visual logic able to organize color, composition, information, symbols and codes associated with the Cruzado universe.",
+      "pkLabel": "FROM DESIGN TO OBJECT",
+      "pkH2": "The identity had to work beyond the label.",
+      "pkP1": "The collection didn’t end at the bottle. The packaging had to reinforce its special-edition character and build a coherent experience from first contact to unboxing.",
+      "pkP2": "The collection was first visualized in 3D, which made it possible to validate applications and build presentation material before all the physical units had been produced.",
+      "digLabel": "THE DIGITAL EXPERIENCE",
+      "digH2": "The collection also needed a place to live.",
+      "digP": "We designed a digital experience able to present the story, explain the products and turn interest into purchase.",
+      "ecLabel": "DESIGNING THE PURCHASE",
+      "ecH2": "Designing the purchase was also part of the project.",
+      "ecP": "Behind the interface there is a real operation: calculating shipping according to the commune of each order, managing delivery across Chile via FedEx, and offering protected payment with Webpay and personal service via WhatsApp.",
+      "flowProduct": "PRODUCT",
+      "flowCart": "CART",
+      "flowCommune": "COMMUNE",
+      "flowShipping": "SHIPPING CALCULATION",
+      "flowPay": "PAYMENT",
+      "flowOrder": "ORDER",
+      "resLabel": "RESULT",
+      "resH2": "From a digital collaboration to a complete brand system.",
+      "resP1": "Orgullo Cruzado reflects a relationship that evolved along with the challenge. What began with the development of a digital experience ended up integrating branding, packaging, visualization and e-commerce under one direction.",
+      "resP2": "The four-title collection is presented on the site as a limited edition of 2,008 packs.",
+      "resP3": "The first edition sold out.",
+      "methLabel": "C.A.V.A. METHODOLOGY",
+      "methH2": "From a story to an experience ready to be activated.",
+      "creditsLabel": "CREDITS",
+      "ctaH2": "A brand can begin on a label.",
+      "ctaSub": "The challenge is making everything else speak the same language.",
+      "ctaP": "We help companies connect strategy, identity, product and digital experience under one direction.",
+      "ctaBtn": "Let’s talk about your project →",
+      "ctaAll": "← See all projects",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "altHero": "The four bottles of Orgullo Cruzado",
+      "altLabels": "The four labels of the collection",
+      "altBoxes": "Boxes of the Orgullo Cruzado collection",
+      "altSite": "Orgullo Cruzado website — desktop and mobile",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "docTitle": "Orgullo Cruzado — Branding and Packaging | CAVA Estudio",
+      "docDesc": "Orgullo Cruzado case study: branding, packaging, 3D visualization and e-commerce for Valle Secreto and Universidad Católica.",
+      "toc": ["Before Orgullo Cruzado", "The brief", "The solution: the collection", "The visual system", "From design to object", "The digital experience", "Designing the purchase"],
+      "concepts": ["This Syrah wine evokes the enormous effort of taking the first step toward a great feat. Little in the way of surface sensations; plenty of concentration, character and depth. A strength that is only discovered once the epic has been achieved.", "This Cabernet Sauvignon wine evokes the excellence reached by those who master their time. The perfect combination of character, precision and conviction that allows building a work able to rise above the rest.", "This wine, a blend of Cabernet Sauvignon and Syrah, evokes the strength born from unity in the face of adversity. The balance between youth and experience, drive and pause, academy graduates and signings, shaped a team able to overcome every obstacle and win the first three-peat of our history.", "This Carménère wine evokes the emotion of achieving the impossible. The intensity of a unique feat, where perseverance, character and conviction become legacy."],
+      "methodology": [
+        {"name": "Context", "desc": "Understand the Valle Secreto × Universidad Católica collaboration, the historic value of the four-title run and how the product behaves as a collector’s edition."},
+        {"name": "Architecture", "desc": "Define how to turn four championships into a recognizable system of four wines, linking product, packaging and commercial experience."},
+        {"name": "Visualization", "desc": "Develop labels, graphic universe, boxes, renders and digital experience."},
+        {"name": "Activation", "desc": "Implement the e-commerce, the purchase flow, shipping and the assets needed to bring the collection to market."}
+      ],
+      "credits": [
+        {"label": "PROJECT", "value": "Orgullo Cruzado"},
+        {"label": "CLIENT", "value": "Valle Secreto Winery"},
+        {"label": "COLLABORATION", "value": "Valle Secreto × Universidad Católica / Cruzados"},
+        {"label": "CAVA", "value": "Strategic and creative direction · Branding · Packaging design · Art direction · 3D visualization · UX/UI · E-commerce · Web development"}
+      ]
+    },
+    pt: {
+      "navHome": "INÍCIO",
+      "navSupport": "SUPORTE",
+      "navContact": "CONTATO",
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "navStory": "HISTÓRIA",
+      "navCollection": "COLEÇÃO",
+      "heroP": "Uma coleção de vinhos criada para transformar a história da Universidad Católica em uma experiência de marca, produto e celebração.",
+      "heroTags": "Branding · Packaging · Direção de arte · 3D · E-commerce · Desenvolvimento web",
+      "projLabel": "O PROJETO",
+      "projH2a": "Quatro campeonatos.",
+      "projH2b": "Quatro vinhos.",
+      "projH2c": "Uma história para transformar em coleção.",
+      "projP": "A Universidad Católica encadeou os campeonatos nacionais de 2018, 2019, 2020 e 2021 — um dos períodos mais importantes da sua história. Junto com a Valle Secreto, o desafio foi traduzir esse tetracampeonato em uma coleção capaz de viver além do campo: como objeto, presente, peça de colecionador e experiência de marca.",
+      "index": "ÍNDICE",
+      "ch1Label": "ANTES DO ORGULLO CRUZADO",
+      "ch1H2": "Antes de projetar a coleção, construímos como vendê-la.",
+      "ch1P1": "Nossa história com o Orgullo Cruzado começou com uma edição anterior, vinculada a estádios relevantes da Universidad Católica: a CAVA desenvolveu o site e o sistema de e-commerce que levou a coleção do produto físico até a compra online.",
+      "ch1P2": "A edição esgotou o estoque.",
+      "transP1": "A segunda coleção ampliou o desafio.",
+      "transP2": "Desta vez não se tratava apenas de construir onde vender o produto. Também precisávamos ajudar a construir o produto e todo o universo ao seu redor.",
+      "briefLabel": "O BRIEFING",
+      "briefH2": "Transformar um tetracampeonato em uma coleção.",
+      "briefP": "A Valle Secreto nos convidou a desenvolver um sistema visual capaz de representar os quatro campeonatos consecutivos da Universidad Católica, equilibrando a história do clube com a identidade de uma coleção de vinhos. Projeto desenvolvido para a Valle Secreto no âmbito da sua colaboração com a Universidad Católica.",
+      "roleLabel": "NOSSO PAPEL",
+      "roleP": "Direção visual da coleção · Desenvolvimento gráfico · Design dos quatro rótulos · Sistema de packaging · Design de caixas · Renders e visualização 3D · Direção de aplicações · UX/UI · E-commerce · Desenvolvimento web · Cálculo de frete por comuna.",
+      "solLabel": "A SOLUÇÃO: A COLEÇÃO",
+      "solH2": "Uma coleção construída em quatro capítulos.",
+      "sysLabel": "O SISTEMA VISUAL",
+      "sysH2": "Diferentes histórias. Um mesmo sistema.",
+      "sysP": "Cada vinho precisava ter identidade própria, mas todos tinham de ser reconhecidos imediatamente como parte do Orgullo Cruzado. O trabalho consistiu em construir uma lógica visual compartilhada capaz de organizar cor, composição, informação, símbolos e códigos associados ao universo cruzado.",
+      "pkLabel": "DO DESIGN AO OBJETO",
+      "pkH2": "A identidade precisava funcionar fora do rótulo.",
+      "pkP1": "A coleção não terminava na garrafa. O packaging precisava reforçar o seu caráter de edição especial e construir uma experiência coerente desde o primeiro contato até a abertura.",
+      "pkP2": "A coleção foi visualizada primeiro em 3D, o que permitiu validar aplicações e construir material de apresentação antes de contar com todas as unidades físicas produzidas.",
+      "digLabel": "A EXPERIÊNCIA DIGITAL",
+      "digH2": "A coleção também precisava de um lugar para viver.",
+      "digP": "Projetamos uma experiência digital capaz de apresentar a história, explicar os produtos e converter o interesse em compra.",
+      "ecLabel": "PROJETAR A COMPRA",
+      "ecH2": "Projetar a compra também fazia parte do projeto.",
+      "ecP": "Por trás da interface existe uma operação real: calcular o frete de acordo com a comuna de cada pedido, gerenciar o envio para todo o Chile via FedEx e oferecer pagamento protegido com Webpay e atendimento personalizado pelo WhatsApp.",
+      "flowProduct": "PRODUTO",
+      "flowCart": "CARRINHO",
+      "flowCommune": "COMUNA",
+      "flowShipping": "CÁLCULO DE FRETE",
+      "flowPay": "PAGAMENTO",
+      "flowOrder": "PEDIDO",
+      "resLabel": "RESULTADO",
+      "resH2": "De uma colaboração digital a um sistema integral de marca.",
+      "resP1": "O Orgullo Cruzado reflete uma relação que evoluiu junto com o desafio. O que começou com o desenvolvimento de uma experiência digital acabou integrando branding, packaging, visualização e e-commerce sob uma mesma direção.",
+      "resP2": "A coleção do tetracampeonato é apresentada no site como uma edição limitada de 2.008 packs.",
+      "resP3": "A primeira edição esgotou o estoque.",
+      "methLabel": "METODOLOGIA C.A.V.A.",
+      "methH2": "Da história a uma experiência pronta para ser ativada.",
+      "creditsLabel": "CRÉDITOS",
+      "ctaH2": "Uma marca pode começar em um rótulo.",
+      "ctaSub": "O desafio é fazer com que todo o resto fale o mesmo idioma.",
+      "ctaP": "Ajudamos empresas a conectar estratégia, identidade, produto e experiência digital sob uma mesma direção.",
+      "ctaBtn": "Vamos falar do seu projeto →",
+      "ctaAll": "← Ver todos os projetos",
+      "ariaTheme": "Alterar tema",
+      "ariaMenu": "Abrir menu",
+      "altHero": "As quatro garrafas do Orgullo Cruzado",
+      "altLabels": "Os quatro rótulos da coleção",
+      "altBoxes": "Caixas da coleção Orgullo Cruzado",
+      "altSite": "Site do Orgullo Cruzado — desktop e mobile",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "docTitle": "Orgullo Cruzado — Branding e Packaging | CAVA Estudio",
+      "docDesc": "Estudo de caso do Orgullo Cruzado: branding, packaging, visualização 3D e e-commerce para a Valle Secreto e a Universidad Católica.",
+      "toc": ["Antes do Orgullo Cruzado", "O briefing", "A solução: a coleção", "O sistema visual", "Do design ao objeto", "A experiência digital", "Projetar a compra"],
+      "concepts": ["Este vinho, da variedade Syrah, evoca o enorme esforço de dar o primeiro passo rumo a um grande feito. Pouco de sensações superficiais; muito de concentração, caráter e profundidade. Uma força que só se descobre quando a epopeia foi alcançada.", "Este vinho, da variedade Cabernet Sauvignon, evoca a excelência alcançada por quem domina o seu tempo. A combinação perfeita de caráter, precisão e convicção que permite construir uma obra capaz de se elevar acima das demais.", "Este vinho, um blend de Cabernet Sauvignon e Syrah, evoca a força que nasce da união diante da adversidade. O equilíbrio entre juventude e experiência, ímpeto e pausa, base e reforços, deu forma a uma equipe capaz de superar cada obstáculo e conquistar o primeiro tricampeonato da nossa história.", "Este vinho, da variedade Carménère, evoca a emoção de alcançar o impossível. A intensidade de um feito único, no qual a perseverança, o caráter e a convicção se transformam em legado."],
+      "methodology": [
+        {"name": "Contexto", "desc": "Entender a colaboração Valle Secreto × Universidad Católica, o valor histórico do tetracampeonato e o comportamento do produto como edição de coleção."},
+        {"name": "Arquitetura", "desc": "Definir como converter quatro campeonatos em um sistema reconhecível de quatro vinhos, articulando produto, packaging e experiência comercial."},
+        {"name": "Visualização", "desc": "Desenvolver rótulos, universo gráfico, caixas, renders e experiência digital."},
+        {"name": "Ativação", "desc": "Implementar o e-commerce, o fluxo de compra, o frete e os ativos necessários para levar a coleção ao mercado."}
+      ],
+      "credits": [
+        {"label": "PROJETO", "value": "Orgullo Cruzado"},
+        {"label": "CLIENTE", "value": "Vinícola Valle Secreto"},
+        {"label": "COLABORAÇÃO", "value": "Valle Secreto × Universidad Católica / Cruzados"},
+        {"label": "CAVA", "value": "Direção estratégica e criativa · Branding · Design de packaging · Direção de arte · Visualização 3D · UX/UI · E-commerce · Desenvolvimento web"}
+      ]
+    }
+  };
   _els = {};
 
   // Central asset registry: every image/video this case study needs, keyed
@@ -516,6 +792,7 @@ class Component extends DCLogic {
   }
 
   componentDidMount() {
+    this._applyLang();
     this._ioReveal = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) this.setState((s) => ({ visible: { ...s.visible, [e.target.dataset.key]: true } }));
@@ -545,11 +822,31 @@ class Component extends DCLogic {
     if (this._ioVideo) this._ioVideo.disconnect();
   }
 
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
+  }
+
   renderVals() {
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
     const dark = this.state.theme === 'dark';
     const a = this._assets;
     return {
-      themeLabel: dark ? 'Claro' : 'Oscuro',
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
       themeDotLeft: dark ? '13px' : '1px',
       toggleTheme: () => this.setState((s) => {
         const next = s.theme === 'dark' ? 'light' : 'dark';
@@ -625,15 +922,7 @@ class Component extends DCLogic {
         for (let i = 0; i < 8; i++) half = half.concat(pair);
         return [...half, ...half];
       })(),
-      tocItems: [
-        { n: '01', label: 'Antes de Orgullo Cruzado', key: 'capitulo1' },
-        { n: '02', label: 'El encargo', key: 'encargo' },
-        { n: '03', label: 'La solución: la colección', key: 'coleccion' },
-        { n: '04', label: 'El sistema visual', key: 'sistemaVisual' },
-        { n: '05', label: 'Del diseño al objeto', key: 'packaging' },
-        { n: '06', label: 'La experiencia digital', key: 'digital' },
-        { n: '07', label: 'Diseñar la compra', key: 'ecommerce' }
-      ],
+      tocItems: ['capitulo1', 'encargo', 'coleccion', 'sistemaVisual', 'packaging', 'digital', 'ecommerce'].map((key, i) => ({ n: String(i + 1).padStart(2, '0'), label: t.toc[i], key })),
       yearStrip: [
         { id: 'oc-year-2018', year: '2018', label: 'El Inicio', img: 'assets/oc-wine-2018.png' },
         { id: 'oc-year-2019', year: '2019', label: 'Superioridad', img: 'assets/oc-wine-2019.png' },
@@ -641,11 +930,11 @@ class Component extends DCLogic {
         { id: 'oc-year-2021', year: '2021', label: 'Histórico', img: 'assets/oc-wine-2021.png' }
       ],
       collection: [
-        { year: '2018', title: 'El Inicio', varietal: 'Syrah 2024', concept: 'Este vino, de variedad Syrah, evoca el enorme esfuerzo que implica dar el primer paso hacia una gran hazaña. Poco de sensaciones superficiales; mucho de concentración, carácter y profundidad. Una fuerza que solo se descubre cuando la epopeya ha sido alcanzada.' },
-        { year: '2019', title: 'Superioridad', varietal: 'Cabernet Sauvignon 2024', concept: 'Este vino, de variedad Cabernet Sauvignon, evoca la excelencia que alcanzan quienes dominan su tiempo. La perfecta combinación de carácter, precisión y convicción que permite construir una obra capaz de elevarse por sobre el resto.' },
-        { year: '2020', title: 'Consagración', varietal: 'Cabernet Sauvignon / Syrah 2024', concept: 'Este vino, ensamblaje de Cabernet Sauvignon y Syrah, evoca la fuerza que nace de la unión frente a la adversidad. El equilibrio entre juventud y experiencia, ímpetu y pausa, cantera y refuerzos, dio forma a un equipo capaz de superar cada obstáculo y conquistar el primer tricampeonato de nuestra historia.' },
-        { year: '2021', title: 'Histórico', varietal: 'Carménère 2024', concept: 'Este vino, de variedad Carménère, evoca la emoción de alcanzar lo imposible. La intensidad de una hazaña única, donde la perseverancia, el carácter y la convicción se transforman en legado.' }
-      ],
+        { year: '2018', title: 'El Inicio', varietal: 'Syrah 2024' },
+        { year: '2019', title: 'Superioridad', varietal: 'Cabernet Sauvignon 2024' },
+        { year: '2020', title: 'Consagración', varietal: 'Cabernet Sauvignon / Syrah 2024' },
+        { year: '2021', title: 'Histórico', varietal: 'Carménère 2024' }
+      ].map((w, i) => ({ ...w, concept: t.concepts[i] })),
       packagingDetails: [
         { id: 'oc-pk-1', label: 'Colección completa', img: 'assets/oc-packaging-full.png' },
         { id: 'oc-pk-2', label: 'Detalle de impresión en caja', img: '' },
@@ -656,18 +945,8 @@ class Component extends DCLogic {
         { id: 'oc-ec-2', label: 'Carrito', img: '' },
         { id: 'oc-ec-3', label: 'Checkout', img: '' }
       ],
-      methodology: [
-        { letter: 'C', name: 'Contexto', desc: 'Entender la colaboración Valle Secreto × Universidad Católica, el valor histórico del tetracampeonato y el comportamiento del producto como edición de colección.' },
-        { letter: 'A', name: 'Arquitectura', desc: 'Definir cómo convertir cuatro campeonatos en un sistema reconocible de cuatro vinos, articulando producto, packaging y experiencia comercial.' },
-        { letter: 'V', name: 'Visualización', desc: 'Desarrollar etiquetas, universo gráfico, cajas, renders y experiencia digital.' },
-        { letter: 'A', name: 'Activación', desc: 'Implementar el e-commerce, el flujo de compra, el despacho y los activos necesarios para llevar la colección al mercado.' }
-      ],
-      credits: [
-        { label: 'PROYECTO', value: 'Orgullo Cruzado' },
-        { label: 'CLIENTE', value: 'Viña Valle Secreto' },
-        { label: 'COLABORACIÓN', value: 'Valle Secreto × Universidad Católica / Cruzados' },
-        { label: 'CAVA', value: 'Dirección estratégica y creativa · Branding · Diseño de packaging · Dirección de arte · Visualización 3D · UX/UI · E-commerce · Desarrollo web' }
-      ]
+      methodology: t.methodology.map((x, i) => ({ letter: 'CAVA'[i], ...x })),
+      credits: t.credits
     };
   }
 }

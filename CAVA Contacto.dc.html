@@ -36,6 +36,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
 <script src="./support.js"></script>
 <script src="./image-slot.js"></script>
 <script>
@@ -130,31 +131,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;">
     </a>
     <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
-      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">SERVICIOS</a>
-      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">PORTAFOLIO</a>
-      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">MÉTODO</a>
-      <a href="/contacto" style="text-decoration:none; color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/contacto" style="text-decoration:none; color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
-    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="Abrir menú" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
   </nav>
   <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
     <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
-      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">SERVICIOS</a>
-      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">PORTAFOLIO</a>
-      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">MÉTODO</a>
-      <a href="/contacto" style="text-decoration:none; color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/contacto" style="text-decoration:none; color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
   </sc-if>
 
@@ -163,8 +178,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="cava-contact-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:clamp(40px,6vw,80px); align-items:start; max-width:1100px; margin:0 auto;">
 
       <div>
-        <h1 style="font-size:clamp(40px,6vw,72px); line-height:0.94; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px;">Hablemos de<br/>tu marca.</h1>
-        <p style="font-size:15px; line-height:1.6; color:var(--secondary); max-width:400px; margin:0 0 36px;">Contanos qué está pasando en tu negocio, tu marca o tu comunicación. Completá el formulario y te escribimos directo por WhatsApp — sin esperas ni mensajes automáticos.</p>
+        <h1 style="font-size:clamp(40px,6vw,72px); line-height:0.94; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px;">{{ t.h1a }}<br/>{{ t.h1b }}</h1>
+        <p style="font-size:15px; line-height:1.6; color:var(--secondary); max-width:400px; margin:0 0 36px;">{{ t.intro }}</p>
         <div style="display:flex; flex-direction:column; gap:10px; font-size:13px;">
           <a href="mailto:contacto@cavaestudio.cl" style="text-decoration:none; color:var(--text);" style-hover="opacity:0.7;">contacto@cavaestudio.cl</a>
           <a href="https://wa.me/56954621640" target="_blank" style="text-decoration:none; color:var(--text);" style-hover="opacity:0.7;">+56 9 5462 1640</a>
@@ -177,45 +192,45 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <sc-if value="{{ contactSent !== true }}" hint-placeholder-val="{{ true }}">
           <form onSubmit="{{ submitContactForm }}">
             <div class="cava-wa-field">
-              <label>Nombre y apellido</label>
+              <label>{{ t.fName }}</label>
               <input class="cava-wa-input" type="text" name="nombre" required="{{ true }}" />
             </div>
             <div class="cava-wa-field">
-              <label>Nombre de la empresa</label>
+              <label>{{ t.fCompany }}</label>
               <input class="cava-wa-input" type="text" name="empresa" required="{{ true }}" />
             </div>
             <div class="cava-wa-field">
-              <label>Tamaño del equipo</label>
+              <label>{{ t.fTeam }}</label>
               <select class="cava-wa-input" name="equipo" required="{{ true }}">
-                <option value="">Selecciona una opción</option>
-                <option value="0 a 9 personas">0 a 9 personas</option>
-                <option value="10 a 20 personas">10 a 20 personas</option>
-                <option value="más de 20 personas">Más de 20 personas</option>
-                <option value="más de 100 personas">Más de 100 personas</option>
+                <option value="">{{ t.fSelect }}</option>
+                <option value="{{ t.fTeam1 }}">{{ t.fTeam1 }}</option>
+                <option value="{{ t.fTeam2 }}">{{ t.fTeam2 }}</option>
+                <option value="{{ t.fTeam3v }}">{{ t.fTeam3 }}</option>
+                <option value="{{ t.fTeam4v }}">{{ t.fTeam4 }}</option>
               </select>
             </div>
             <div class="cava-wa-field">
-              <label>Rubro de la empresa</label>
+              <label>{{ t.fIndustry }}</label>
               <input class="cava-wa-input" type="text" name="rubro" required="{{ true }}" />
             </div>
             <div class="cava-wa-field">
-              <label>Presupuesto estimado para el proyecto</label>
+              <label>{{ t.fBudget }}</label>
               <select class="cava-wa-input" name="presupuesto" required="{{ true }}">
-                <option value="">Selecciona una opción</option>
-                <option value="$450.000 a $800.000">$450.000 a $800.000</option>
-                <option value="$1.000.000 a $1.500.000">$1.000.000 a $1.500.000</option>
-                <option value="más de $1.500.000">Más de $1.500.000</option>
-                <option value="no tenemos un piso definido">No tenemos un piso definido</option>
+                <option value="">{{ t.fSelect }}</option>
+                <option value="{{ t.fBud1 }}">{{ t.fBud1 }}</option>
+                <option value="{{ t.fBud2 }}">{{ t.fBud2 }}</option>
+                <option value="{{ t.fBud3v }}">{{ t.fBud3 }}</option>
+                <option value="{{ t.fBud4v }}">{{ t.fBud4 }}</option>
               </select>
             </div>
-            <button type="submit" style="width:100%; background:var(--text); color:var(--paper); border:none; border-radius:999px; padding:14px; font-size:13px; letter-spacing:0.03em; cursor:pointer; margin-top:8px; transition:opacity 300ms ease;" style-hover="opacity:0.8;">Enviar por WhatsApp →</button>
+            <button type="submit" style="width:100%; background:var(--text); color:var(--paper); border:none; border-radius:999px; padding:14px; font-size:13px; letter-spacing:0.03em; cursor:pointer; margin-top:8px; transition:opacity 300ms ease;" style-hover="opacity:0.8;">{{ t.fSend }}</button>
           </form>
         </sc-if>
         <sc-if value="{{ contactSent === true }}" hint-placeholder-val="{{ false }}">
           <div style="padding:24px 0; text-align:center;">
-            <div style="font-size:20px; font-weight:600; margin-bottom:10px;">¡Listo!</div>
-            <p style="font-size:13px; color:var(--secondary); line-height:1.5; margin:0 0 20px;">Se abrió WhatsApp en una pestaña nueva con tu mensaje ya redactado. Si no se abrió, tocá el botón de nuevo.</p>
-            <button onClick="{{ resetContactForm }}" style="background:none; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:10px 18px; font-size:12px; cursor:pointer;" style-hover="border-color:var(--text);">Enviar otro mensaje</button>
+            <div style="font-size:20px; font-weight:600; margin-bottom:10px;">{{ t.doneH }}</div>
+            <p style="font-size:13px; color:var(--secondary); line-height:1.5; margin:0 0 20px;">{{ t.doneP }}</p>
+            <button onClick="{{ resetContactForm }}" style="background:none; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:10px 18px; font-size:12px; cursor:pointer;" style-hover="border-color:var(--text);">{{ t.doneBtn }}</button>
           </div>
         </sc-if>
       </div>
@@ -230,19 +245,181 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
       <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
     </div>
-    <span>Pensar / Decir / Hacer.</span>
+    <span>{{ t.footerTag }}</span>
   </footer>
 
 </div>
 
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { mobileMenuOpen: false, contactSent: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), mobileMenuOpen: false, contactSent: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "footerTag": "Pensar / Decir / Hacer.",
+      "navServices": "SERVICIOS",
+      "navWork": "PORTAFOLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTACTO",
+      "fName": "Nombre y apellido",
+      "fCompany": "Nombre de la empresa",
+      "fTeam": "Tamaño del equipo",
+      "fIndustry": "Rubro de la empresa",
+      "fBudget": "Presupuesto estimado para el proyecto",
+      "fSelect": "Selecciona una opción",
+      "fTeam1": "0 a 9 personas",
+      "fTeam2": "10 a 20 personas",
+      "fTeam3": "Más de 20 personas",
+      "fTeam4": "Más de 100 personas",
+      "fBud1": "$450.000 a $800.000",
+      "fBud2": "$1.000.000 a $1.500.000",
+      "fBud3": "Más de $1.500.000",
+      "fBud4": "No tenemos un piso definido",
+      "fSend": "Enviar por WhatsApp →",
+      "h1a": "Hablemos de",
+      "h1b": "tu marca.",
+      "intro": "Contanos qué está pasando en tu negocio, tu marca o tu comunicación. Completá el formulario y te escribimos directo por WhatsApp — sin esperas ni mensajes automáticos.",
+      "doneH": "¡Listo!",
+      "doneP": "Se abrió WhatsApp en una pestaña nueva con tu mensaje ya redactado. Si no se abrió, tocá el botón de nuevo.",
+      "doneBtn": "Enviar otro mensaje",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "fTeam3v": "más de 20 personas",
+      "fTeam4v": "más de 100 personas",
+      "fBud3v": "más de $1.500.000",
+      "fBud4v": "no tenemos un piso definido",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "waHello": "Hola CAVA Estudio! Vengo desde la web 👋",
+      "waName": "Nombre",
+      "waCompany": "Empresa",
+      "waTeam": "Tamaño del equipo",
+      "waIndustry": "Rubro",
+      "waBudget": "Presupuesto estimado",
+      "docTitle": "Contacto | CAVA Estudio",
+      "docDesc": "Cuéntanos de tu marca y conversemos por WhatsApp. Branding, packaging, marketing y desarrollo web en Chile desde 2010."
+    },
+    en: {
+      "footerTag": "Think / Say / Do.",
+      "navServices": "SERVICES",
+      "navWork": "PORTFOLIO",
+      "navMethod": "METHOD",
+      "navContact": "CONTACT",
+      "fName": "Full name",
+      "fCompany": "Company name",
+      "fTeam": "Team size",
+      "fIndustry": "Company industry",
+      "fBudget": "Estimated project budget",
+      "fSelect": "Select an option",
+      "fTeam1": "0 to 9 people",
+      "fTeam2": "10 to 20 people",
+      "fTeam3": "More than 20 people",
+      "fTeam4": "More than 100 people",
+      "fBud1": "CLP $450,000 to $800,000",
+      "fBud2": "CLP $1,000,000 to $1,500,000",
+      "fBud3": "More than CLP $1,500,000",
+      "fBud4": "We don’t have a set minimum",
+      "fSend": "Send via WhatsApp →",
+      "h1a": "Let’s talk about",
+      "h1b": "your brand.",
+      "intro": "Tell us what’s going on in your business, your brand or your communication. Fill in the form and we’ll message you directly on WhatsApp — no waiting, no automated replies.",
+      "doneH": "Done!",
+      "doneP": "WhatsApp opened in a new tab with your message already written. If it didn’t open, tap the button again.",
+      "doneBtn": "Send another message",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "fTeam3v": "more than 20 people",
+      "fTeam4v": "more than 100 people",
+      "fBud3v": "more than CLP $1,500,000",
+      "fBud4v": "we don’t have a set minimum",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "waHello": "Hi CAVA Estudio! I’m reaching out from your website 👋",
+      "waName": "Name",
+      "waCompany": "Company",
+      "waTeam": "Team size",
+      "waIndustry": "Industry",
+      "waBudget": "Estimated budget",
+      "docTitle": "Contact | CAVA Estudio",
+      "docDesc": "Tell us about your brand and let’s talk on WhatsApp. Branding, packaging, marketing and web development in Chile since 2010."
+    },
+    pt: {
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "navServices": "SERVIÇOS",
+      "navWork": "PORTFÓLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTATO",
+      "fName": "Nome e sobrenome",
+      "fCompany": "Nome da empresa",
+      "fTeam": "Tamanho da equipe",
+      "fIndustry": "Setor da empresa",
+      "fBudget": "Orçamento estimado para o projeto",
+      "fSelect": "Selecione uma opção",
+      "fTeam1": "0 a 9 pessoas",
+      "fTeam2": "10 a 20 pessoas",
+      "fTeam3": "Mais de 20 pessoas",
+      "fTeam4": "Mais de 100 pessoas",
+      "fBud1": "CLP $450.000 a $800.000",
+      "fBud2": "CLP $1.000.000 a $1.500.000",
+      "fBud3": "Mais de CLP $1.500.000",
+      "fBud4": "Não temos um piso definido",
+      "fSend": "Enviar pelo WhatsApp →",
+      "h1a": "Vamos falar da",
+      "h1b": "sua marca.",
+      "intro": "Conte-nos o que está acontecendo no seu negócio, na sua marca ou na sua comunicação. Preencha o formulário e escrevemos direto pelo WhatsApp — sem esperas nem mensagens automáticas.",
+      "doneH": "Pronto!",
+      "doneP": "O WhatsApp foi aberto em uma nova aba com a sua mensagem já redigida. Se não abriu, toque no botão novamente.",
+      "doneBtn": "Enviar outra mensagem",
+      "ariaTheme": "Alterar tema",
+      "ariaMenu": "Abrir menu",
+      "fTeam3v": "mais de 20 pessoas",
+      "fTeam4v": "mais de 100 pessoas",
+      "fBud3v": "mais de CLP $1.500.000",
+      "fBud4v": "não temos um piso definido",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "waHello": "Olá CAVA Estudio! Venho pelo site 👋",
+      "waName": "Nome",
+      "waCompany": "Empresa",
+      "waTeam": "Tamanho da equipe",
+      "waIndustry": "Setor",
+      "waBudget": "Orçamento estimado",
+      "docTitle": "Contato | CAVA Estudio",
+      "docDesc": "Conte-nos sobre a sua marca e vamos conversar pelo WhatsApp. Branding, packaging, marketing e desenvolvimento web no Chile desde 2010."
+    }
+  };
+
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidMount() {
+    this._applyLang();
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
+  }
 
   renderVals() {
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
     const dark = this.state.theme === 'dark';
     return {
-      themeLabel: dark ? 'Claro' : 'Oscuro',
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
       themeDotLeft: dark ? '13px' : '1px',
       toggleTheme: () => this.setState((s) => {
         const next = s.theme === 'dark' ? 'light' : 'dark';
@@ -260,13 +437,13 @@ class Component extends DCLogic {
         const form = e.target;
         const data = Object.fromEntries(new FormData(form).entries());
         const lines = [
-          'Hola CAVA Estudio! Vengo desde la web 👋',
+          t.waHello,
           '',
-          `Nombre: ${data.nombre}`,
-          `Empresa: ${data.empresa}`,
-          `Tamaño del equipo: ${data.equipo}`,
-          `Rubro: ${data.rubro}`,
-          `Presupuesto estimado: ${data.presupuesto}`
+          `${t.waName}: ${data.nombre}`,
+          `${t.waCompany}: ${data.empresa}`,
+          `${t.waTeam}: ${data.equipo}`,
+          `${t.waIndustry}: ${data.rubro}`,
+          `${t.waBudget}: ${data.presupuesto}`
         ];
         const msg = encodeURIComponent(lines.join('\n'));
         const url = `https://wa.me/56954621640?text=${msg}`;

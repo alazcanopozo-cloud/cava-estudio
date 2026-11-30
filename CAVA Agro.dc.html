@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
 <script src="./support.js"></script>
 <script src="./image-slot.js"></script>
 <script>
@@ -166,31 +167,45 @@
   <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
     <a href="/" style="display:block; line-height:0;"><img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;"></a>
     <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">INICIO</a>
+      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
       <a href="#chemie" onClick="{{ navToChemie }}" style="text-decoration:none;" style-hover="color:var(--text);">CHEMIE</a>
-      <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="text-decoration:none;" style-hover="color:var(--text);">SOPORTE</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSupport }}</a>
+      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
-    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="Abrir menú" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
   </nav>
   <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
     <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">INICIO</a>
+      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
       <a href="#chemie" onClick="{{ navToChemie }}" style="text-decoration:none;" style-hover="color:var(--text);">CHEMIE</a>
-      <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="text-decoration:none;" style-hover="color:var(--text);">SOPORTE</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSupport }}</a>
+      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
   </sc-if>
 
@@ -198,12 +213,12 @@
   <section id="hero" data-key="hero" ref="{{ refHero }}" style="padding:clamp(48px,9vw,110px) clamp(24px,5vw,64px) clamp(40px,6vw,64px);">
     <div class="reveal {{ revealClsHero }}" style="{{ revealHero }}">
       <div style="font-size:10px; letter-spacing:0.08em; color:var(--secondary); margin-bottom:20px;">CAVA × AGRO</div>
-      <h1 style="font-size:clamp(40px,6vw,88px); line-height:1; letter-spacing:-0.04em; font-weight:400; margin:0 0 clamp(24px,3.5vw,32px); max-width:960px;">Comunicación para una industria que ocurre en <span class="wm-word" data-text="terreno."><span class="wm-word-inner">terreno.</span></span></h1>
+      <h1 style="font-size:clamp(40px,6vw,88px); line-height:1; letter-spacing:-0.04em; font-weight:400; margin:0 0 clamp(24px,3.5vw,32px); max-width:960px;">{{ t.heroH1 }} <span class="wm-word" data-text="{{ t.heroWord }}"><span class="wm-word-inner">{{ t.heroWord }}</span></span></h1>
       <div style="display:flex; gap:clamp(32px,6vw,96px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:15px; line-height:1.5; max-width:480px; color:var(--secondary); margin:0;">Equipo estratégico-creativo externo para empresas del agro con necesidades de comunicación constantes: técnicas, comerciales y audiovisuales.</p>
+        <p style="font-size:15px; line-height:1.5; max-width:480px; color:var(--secondary); margin:0;">{{ t.heroP }}</p>
         <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-end;">
-          <div style="font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-align:right; max-width:280px;">Estrategia · Diseño · Contenido · Audiovisual · Herramientas comerciales · Soporte continuo</div>
-          <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">Conversemos →</a>
+          <div style="font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-align:right; max-width:280px;">{{ t.heroTags }}</div>
+          <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.ctaTalk }}</a>
         </div>
       </div>
     </div>
@@ -216,7 +231,7 @@
         <video ref="{{ heroVideoRef }}" muted="muted" loop="loop" playsinline="playsinline" autoplay="autoplay" preload="none" style="display:block; width:100%; height:clamp(280px,60vw,100vh); object-fit:cover;"></video>
       </sc-if>
       <sc-if value="{{ heroHasImage }}" hint-placeholder-val="{{ true }}">
-        <image-slot id="agro-hero" src="{{ assets.heroImage }}" shape="rect" fit="cover" placeholder="Video mix — campo, terreno, producto, equipo" style="display:block; width:100%; height:clamp(280px,60vw,100vh); background:var(--subtle);"></image-slot>
+        <image-slot id="agro-hero" src="{{ assets.heroImage }}" shape="rect" fit="cover" placeholder="{{ t.altHero }}" style="display:block; width:100%; height:clamp(280px,60vw,100vh); background:var(--subtle);"></image-slot>
       </sc-if>
     </div>
   </section>
@@ -226,12 +241,12 @@
     <div class="reveal {{ revealClsTension }}" style="{{ revealTension }}">
       <div class="split-grid" style="grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(32px,5vw,64px); margin-bottom:clamp(48px,7vw,72px);">
         <div>
-          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">LA TENSIÓN DE LA INDUSTRIA</div>
-          <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:520px;">En el agro, comunicar bien también requiere entender.</h2>
-          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">El desafío no es producir más comunicación: es lograr que información técnica, marca, herramientas comerciales, contenido y presencia en terreno trabajen bajo una misma dirección.</p>
+          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.tensionLabel }}</div>
+          <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:520px;">{{ t.tensionH2 }}</h2>
+          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.tensionP }}</p>
         </div>
         <div>
-          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">ÍNDICE</div>
+          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.index }}</div>
           <sc-for list="{{ tocItems }}" as="toc" hint-placeholder-count="8">
             <a href="#" onClick="{{ navToSection }}" data-key="{{ toc.key }}" style="display:flex; align-items:baseline; gap:16px; padding:12px 0; border-top:1px solid var(--line); text-decoration:none; color:inherit; cursor:pointer;" style-hover="color:var(--secondary);">
               <span style="font-size:12px; color:var(--num);">{{ toc.n }}</span>
@@ -254,17 +269,17 @@
   <!-- 03 EL ROL DE CAVA -->
   <section id="rol-cava" data-key="rolCava" ref="{{ refRolCava }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsRolCava }}" style="{{ revealRolCava }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">EL ROL DE CAVA</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">Un equipo externo que acumula contexto.</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 0 clamp(48px,7vw,64px);">Trabajar proyecto a proyecto genera fragmentación y pérdida de contexto. Nuestro modelo de soporte continuo integra al equipo, entendiendo productos y prioridades para responder desde una misma dirección.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.roleLabel }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">{{ t.roleH2 }}</h2>
+      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 0 clamp(48px,7vw,64px);">{{ t.roleP }}</p>
       <div class="flow-chain" style="margin-bottom:clamp(32px,5vw,48px);">
-        <span class="step">CLIENTE</span><span class="arrow">→</span>
-        <span class="step">CONTEXTO</span><span class="arrow">→</span>
-        <span class="step">ESTRATEGIA + DISEÑO</span><span class="arrow">→</span>
-        <span class="step">IMPLEMENTACIÓN</span><span class="arrow">→</span>
-        <span class="step">APRENDIZAJE</span>
+        <span class="step">{{ t.flowClient }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.flowContext }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.flowStrategy }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.flowImpl }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.flowLearn }}</span>
       </div>
-      <p style="font-size:clamp(18px,2vw,24px); line-height:1.35; letter-spacing:-0.01em; font-weight:400; max-width:680px; margin:0;">Mientras más conocemos el negocio, menos tiempo se pierde explicándolo en cada encargo.</p>
+      <p style="font-size:clamp(18px,2vw,24px); line-height:1.35; letter-spacing:-0.01em; font-weight:400; max-width:680px; margin:0;">{{ t.roleClose }}</p>
     </div>
   </section>
 
@@ -272,18 +287,18 @@
   <section id="chemie" data-key="chemieIntro" ref="{{ refChemieIntro }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsChemieIntro }}" style="{{ revealChemieIntro }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px); align-items:center;">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">CASO / {{ chemieName }}</div>
-        <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:520px;">Más que resolver encargos: construir continuidad.</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">Durante más de un año acompañamos a {{ chemieName }} en necesidades de comunicación técnica, comercial y digital, construyendo contexto sobre la compañía en vez de abordar cada requerimiento como un proyecto independiente.</p>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.caseWord }} / {{ chemieName }}</div>
+        <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:520px;">{{ t.chemieH2 }}</h2>
+        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.chemieP1 }} {{ chemieName }} {{ t.chemieP2 }}</p>
       </div>
-      <image-slot id="agro-chemie-hero" src="{{ assets.chemieHero }}" shape="rect" fit="contain" placeholder="Ficha de producto — Sunclear" style="display:block; width:100%; aspect-ratio:6/5; background:var(--subtle);"></image-slot>
+      <image-slot id="agro-chemie-hero" src="{{ assets.chemieHero }}" shape="rect" fit="contain" placeholder="{{ t.altSunclear }}" style="display:block; width:100%; aspect-ratio:6/5; background:var(--subtle);"></image-slot>
     </div>
   </section>
 
   <!-- 05 MUCHAS NECESIDADES. UN MISMO EQUIPO -->
   <section data-key="necesidades" ref="{{ refNecesidades }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsNecesidades }}" style="{{ revealNecesidades }}">
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(48px,7vw,72px); max-width:640px;">Muchas necesidades. Un mismo equipo.</h2>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(48px,7vw,72px); max-width:640px;">{{ t.needsH2 }}</h2>
 
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(40px,5vw,48px) 32px; margin-bottom:clamp(56px,8vw,80px);">
         <sc-for list="{{ needs }}" as="nd" hint-placeholder-count="5">
@@ -296,16 +311,16 @@
       </div>
 
       <div style="border-top:1px solid var(--line); padding-top:clamp(32px,5vw,44px);">
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">PIEZAS DEL TRABAJO DESARROLLADO</div>
+        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.piecesLabel }}</div>
         <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:20px;">
-          <image-slot id="agro-explicar-1" src="{{ assets.explicar1 }}" shape="rect" fit="cover" placeholder="Ficha técnica — Brot-Up" style="display:block; width:100%; aspect-ratio:3/4; background:var(--subtle);"></image-slot>
-          <image-slot id="agro-explicar-2" src="{{ assets.explicar2 }}" shape="rect" fit="cover" placeholder="Ficha técnica — BC-1000" style="display:block; width:100%; aspect-ratio:3/4; background:var(--subtle);"></image-slot>
-          <image-slot id="agro-vender-1" src="{{ assets.vender1 }}" shape="rect" fit="cover" placeholder="Folleto — Calciochem 80-20" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
-          <image-slot id="agro-diferenciar-1" src="{{ assets.diferenciar1 }}" shape="rect" fit="cover" placeholder="Logo de producto — Rootchem" style="display:block; width:100%; aspect-ratio:4/5; background:var(--subtle);"></image-slot>
+          <image-slot id="agro-explicar-1" src="{{ assets.explicar1 }}" shape="rect" fit="cover" placeholder="{{ t.altBrot }}" style="display:block; width:100%; aspect-ratio:3/4; background:var(--subtle);"></image-slot>
+          <image-slot id="agro-explicar-2" src="{{ assets.explicar2 }}" shape="rect" fit="cover" placeholder="{{ t.altBc }}" style="display:block; width:100%; aspect-ratio:3/4; background:var(--subtle);"></image-slot>
+          <image-slot id="agro-vender-1" src="{{ assets.vender1 }}" shape="rect" fit="cover" placeholder="{{ t.altCalcio }}" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
+          <image-slot id="agro-diferenciar-1" src="{{ assets.diferenciar1 }}" shape="rect" fit="cover" placeholder="{{ t.altRoot }}" style="display:block; width:100%; aspect-ratio:4/5; background:var(--subtle);"></image-slot>
           <image-slot id="agro-presencia-1" src="{{ assets.presencia1 }}" shape="rect" fit="cover" placeholder="Instagram — Aminochem M.O" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
           <image-slot id="agro-presencia-3" src="{{ assets.presencia3 }}" shape="rect" fit="cover" placeholder="Instagram — Calciochem Flow" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
           <image-slot id="agro-presencia-4" src="{{ assets.presencia4 }}" shape="rect" fit="cover" placeholder="Instagram — Calciochem 80-20" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
-          <image-slot id="agro-vender-3" src="{{ assets.vender3 }}" shape="rect" fit="cover" placeholder="Pieza — Sunclear cerezos" style="display:block; width:100%; aspect-ratio:4/5; background:var(--subtle);"></image-slot>
+          <image-slot id="agro-vender-3" src="{{ assets.vender3 }}" shape="rect" fit="cover" placeholder="{{ t.altSunCerezos }}" style="display:block; width:100%; aspect-ratio:4/5; background:var(--subtle);"></image-slot>
         </div>
       </div>
     </div>
@@ -314,16 +329,16 @@
   <!-- 18 MICRO CTA -->
   <section data-key="microCta1" ref="{{ refMicroCta1 }}" style="padding:clamp(40px,6vw,56px) clamp(24px,5vw,64px); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
     <div class="reveal {{ revealClsMicroCta1 }}" style="{{ revealMicroCta1 }}; display:flex; gap:20px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
-      <p style="font-size:clamp(17px,1.8vw,21px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">¿Tienen necesidades similares en su equipo?</p>
-      <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="font-size:10px; letter-spacing:0.05em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px; white-space:nowrap;" style-hover="color:var(--text);">Hablemos de soporte →</a>
+      <p style="font-size:clamp(17px,1.8vw,21px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">{{ t.microQ }}</p>
+      <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="font-size:10px; letter-spacing:0.05em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px; white-space:nowrap;" style-hover="color:var(--text);">{{ t.microCta }}</a>
     </div>
   </section>
 
   <!-- 12 LO QUE HEMOS APRENDIDO DEL AGRO -->
   <section data-key="aprendizajes" ref="{{ refAprendizajes }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsAprendizajes }}" style="{{ revealAprendizajes }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">LO QUE HEMOS APRENDIDO</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:640px;">Algunos desafíos se repiten.</h2>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.learnedLabel }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:640px;">{{ t.learnedH2 }}</h2>
       <sc-for list="{{ insights }}" as="ins" hint-placeholder-count="4">
         <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,2.4fr); gap:24px; padding:clamp(20px,3vw,28px) 0; border-top:1px solid var(--line);">
           <div style="font-size:12px; color:var(--num);">{{ ins.n }}</div>
@@ -339,67 +354,67 @@
   <!-- 12B MARCAS CHEMIE -->
   <section data-key="chemieMarcas" ref="{{ refChemieMarcas }}" style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
     <div class="reveal {{ revealClsChemieMarcas }}" style="{{ revealChemieMarcas }}">
-      <image-slot id="agro-chemie-logos" src="{{ assets.chemieLogos }}" shape="rect" fit="cover" placeholder="Marcas CHEMIE Agro" style="display:block; width:100%; height:clamp(120px,18vw,220px); background:var(--subtle);"></image-slot>
+      <image-slot id="agro-chemie-logos" src="{{ assets.chemieLogos }}" shape="rect" fit="cover" placeholder="{{ t.altMarcas }}" style="display:block; width:100%; height:clamp(120px,18vw,220px); background:var(--subtle);"></image-slot>
     </div>
   </section>
 
   <!-- 13 SOPORTE CONTINUO + CÓMO FUNCIONA -->
   <section id="soporte-continuo" data-key="soporteContinuo" ref="{{ refSoporteContinuo }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px) 0; border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsSoporteContinuo }}" style="{{ revealSoporteContinuo }}; text-align:center;">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">SOPORTE CONTINUO CAVA</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 auto 20px; max-width:760px;">Un equipo que ya conoce el contexto cuando aparece el próximo desafío.</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 auto clamp(40px,6vw,56px);">Una presentación, una ficha, una feria, una grabación: las necesidades no esperan. Respondemos desde un equipo que ya conoce tu marca, tus productos y tus prioridades.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.supportLabel }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 auto 20px; max-width:760px;">{{ t.supportH2 }}</h2>
+      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:560px; margin:0 auto clamp(40px,6vw,56px);">{{ t.supportP }}</p>
       <div class="flow-chain" style="justify-content:center; margin-bottom:clamp(32px,5vw,44px);">
-        <span class="step">ENTENDEMOS</span><span class="arrow">→</span>
-        <span class="step">PRIORIZAMOS</span><span class="arrow">→</span>
-        <span class="step">PRODUCIMOS</span><span class="arrow">→</span>
-        <span class="step">ACTIVAMOS</span><span class="arrow">→</span>
-        <span class="step">APRENDEMOS</span>
+        <span class="step">{{ t.stepUnderstand }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.stepPrioritize }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.stepProduce }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.stepActivate }}</span><span class="arrow">→</span>
+        <span class="step">{{ t.stepLearn }}</span>
       </div>
-      <p style="font-size:clamp(18px,2vw,24px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; max-width:640px; margin:0 auto; border-top:1px solid var(--line); padding-top:clamp(24px,3.5vw,32px);">No se trata de pedir más piezas. Se trata de tener un equipo capaz de responder mejor.</p>
+      <p style="font-size:clamp(18px,2vw,24px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; max-width:640px; margin:0 auto; border-top:1px solid var(--line); padding-top:clamp(24px,3.5vw,32px);">{{ t.supportClose }}</p>
     </div>
   </section>
 
   <!-- 15 QUÉ PUEDE RESOLVER CAVA -->
   <section data-key="capacidades" ref="{{ refCapacidades }}" style="padding:clamp(56px,8vw,80px) clamp(24px,5vw,64px) 0;">
     <div class="reveal {{ revealClsCapacidades }}" style="{{ revealCapacidades }}; border-top:1px solid var(--line); padding-top:clamp(40px,6vw,56px);">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">QUÉ PUEDE RESOLVER CAVA</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:720px;">Una misma dirección para necesidades muy distintas.</h2>
-      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,56px);">No todas las empresas necesitan todo esto. Empezamos por la brecha más relevante para tu negocio.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.capLabel }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:720px;">{{ t.capH2 }}</h2>
+      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,56px);">{{ t.capP }}</p>
       <div class="services-grid">
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">ESTRATEGIA</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.capStrategy }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Ordenamiento de mensajes</li>
-            <li style="font-size:14px; line-height:1.4;">Campañas</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap1 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap2 }}</li>
             <li style="font-size:14px; line-height:1.4;">Benchmark</li>
-            <li style="font-size:14px; line-height:1.4;">Soporte estratégico</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap3 }}</li>
           </ul>
         </div>
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">HERRAMIENTAS COMERCIALES</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.capTools }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Fichas técnicas</li>
-            <li style="font-size:14px; line-height:1.4;">Presentaciones y catálogos</li>
-            <li style="font-size:14px; line-height:1.4;">Identidad de productos</li>
-            <li style="font-size:14px; line-height:1.4;">Material para eventos</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap4 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap5 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap6 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap7 }}</li>
           </ul>
         </div>
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">CONTENIDO Y AUDIOVISUAL</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.capContent }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">LinkedIn e Instagram</li>
-            <li style="font-size:14px; line-height:1.4;">Fotografía y video de producto</li>
-            <li style="font-size:14px; line-height:1.4;">Registros en campo</li>
-            <li style="font-size:14px; line-height:1.4;">Cobertura de actividades</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.capLi }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap8 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap9 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap10 }}</li>
           </ul>
         </div>
         <div>
           <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">DIGITAL</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Landing pages y sitios web</li>
-            <li style="font-size:14px; line-height:1.4;">Herramientas digitales</li>
-            <li style="font-size:14px; line-height:1.4;">Recursos comerciales online</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap11 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap12 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.cap13 }}</li>
           </ul>
         </div>
       </div>
@@ -409,18 +424,18 @@
   <!-- 16 MODELO DE COLABORACIÓN -->
   <section data-key="colaboracion" ref="{{ refColaboracion }}" style="padding:clamp(56px,8vw,80px) clamp(24px,5vw,64px) clamp(64px,10vw,120px);">
     <div class="reveal {{ revealClsColaboracion }}" style="{{ revealColaboracion }}; border-top:1px solid var(--line); padding-top:clamp(40px,6vw,56px);">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">MODELO DE COLABORACIÓN</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:760px;">Podemos entrar por un proyecto. El valor aparece cuando construimos contexto.</h2>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.collabLabel }}</div>
+      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 clamp(40px,6vw,56px); max-width:760px;">{{ t.collabH2 }}</h2>
       <div class="split-grid" style="grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,40px);">
         <div style="border-top:1px solid var(--line); padding-top:24px;">
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">PROYECTO</div>
-          <div style="font-size:clamp(19px,2vw,24px); font-weight:400; letter-spacing:-0.01em; margin-bottom:14px;">Para necesidades específicas.</div>
-          <p style="font-size:13px; line-height:1.6; color:var(--secondary); margin:0;">Campaña · Video · Catálogo · Presentación · Sitio · Sistema de fichas.</p>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">{{ t.collabProject }}</div>
+          <div style="font-size:clamp(19px,2vw,24px); font-weight:400; letter-spacing:-0.01em; margin-bottom:14px;">{{ t.collabProjectT }}</div>
+          <p style="font-size:13px; line-height:1.6; color:var(--secondary); margin:0;">{{ t.collabProjectP }}</p>
         </div>
         <div style="border-top:1px solid var(--text); padding-top:24px;">
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">SOPORTE CONTINUO</div>
-          <div style="font-size:clamp(19px,2vw,24px); font-weight:400; letter-spacing:-0.01em; margin-bottom:14px;">Para empresas con necesidades frecuentes.</div>
-          <p style="font-size:13px; line-height:1.6; color:var(--secondary); margin:0;">Velocidad · Consistencia · Múltiples capacidades · Criterio · Coordinación · Continuidad.</p>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">{{ t.collabSupport }}</div>
+          <div style="font-size:clamp(19px,2vw,24px); font-weight:400; letter-spacing:-0.01em; margin-bottom:14px;">{{ t.collabSupportT }}</div>
+          <p style="font-size:13px; line-height:1.6; color:var(--secondary); margin:0;">{{ t.collabSupportP }}</p>
         </div>
       </div>
     </div>
@@ -430,12 +445,12 @@
   <section id="contacto" data-key="contacto" ref="{{ refContacto }}" style="position:relative; overflow:hidden; padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px) clamp(40px,6vw,64px); border-top:1px solid var(--line);">
     <img src="assets/logos/cava-sintesis.png" alt="" class="theme-invert" style="position:absolute; top:50%; right:clamp(-40px,2vw,40px); transform:translateY(-50%); width:clamp(280px,32vw,440px); height:auto; opacity:0.04; pointer-events:none;">
     <div class="reveal {{ revealClsContacto }}" style="{{ revealContacto }}; position:relative;">
-      <h2 style="font-size:clamp(32px,4.6vw,64px); line-height:1.05; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:820px;">Si tu equipo tiene más necesidades de comunicación que capacidad para resolverlas, conversemos.</h2>
+      <h2 style="font-size:clamp(32px,4.6vw,64px); line-height:1.05; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:820px;">{{ t.ctaH2 }}</h2>
       <div style="display:flex; gap:clamp(24px,5vw,64px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:14px; line-height:1.55; max-width:460px; color:var(--secondary); margin:0;">Podemos integrarnos como un equipo estratégico-creativo externo para ayudarte a ordenar prioridades y responder a las necesidades de marca, comercial, contenido y comunicación que aparecen durante el año.</p>
+        <p style="font-size:14px; line-height:1.55; max-width:460px; color:var(--secondary); margin:0;">{{ t.ctaP }}</p>
         <div style="display:flex; flex-direction:column; gap:12px; align-items:flex-end;">
-          <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">Conversemos →</a>
-          <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px; white-space:nowrap;" style-hover="color:var(--text);">Conoce cómo funciona el soporte CAVA</a>
+          <a href="https://wa.me/56954621640?text={{ waMessageAgro }}" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.ctaTalk }}</a>
+          <a href="#soporte-continuo" onClick="{{ navToSoporte }}" style="font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px; white-space:nowrap;" style-hover="color:var(--text);">{{ t.ctaHow }}</a>
         </div>
       </div>
     </div>
@@ -444,17 +459,17 @@
   <!-- 19 CRÉDITOS -->
   <section data-key="creditos" ref="{{ refCreditos }}" style="padding:clamp(48px,7vw,72px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCreditos }}" style="{{ revealCreditos }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:clamp(28px,4vw,40px);">CRÉDITOS</div>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:clamp(28px,4vw,40px);">{{ t.creditsLabel }}</div>
       <div class="split-grid" style="grid-template-columns:1fr 1fr; gap:clamp(32px,5vw,56px);">
         <div>
           <div style="font-size:11px; letter-spacing:0.04em; color:var(--secondary); margin-bottom:12px;">{{ chemieName }}</div>
-          <div style="font-size:13px; line-height:1.4; margin-bottom:16px;">Cliente: {{ chemieName }}</div>
-          <p style="font-size:12px; line-height:1.7; color:var(--secondary); margin:0;">Soporte creativo continuo · Diseño · Herramientas comerciales · Fichas técnicas · Identidad de productos · Contenido · Comunicación digital · Audiovisual.</p>
+          <div style="font-size:13px; line-height:1.4; margin-bottom:16px;">{{ t.client }}: {{ chemieName }}</div>
+          <p style="font-size:12px; line-height:1.7; color:var(--secondary); margin:0;">{{ t.credit1 }}</p>
         </div>
         <div>
           <div style="font-size:11px; letter-spacing:0.04em; color:var(--secondary); margin-bottom:12px;">{{ rovensaName }}</div>
-          <div style="font-size:13px; line-height:1.4; margin-bottom:16px;">Cliente: {{ rovensaName }}</div>
-          <p style="font-size:12px; line-height:1.7; color:var(--secondary); margin:0;">Producción audiovisual · Registro en terreno · Edición y desarrollo de contenido.</p>
+          <div style="font-size:13px; line-height:1.4; margin-bottom:16px;">{{ t.client }}: {{ rovensaName }}</div>
+          <p style="font-size:12px; line-height:1.7; color:var(--secondary); margin:0;">{{ t.credit2 }}</p>
         </div>
       </div>
     </div>
@@ -467,7 +482,7 @@
       <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
       <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
     </div>
-    <span>Pensar / Decir / Hacer.</span>
+    <span>{{ t.footerTag }}</span>
   </footer>
 
 </div>
@@ -475,7 +490,349 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { visible: { hero: true }, mobileMenuOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), visible: { hero: true }, mobileMenuOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "navHome": "INICIO",
+      "navSupport": "SOPORTE",
+      "navContact": "CONTACTO",
+      "footerTag": "Pensar / Decir / Hacer.",
+      "heroH1": "Comunicación para una industria que ocurre en",
+      "heroWord": "terreno.",
+      "heroP": "Equipo estratégico-creativo externo para empresas del agro con necesidades de comunicación constantes: técnicas, comerciales y audiovisuales.",
+      "heroTags": "Estrategia · Diseño · Contenido · Audiovisual · Herramientas comerciales · Soporte continuo",
+      "ctaTalk": "Conversemos →",
+      "tensionLabel": "LA TENSIÓN DE LA INDUSTRIA",
+      "tensionH2": "En el agro, comunicar bien también requiere entender.",
+      "tensionP": "El desafío no es producir más comunicación: es lograr que información técnica, marca, herramientas comerciales, contenido y presencia en terreno trabajen bajo una misma dirección.",
+      "index": "ÍNDICE",
+      "roleLabel": "EL ROL DE CAVA",
+      "roleH2": "Un equipo externo que acumula contexto.",
+      "roleP": "Trabajar proyecto a proyecto genera fragmentación y pérdida de contexto. Nuestro modelo de soporte continuo integra al equipo, entendiendo productos y prioridades para responder desde una misma dirección.",
+      "flowClient": "CLIENTE",
+      "flowContext": "CONTEXTO",
+      "flowStrategy": "ESTRATEGIA + DISEÑO",
+      "flowImpl": "IMPLEMENTACIÓN",
+      "flowLearn": "APRENDIZAJE",
+      "roleClose": "Mientras más conocemos el negocio, menos tiempo se pierde explicándolo en cada encargo.",
+      "chemieH2": "Más que resolver encargos: construir continuidad.",
+      "needsH2": "Muchas necesidades. Un mismo equipo.",
+      "piecesLabel": "PIEZAS DEL TRABAJO DESARROLLADO",
+      "microQ": "¿Tienen necesidades similares en su equipo?",
+      "microCta": "Hablemos de soporte →",
+      "learnedLabel": "LO QUE HEMOS APRENDIDO",
+      "learnedH2": "Algunos desafíos se repiten.",
+      "supportLabel": "SOPORTE CONTINUO CAVA",
+      "supportH2": "Un equipo que ya conoce el contexto cuando aparece el próximo desafío.",
+      "supportP": "Una presentación, una ficha, una feria, una grabación: las necesidades no esperan. Respondemos desde un equipo que ya conoce tu marca, tus productos y tus prioridades.",
+      "stepUnderstand": "ENTENDEMOS",
+      "stepPrioritize": "PRIORIZAMOS",
+      "stepProduce": "PRODUCIMOS",
+      "stepActivate": "ACTIVAMOS",
+      "stepLearn": "APRENDEMOS",
+      "supportClose": "No se trata de pedir más piezas. Se trata de tener un equipo capaz de responder mejor.",
+      "capLabel": "QUÉ PUEDE RESOLVER CAVA",
+      "capH2": "Una misma dirección para necesidades muy distintas.",
+      "capP": "No todas las empresas necesitan todo esto. Empezamos por la brecha más relevante para tu negocio.",
+      "capStrategy": "ESTRATEGIA",
+      "capTools": "HERRAMIENTAS COMERCIALES",
+      "capContent": "CONTENIDO Y AUDIOVISUAL",
+      "cap1": "Ordenamiento de mensajes",
+      "cap2": "Campañas",
+      "cap3": "Soporte estratégico",
+      "cap4": "Fichas técnicas",
+      "cap5": "Presentaciones y catálogos",
+      "cap6": "Identidad de productos",
+      "cap7": "Material para eventos",
+      "capLi": "LinkedIn e Instagram",
+      "cap8": "Fotografía y video de producto",
+      "cap9": "Registros en campo",
+      "cap10": "Cobertura de actividades",
+      "cap11": "Landing pages y sitios web",
+      "cap12": "Herramientas digitales",
+      "cap13": "Recursos comerciales online",
+      "collabLabel": "MODELO DE COLABORACIÓN",
+      "collabH2": "Podemos entrar por un proyecto. El valor aparece cuando construimos contexto.",
+      "collabProject": "PROYECTO",
+      "collabProjectT": "Para necesidades específicas.",
+      "collabProjectP": "Campaña · Video · Catálogo · Presentación · Sitio · Sistema de fichas.",
+      "collabSupport": "SOPORTE CONTINUO",
+      "collabSupportT": "Para empresas con necesidades frecuentes.",
+      "collabSupportP": "Velocidad · Consistencia · Múltiples capacidades · Criterio · Coordinación · Continuidad.",
+      "ctaH2": "Si tu equipo tiene más necesidades de comunicación que capacidad para resolverlas, conversemos.",
+      "ctaP": "Podemos integrarnos como un equipo estratégico-creativo externo para ayudarte a ordenar prioridades y responder a las necesidades de marca, comercial, contenido y comunicación que aparecen durante el año.",
+      "ctaHow": "Conoce cómo funciona el soporte CAVA",
+      "creditsLabel": "CRÉDITOS",
+      "credit1": "Soporte creativo continuo · Diseño · Herramientas comerciales · Fichas técnicas · Identidad de productos · Contenido · Comunicación digital · Audiovisual.",
+      "credit2": "Producción audiovisual · Registro en terreno · Edición y desarrollo de contenido.",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "altHero": "Video mix — campo, terreno, producto, equipo",
+      "altSunclear": "Ficha de producto — Sunclear",
+      "altBrot": "Ficha técnica — Brot-Up",
+      "altBc": "Ficha técnica — BC-1000",
+      "altCalcio": "Folleto — Calciochem 80-20",
+      "altRoot": "Logo de producto — Rootchem",
+      "altSunCerezos": "Pieza — Sunclear cerezos",
+      "altMarcas": "Marcas CHEMIE Agro",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "docTitle": "CAVA x Agro | Estrategia, Diseño y Soporte Creativo",
+      "docDesc": "Conoce cómo CAVA acompaña a empresas del agro con comunicación técnica, comercial y audiovisual, con soporte creativo continuo.",
+      "waMessage": "Hola CAVA, vi su trabajo en la industria agro y me gustaría conocer cómo funciona su modelo de soporte.",
+      "client": "Cliente",
+      "toc": ["La tensión de la industria", "El rol de CAVA", "Caso CHEMIE Agro", "Muchas necesidades, un mismo equipo", "Soporte continuo", "Qué puede resolver CAVA"],
+      "needs": [
+        {"title": "Explicar", "desc": "El diseño no compite con la información técnica: la jerarquiza."},
+        {"title": "Vender", "desc": "Una herramienta comercial debe ayudar a explicar, no solo verse ordenada."},
+        {"title": "Diferenciar", "desc": "Códigos propios por producto, sin perder relación con la compañía."},
+        {"title": "Mantener presencia", "desc": "Un mismo mensaje adaptado a cada audiencia y canal."},
+        {"title": "Mostrar", "desc": "Audiovisual para acercar producto, expertise y terreno."}
+      ],
+      "tensions": [
+        {"label": "TÉCNICO", "desc": "La información debe ser precisa y entendible."},
+        {"label": "COMERCIAL", "desc": "El equipo necesita herramientas capaces de explicar y vender."},
+        {"label": "MARCA", "desc": "Cada interacción debe seguir construyendo reconocimiento y coherencia."}
+      ],
+      "insights": [
+        {"title": "Lo técnico necesita jerarquía.", "desc": "Más información no necesariamente significa mayor claridad."},
+        {"title": "El campo genera contenido difícil de reemplazar.", "desc": "Especialistas, cultivos y pruebas entregan credibilidad que una pieza puramente gráfica no puede simular."},
+        {"title": "Las necesidades cambian con la temporada.", "desc": "Productos, cultivos, eventos y prioridades comerciales generan requerimientos durante todo el año."},
+        {"title": "La continuidad mejora la respuesta.", "desc": "Con contexto acumulado, el equipo creativo toma mejores decisiones con más autonomía y coherencia."}
+      ],
+      "caseWord": "CASO",
+      "chemieP1": "Durante más de un año acompañamos a",
+      "chemieP2": "en necesidades de comunicación técnica, comercial y digital, construyendo contexto sobre la compañía en vez de abordar cada requerimiento como un proyecto independiente."
+    },
+    en: {
+      "navHome": "HOME",
+      "navSupport": "SUPPORT",
+      "navContact": "CONTACT",
+      "footerTag": "Think / Say / Do.",
+      "heroH1": "Communication for an industry that happens in the",
+      "heroWord": "field.",
+      "heroP": "An external strategic-creative team for agribusiness companies with constant communication needs: technical, commercial and audiovisual.",
+      "heroTags": "Strategy · Design · Content · Audiovisual · Sales tools · Ongoing support",
+      "ctaTalk": "Let’s talk →",
+      "tensionLabel": "THE INDUSTRY’S TENSION",
+      "tensionH2": "In agribusiness, communicating well also requires understanding.",
+      "tensionP": "The challenge is not to produce more communication: it is to get technical information, brand, sales tools, content and presence in the field working under one direction.",
+      "index": "INDEX",
+      "roleLabel": "THE ROLE OF CAVA",
+      "roleH2": "An external team that builds up context.",
+      "roleP": "Working project by project creates fragmentation and loss of context. Our ongoing-support model embeds the team, understanding products and priorities so we can respond from a single direction.",
+      "flowClient": "CLIENT",
+      "flowContext": "CONTEXT",
+      "flowStrategy": "STRATEGY + DESIGN",
+      "flowImpl": "IMPLEMENTATION",
+      "flowLearn": "LEARNING",
+      "roleClose": "The more we know the business, the less time is lost explaining it on every assignment.",
+      "chemieH2": "More than solving assignments: building continuity.",
+      "needsH2": "Many needs. One team.",
+      "piecesLabel": "PIECES FROM THE WORK DEVELOPED",
+      "microQ": "Does your team have similar needs?",
+      "microCta": "Let’s talk about support →",
+      "learnedLabel": "WHAT WE HAVE LEARNED",
+      "learnedH2": "Some challenges repeat themselves.",
+      "supportLabel": "CAVA ONGOING SUPPORT",
+      "supportH2": "A team that already knows the context when the next challenge appears.",
+      "supportP": "A presentation, a data sheet, a trade fair, a shoot: needs don’t wait. We respond as a team that already knows your brand, your products and your priorities.",
+      "stepUnderstand": "WE UNDERSTAND",
+      "stepPrioritize": "WE PRIORITIZE",
+      "stepProduce": "WE PRODUCE",
+      "stepActivate": "WE ACTIVATE",
+      "stepLearn": "WE LEARN",
+      "supportClose": "It’s not about asking for more pieces. It’s about having a team able to respond better.",
+      "capLabel": "WHAT CAVA CAN SOLVE",
+      "capH2": "One direction for very different needs.",
+      "capP": "Not every company needs all of this. We start with the gap that matters most for your business.",
+      "capStrategy": "STRATEGY",
+      "capTools": "SALES TOOLS",
+      "capContent": "CONTENT AND AUDIOVISUAL",
+      "cap1": "Message organization",
+      "cap2": "Campaigns",
+      "cap3": "Strategic support",
+      "cap4": "Technical data sheets",
+      "cap5": "Presentations and catalogs",
+      "cap6": "Product identity",
+      "cap7": "Event materials",
+      "capLi": "LinkedIn and Instagram",
+      "cap8": "Product photography and video",
+      "cap9": "Field recordings",
+      "cap10": "Coverage of activities",
+      "cap11": "Landing pages and websites",
+      "cap12": "Digital tools",
+      "cap13": "Online sales resources",
+      "collabLabel": "COLLABORATION MODEL",
+      "collabH2": "We can start with a project. The value appears when we build context.",
+      "collabProject": "PROJECT",
+      "collabProjectT": "For specific needs.",
+      "collabProjectP": "Campaign · Video · Catalog · Presentation · Website · Data-sheet system.",
+      "collabSupport": "ONGOING SUPPORT",
+      "collabSupportT": "For companies with frequent needs.",
+      "collabSupportP": "Speed · Consistency · Multiple capabilities · Judgment · Coordination · Continuity.",
+      "ctaH2": "If your team has more communication needs than capacity to meet them, let’s talk.",
+      "ctaP": "We can join you as an external strategic-creative team to help you set priorities and respond to the brand, commercial, content and communication needs that come up during the year.",
+      "ctaHow": "See how CAVA support works",
+      "creditsLabel": "CREDITS",
+      "credit1": "Ongoing creative support · Design · Sales tools · Technical data sheets · Product identity · Content · Digital communication · Audiovisual.",
+      "credit2": "Audiovisual production · Field recording · Editing and content development.",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "altHero": "Video mix — farmland, field, product, team",
+      "altSunclear": "Product sheet — Sunclear",
+      "altBrot": "Technical data sheet — Brot-Up",
+      "altBc": "Technical data sheet — BC-1000",
+      "altCalcio": "Brochure — Calciochem 80-20",
+      "altRoot": "Product logo — Rootchem",
+      "altSunCerezos": "Piece — Sunclear cherry trees",
+      "altMarcas": "CHEMIE Agro brands",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "docTitle": "CAVA x Agro | Strategy, Design and Creative Support",
+      "docDesc": "See how CAVA supports agribusiness companies with technical, commercial and audiovisual communication, through ongoing creative support.",
+      "waMessage": "Hi CAVA, I saw your work in the agribusiness industry and I’d like to learn how your support model works.",
+      "client": "Client",
+      "toc": ["The industry’s tension", "The role of CAVA", "CHEMIE Agro case", "Many needs, one team", "Ongoing support", "What CAVA can solve"],
+      "needs": [
+        {"title": "Explain", "desc": "Design doesn’t compete with technical information: it gives it hierarchy."},
+        {"title": "Sell", "desc": "A sales tool must help explain, not just look tidy."},
+        {"title": "Differentiate", "desc": "A distinct code for each product, without losing the link to the company."},
+        {"title": "Stay present", "desc": "One message adapted to each audience and channel."},
+        {"title": "Show", "desc": "Audiovisual to bring product, expertise and the field closer."}
+      ],
+      "tensions": [
+        {"label": "TECHNICAL", "desc": "Information must be precise and understandable."},
+        {"label": "COMMERCIAL", "desc": "The team needs tools that can explain and sell."},
+        {"label": "BRAND", "desc": "Every interaction must keep building recognition and coherence."}
+      ],
+      "insights": [
+        {"title": "Technical content needs hierarchy.", "desc": "More information doesn’t necessarily mean more clarity."},
+        {"title": "The field generates content that is hard to replace.", "desc": "Specialists, crops and trials deliver credibility that a purely graphic piece can’t fake."},
+        {"title": "Needs change with the season.", "desc": "Products, crops, events and commercial priorities create requests throughout the year."},
+        {"title": "Continuity improves the response.", "desc": "With accumulated context, the creative team makes better decisions with more autonomy and coherence."}
+      ],
+      "caseWord": "CASE",
+      "chemieP1": "For more than a year we have supported",
+      "chemieP2": "on technical, commercial and digital communication needs, building context about the company instead of treating each request as an independent project."
+    },
+    pt: {
+      "navHome": "INÍCIO",
+      "navSupport": "SUPORTE",
+      "navContact": "CONTATO",
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "heroH1": "Comunicação para uma indústria que acontece em",
+      "heroWord": "campo.",
+      "heroP": "Equipe estratégico-criativa externa para empresas do agro com necessidades constantes de comunicação: técnicas, comerciais e audiovisuais.",
+      "heroTags": "Estratégia · Design · Conteúdo · Audiovisual · Ferramentas comerciais · Suporte contínuo",
+      "ctaTalk": "Vamos conversar →",
+      "tensionLabel": "A TENSÃO DA INDÚSTRIA",
+      "tensionH2": "No agro, comunicar bem também exige entender.",
+      "tensionP": "O desafio não é produzir mais comunicação: é fazer com que informação técnica, marca, ferramentas comerciais, conteúdo e presença em campo trabalhem sob uma mesma direção.",
+      "index": "ÍNDICE",
+      "roleLabel": "O PAPEL DA CAVA",
+      "roleH2": "Uma equipe externa que acumula contexto.",
+      "roleP": "Trabalhar projeto a projeto gera fragmentação e perda de contexto. Nosso modelo de suporte contínuo integra a equipe, entendendo produtos e prioridades para responder a partir de uma mesma direção.",
+      "flowClient": "CLIENTE",
+      "flowContext": "CONTEXTO",
+      "flowStrategy": "ESTRATÉGIA + DESIGN",
+      "flowImpl": "IMPLEMENTAÇÃO",
+      "flowLearn": "APRENDIZADO",
+      "roleClose": "Quanto mais conhecemos o negócio, menos tempo se perde explicando-o a cada demanda.",
+      "chemieH2": "Mais do que resolver demandas: construir continuidade.",
+      "needsH2": "Muitas necessidades. Uma mesma equipe.",
+      "piecesLabel": "PEÇAS DO TRABALHO DESENVOLVIDO",
+      "microQ": "Sua equipe tem necessidades semelhantes?",
+      "microCta": "Vamos falar de suporte →",
+      "learnedLabel": "O QUE APRENDEMOS",
+      "learnedH2": "Alguns desafios se repetem.",
+      "supportLabel": "SUPORTE CONTÍNUO CAVA",
+      "supportH2": "Uma equipe que já conhece o contexto quando surge o próximo desafio.",
+      "supportP": "Uma apresentação, uma ficha, uma feira, uma gravação: as necessidades não esperam. Respondemos a partir de uma equipe que já conhece a sua marca, os seus produtos e as suas prioridades.",
+      "stepUnderstand": "ENTENDEMOS",
+      "stepPrioritize": "PRIORIZAMOS",
+      "stepProduce": "PRODUZIMOS",
+      "stepActivate": "ATIVAMOS",
+      "stepLearn": "APRENDEMOS",
+      "supportClose": "Não se trata de pedir mais peças. Trata-se de ter uma equipe capaz de responder melhor.",
+      "capLabel": "O QUE A CAVA PODE RESOLVER",
+      "capH2": "Uma mesma direção para necessidades muito diferentes.",
+      "capP": "Nem todas as empresas precisam de tudo isso. Começamos pela lacuna mais relevante para o seu negócio.",
+      "capStrategy": "ESTRATÉGIA",
+      "capTools": "FERRAMENTAS COMERCIAIS",
+      "capContent": "CONTEÚDO E AUDIOVISUAL",
+      "cap1": "Organização de mensagens",
+      "cap2": "Campanhas",
+      "cap3": "Suporte estratégico",
+      "cap4": "Fichas técnicas",
+      "cap5": "Apresentações e catálogos",
+      "cap6": "Identidade de produtos",
+      "cap7": "Material para eventos",
+      "capLi": "LinkedIn e Instagram",
+      "cap8": "Fotografia e vídeo de produto",
+      "cap9": "Registros em campo",
+      "cap10": "Cobertura de atividades",
+      "cap11": "Landing pages e sites",
+      "cap12": "Ferramentas digitais",
+      "cap13": "Recursos comerciais online",
+      "collabLabel": "MODELO DE COLABORAÇÃO",
+      "collabH2": "Podemos entrar por um projeto. O valor aparece quando construímos contexto.",
+      "collabProject": "PROJETO",
+      "collabProjectT": "Para necessidades específicas.",
+      "collabProjectP": "Campanha · Vídeo · Catálogo · Apresentação · Site · Sistema de fichas.",
+      "collabSupport": "SUPORTE CONTÍNUO",
+      "collabSupportT": "Para empresas com necessidades frequentes.",
+      "collabSupportP": "Velocidade · Consistência · Múltiplas capacidades · Critério · Coordenação · Continuidade.",
+      "ctaH2": "Se a sua equipe tem mais necessidades de comunicação do que capacidade para resolvê-las, vamos conversar.",
+      "ctaP": "Podemos nos integrar como uma equipe estratégico-criativa externa para ajudar a organizar prioridades e responder às necessidades de marca, comerciais, de conteúdo e de comunicação que surgem ao longo do ano.",
+      "ctaHow": "Conheça como funciona o suporte da CAVA",
+      "creditsLabel": "CRÉDITOS",
+      "credit1": "Suporte criativo contínuo · Design · Ferramentas comerciais · Fichas técnicas · Identidade de produtos · Conteúdo · Comunicação digital · Audiovisual.",
+      "credit2": "Produção audiovisual · Registro em campo · Edição e desenvolvimento de conteúdo.",
+      "ariaTheme": "Alterar tema",
+      "ariaMenu": "Abrir menu",
+      "altHero": "Mix de vídeo — campo, terreno, produto, equipe",
+      "altSunclear": "Ficha de produto — Sunclear",
+      "altBrot": "Ficha técnica — Brot-Up",
+      "altBc": "Ficha técnica — BC-1000",
+      "altCalcio": "Folheto — Calciochem 80-20",
+      "altRoot": "Logo de produto — Rootchem",
+      "altSunCerezos": "Peça — Sunclear cerejeiras",
+      "altMarcas": "Marcas CHEMIE Agro",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "docTitle": "CAVA x Agro | Estratégia, Design e Suporte Criativo",
+      "docDesc": "Veja como a CAVA acompanha empresas do agro com comunicação técnica, comercial e audiovisual, com suporte criativo contínuo.",
+      "waMessage": "Olá CAVA, vi o trabalho de vocês na indústria agro e gostaria de conhecer como funciona o modelo de suporte.",
+      "client": "Cliente",
+      "toc": ["A tensão da indústria", "O papel da CAVA", "Caso CHEMIE Agro", "Muitas necessidades, uma mesma equipe", "Suporte contínuo", "O que a CAVA pode resolver"],
+      "needs": [
+        {"title": "Explicar", "desc": "O design não compete com a informação técnica: ele a hierarquiza."},
+        {"title": "Vender", "desc": "Uma ferramenta comercial deve ajudar a explicar, não apenas parecer organizada."},
+        {"title": "Diferenciar", "desc": "Códigos próprios por produto, sem perder a relação com a empresa."},
+        {"title": "Manter presença", "desc": "Uma mesma mensagem adaptada a cada público e canal."},
+        {"title": "Mostrar", "desc": "Audiovisual para aproximar produto, expertise e campo."}
+      ],
+      "tensions": [
+        {"label": "TÉCNICO", "desc": "A informação deve ser precisa e compreensível."},
+        {"label": "COMERCIAL", "desc": "A equipe precisa de ferramentas capazes de explicar e vender."},
+        {"label": "MARCA", "desc": "Cada interação deve continuar construindo reconhecimento e coerência."}
+      ],
+      "insights": [
+        {"title": "O técnico precisa de hierarquia.", "desc": "Mais informação não significa necessariamente mais clareza."},
+        {"title": "O campo gera conteúdo difícil de substituir.", "desc": "Especialistas, cultivos e testes entregam credibilidade que uma peça puramente gráfica não consegue simular."},
+        {"title": "As necessidades mudam com a temporada.", "desc": "Produtos, cultivos, eventos e prioridades comerciais geram demandas ao longo de todo o ano."},
+        {"title": "A continuidade melhora a resposta.", "desc": "Com contexto acumulado, a equipe criativa toma melhores decisões com mais autonomia e coerência."}
+      ],
+      "caseWord": "CASO",
+      "chemieP1": "Durante mais de um ano acompanhamos a",
+      "chemieP2": "em necessidades de comunicação técnica, comercial e digital, construindo contexto sobre a empresa em vez de abordar cada solicitação como um projeto independente."
+    }
+  };
   _els = {};
 
   // Confirm exact legal names before publishing: "CHEMIE Agro" (not "CHEMI
@@ -536,6 +893,7 @@ class Component extends DCLogic {
   }
 
   componentDidMount() {
+    this._applyLang();
     this._ioReveal = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) this.setState((s) => ({ visible: { ...s.visible, [e.target.dataset.key]: true } }));
@@ -565,11 +923,31 @@ class Component extends DCLogic {
     if (this._ioVideo) this._ioVideo.disconnect();
   }
 
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
+  }
+
   renderVals() {
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
     const dark = this.state.theme === 'dark';
     const a = this._assets;
     return {
-      themeLabel: dark ? 'Claro' : 'Oscuro',
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
       themeDotLeft: dark ? '13px' : '1px',
       toggleTheme: () => this.setState((s) => {
         const next = s.theme === 'dark' ? 'light' : 'dark';
@@ -586,7 +964,7 @@ class Component extends DCLogic {
       navToContacto: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.scrollToKey('contacto'); },
       chemieName: this._chemieName,
       rovensaName: this._rovensaName,
-      waMessageAgro: encodeURIComponent('Hola CAVA, vi su trabajo en la industria agro y me gustaría conocer cómo funciona su modelo de soporte.'),
+      waMessageAgro: encodeURIComponent(t.waMessage),
       assets: a,
       heroHasVideo: !!a.heroVideo,
       heroHasImage: !a.heroVideo,
@@ -633,32 +1011,10 @@ class Component extends DCLogic {
       refColaboracion: this.mkRef('colaboracion'),
       refContacto: this.mkRef('contacto'),
       refCreditos: this.mkRef('creditos'),
-      tocItems: [
-        { n: '01', label: 'La tensión de la industria', key: 'tension' },
-        { n: '02', label: 'El rol de CAVA', key: 'rolCava' },
-        { n: '03', label: 'Caso CHEMIE Agro', key: 'chemieIntro' },
-        { n: '04', label: 'Muchas necesidades, un mismo equipo', key: 'necesidades' },
-        { n: '05', label: 'Soporte continuo', key: 'soporteContinuo' },
-        { n: '06', label: 'Qué puede resolver CAVA', key: 'capacidades' }
-      ],
-      needs: [
-        { n: '01', title: 'Explicar', desc: 'El diseño no compite con la información técnica: la jerarquiza.' },
-        { n: '02', title: 'Vender', desc: 'Una herramienta comercial debe ayudar a explicar, no solo verse ordenada.' },
-        { n: '03', title: 'Diferenciar', desc: 'Códigos propios por producto, sin perder relación con la compañía.' },
-        { n: '04', title: 'Mantener presencia', desc: 'Un mismo mensaje adaptado a cada audiencia y canal.' },
-        { n: '05', title: 'Mostrar', desc: 'Audiovisual para acercar producto, expertise y terreno.' }
-      ],
-      tensions: [
-        { label: 'TÉCNICO', desc: 'La información debe ser precisa y entendible.' },
-        { label: 'COMERCIAL', desc: 'El equipo necesita herramientas capaces de explicar y vender.' },
-        { label: 'MARCA', desc: 'Cada interacción debe seguir construyendo reconocimiento y coherencia.' }
-      ],
-      insights: [
-        { n: '01', title: 'Lo técnico necesita jerarquía.', desc: 'Más información no necesariamente significa mayor claridad.' },
-        { n: '02', title: 'El campo genera contenido difícil de reemplazar.', desc: 'Especialistas, cultivos y pruebas entregan credibilidad que una pieza puramente gráfica no puede simular.' },
-        { n: '03', title: 'Las necesidades cambian con la temporada.', desc: 'Productos, cultivos, eventos y prioridades comerciales generan requerimientos durante todo el año.' },
-        { n: '04', title: 'La continuidad mejora la respuesta.', desc: 'Con contexto acumulado, el equipo creativo toma mejores decisiones con más autonomía y coherencia.' }
-      ]
+      tocItems: ['tension', 'rolCava', 'chemieIntro', 'necesidades', 'soporteContinuo', 'capacidades'].map((key, i) => ({ n: String(i + 1).padStart(2, '0'), label: t.toc[i], key })),
+      needs: t.needs.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x })),
+      tensions: t.tensions,
+      insights: t.insights.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x }))
     };
   }
 }

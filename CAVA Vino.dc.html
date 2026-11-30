@@ -216,9 +216,9 @@
         <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px; font-size:10px; letter-spacing:0.06em;">
           <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
           <span style="color:var(--subtle);">/</span>
-          <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
-          <span style="color:var(--subtle);">/</span>
           <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+          <span style="color:var(--subtle);">/</span>
+          <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
         </div>
       </div>
       <h1 style="font-size:clamp(44px,6.4vw,104px); line-height:0.98; letter-spacing:-0.04em; font-weight:400; margin:0 0 clamp(24px,3.5vw,36px); max-width:920px;">{{ t.heroH1a }}<br>{{ t.heroH1b }}</h1>
@@ -1240,7 +1240,7 @@ class Component extends DCLogic {
     const ok = (v) => v === 'es' || v === 'pt' || v === 'en';
     try {
       const q = new URLSearchParams(window.location.search).get('lang');
-      if (q && ok(q.toLowerCase().slice(0, 2))) return q.toLowerCase().slice(0, 2);
+      if (q && ok(q.toLowerCase().slice(0, 2))) { try { localStorage.setItem('cava-lang', q.toLowerCase().slice(0, 2)); } catch (e) {} return q.toLowerCase().slice(0, 2); }
       const saved = localStorage.getItem('cava-lang');
       if (ok(saved)) return saved;
       if (((navigator.language || '') + '').toLowerCase().indexOf('pt') === 0) return 'pt';

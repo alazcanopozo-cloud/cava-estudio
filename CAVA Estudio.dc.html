@@ -36,6 +36,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
 <script src="./support.js"></script>
 <script src="./image-slot.js"></script>
 <script>
@@ -295,51 +296,65 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
     <img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;">
     <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
-      <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">SERVICIOS</a>
-      <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">PORTAFOLIO</a>
-      <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">MÉTODO</a>
-      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
-    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="Abrir menú" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
   </nav>
   <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
     <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
-      <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">SERVICIOS</a>
-      <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">PORTAFOLIO</a>
-      <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">MÉTODO</a>
-      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">CONTACTO</a>
-      <button onClick="{{ toggleTheme }}" aria-label="Cambiar tema" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+      <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
         </span>
         {{ themeLabel }}
       </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
     </div>
   </sc-if>
 
   <!-- 01 HERO -->
   <section id="home" data-key="home" ref="{{ refHome }}" style="padding:clamp(64px,12vw,140px) clamp(24px,5vw,64px) clamp(56px,8vw,96px);">
     <div class="reveal {{ revealClsHome }}" style="{{ revealHome }}">
-      <h1 style="font-size:clamp(64px,8vw,140px); line-height:0.88; letter-spacing:-0.045em; font-weight:400; margin:0 0 clamp(28px,4vw,48px);">
-        Ayudamos a tu marca a comunicar con <span class="wm-word" data-text="claridad."><span class="wm-word-inner">claridad.</span></span>
+      <h1 style="font-size:clamp({{ t.heroMin }},8vw,140px); line-height:0.88; letter-spacing:-0.045em; font-weight:400; margin:0 0 clamp(28px,4vw,48px);">
+        {{ t.heroH1 }} <span class="wm-word" data-text="{{ t.heroWord }}"><span class="wm-word-inner">{{ t.heroWord }}</span></span>
       </h1>
       <div style="display:flex; gap:clamp(32px,6vw,96px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
         <p style="font-size:14px; line-height:1.5; max-width:340px; color:var(--secondary); margin:0;">
-          Estrategia, creatividad y diseño para marcas que necesitan ordenar lo que son, comunicar mejor y avanzar con coherencia.
+          {{ t.heroP }}
         </p>
         <div style="display:flex; flex-direction:column; gap:6px; font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-align:right; margin-left:auto;">
-          <span>Branding</span><span>Packaging</span><span>Marketing &amp; Comunicación</span><span>Desarrollo Web</span>
+          <span>Branding</span><span>Packaging</span><span>{{ t.heroSvc3 }}</span><span>{{ t.heroSvc4 }}</span>
         </div>
       </div>
       <div style="margin-top:clamp(32px,5vw,56px); display:flex; align-items:center; gap:24px; flex-wrap:wrap;">
-        <a href="https://wa.me/56954621640" target="_blank" onClick="{{ openWaModal }}" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">Hablemos →</a>
-        <span style="font-size:10px; letter-spacing:0.05em; color:var(--subtle);">ESTRATEGIA + DISEÑO — DESDE 2010</span>
+        <a href="https://wa.me/56954621640" target="_blank" onClick="{{ openWaModal }}" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.heroCta }}</a>
+        <span style="font-size:10px; letter-spacing:0.05em; color:var(--subtle);">{{ t.heroTag }}</span>
       </div>
     </div>
   </section>
@@ -369,8 +384,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="servicios" data-key="servicios" ref="{{ refServicios }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsServicios }}" style="{{ revealServicios }}">
       <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,72px);">
-        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:640px;">Pensamos, construimos y activamos marcas.</h2>
-        <p style="font-size:14px; line-height:1.5; max-width:260px; color:var(--secondary); margin:0;">No trabajamos piezas aisladas: construimos soluciones coherentes en distintos puntos de contacto.</p>
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:640px;">{{ t.svcH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:260px; color:var(--secondary); margin:0;">{{ t.svcP }}</p>
       </div>
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(32px,4vw,48px) 32px;">
         <sc-for list="{{ services }}" as="s" hint-placeholder-count="5">
@@ -387,9 +402,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 02B CASOS DE ESTUDIO -->
   <section id="casos-de-estudio" data-key="casosEstudio" ref="{{ refCasosEstudio }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCasosEstudio }}" style="{{ revealCasosEstudio }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">CASOS DE ESTUDIO</div>
-      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">Distintas industrias. La misma forma de construir marca.</h2>
-      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">Profundiza en cómo llevamos tres marcas desde el desafío inicial hasta un sistema de identidad aplicado en cada punto de contacto.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.casesLabel }}</div>
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">{{ t.casesH2 }}</h2>
+      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">{{ t.casesP }}</p>
       <div class="services-grid">
         <sc-for list="{{ caseStudies }}" as="cs" hint-placeholder-count="4">
           <a href="{{ cs.href }}" style="display:block; text-decoration:none; color:inherit;">
@@ -407,10 +422,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="reveal {{ revealClsTrabajos }}" style="{{ revealTrabajos }}">
       <div class="title-split" style="grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(16px,2.4vw,32px); margin-bottom:clamp(40px,6vw,72px);">
         <div>
-          <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; text-align:left;">Más de 15 años<br/>construyendo identidad.</h2>
+          <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; text-align:left;">{{ t.workH2a }}<br/>{{ t.workH2b }}</h2>
         </div>
         <div style="border-left:1px solid var(--line); padding-left:clamp(16px,2vw,24px);">
-          <p style="font-size:clamp(20px,2vw,26px); line-height:1.25; letter-spacing:-0.01em; font-weight:400; color:var(--secondary); margin:0;">Con presencia en Chile, China, Brasil,<br class="presence-break"/>Japón, USA, Europa, etc.</p>
+          <p style="font-size:clamp(20px,2vw,26px); line-height:1.25; letter-spacing:-0.01em; font-weight:400; color:var(--secondary); margin:0;">{{ t.workP1 }}<br class="presence-break"/>{{ t.workP2 }}</p>
         </div>
       </div>
       <div class="work-grid">
@@ -449,8 +464,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="metodo" data-key="metodo" ref="{{ refMetodo }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal split-grid {{ revealClsMetodo }}" style="{{ revealMetodo }}; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:clamp(32px,5vw,64px);">
       <div>
-        <h2 style="font-size:clamp(32px,4vw,56px); line-height:0.98; letter-spacing:-0.035em; font-weight:400; margin:0 0 16px;">Cómo trabajamos</h2>
-        <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:320px; margin:0;">Un método simple para llegar a soluciones claras: pensar, decir y hacer.</p>
+        <h2 style="font-size:clamp(32px,4vw,56px); line-height:0.98; letter-spacing:-0.035em; font-weight:400; margin:0 0 16px;">{{ t.methodH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:320px; margin:0;">{{ t.methodP }}</p>
       </div>
       <div>
         <sc-for list="{{ method }}" as="m" hint-placeholder-count="3">
@@ -475,8 +490,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="cava-metodo" data-key="cava" ref="{{ refCava }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCava }}" style="{{ revealCava }}">
       <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,72px);">
-        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:640px;">Metodología C.A.V.A.</h2>
-        <p style="font-size:14px; line-height:1.5; max-width:260px; color:var(--secondary); margin:0;">Una metodología para pasar de la claridad a la acción.</p>
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:640px;">{{ t.cavaH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:260px; color:var(--secondary); margin:0;">{{ t.cavaP }}</p>
       </div>
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(32px,4vw,48px) 32px;">
         <sc-for list="{{ cavaSteps }}" as="c" hint-placeholder-count="4">
@@ -493,7 +508,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 05 MODALIDADES -->
   <section id="modalidades" data-key="modalidades" ref="{{ refModalidades }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsModalidades }}" style="{{ revealModalidades }}">
-      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 clamp(40px,6vw,72px);">Cómo colaboramos</h2>
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 clamp(40px,6vw,72px);">{{ t.collabH2 }}</h2>
       <sc-for list="{{ modalities }}" as="mo" hint-placeholder-count="3">
         <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:24px; padding:clamp(20px,3vw,28px) 0; border-top:1px solid var(--line);">
           <div style="display:flex; align-items:baseline; gap:16px;">
@@ -509,54 +524,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 05B TODOS LOS SERVICIOS (SEO) -->
   <section id="todos-los-servicios" data-key="serviciosDetalle" ref="{{ refServiciosDetalle }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsServiciosDetalle }}" style="{{ revealServiciosDetalle }}">
-      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:720px;">Todo lo que hacemos</h2>
-      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">Estrategia, creatividad y ejecución para construir marcas más claras, coherentes y elegibles.</p>
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:720px;">{{ t.allH2 }}</h2>
+      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">{{ t.allP }}</p>
       <div class="services-grid">
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">ESTRATEGIA</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.allStrategy }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Estrategia de marca</li>
-            <li style="font-size:14px; line-height:1.4;">Posicionamiento y propuesta de valor</li>
-            <li style="font-size:14px; line-height:1.4;">Arquitectura de marca y portafolio</li>
-            <li style="font-size:14px; line-height:1.4;">Estrategia de comunicación</li>
-            <li style="font-size:14px; line-height:1.4;">Benchmark y análisis competitivo</li>
-            <li style="font-size:14px; line-height:1.4;">Estrategia de contenidos</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all01 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all02 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all03 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all04 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all05 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all06 }}</li>
           </ul>
         </div>
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">MARCA &amp; DISEÑO</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.allBrand }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Branding e identidad visual</li>
-            <li style="font-size:14px; line-height:1.4;">Rebranding y evolución de marca</li>
-            <li style="font-size:14px; line-height:1.4;">Sistemas y guías de marca</li>
-            <li style="font-size:14px; line-height:1.4;">Diseño de packaging</li>
-            <li style="font-size:14px; line-height:1.4;">Diseño editorial</li>
-            <li style="font-size:14px; line-height:1.4;">Presentaciones y herramientas comerciales</li>
-            <li style="font-size:14px; line-height:1.4;">Registro legal de marcas</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all07 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all08 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all09 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all10 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all11 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all12 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all13 }}</li>
           </ul>
         </div>
         <div>
-          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">CONTENIDO &amp; CAMPAÑAS</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.allContent }}</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Dirección creativa</li>
-            <li style="font-size:14px; line-height:1.4;">Campañas de comunicación</li>
-            <li style="font-size:14px; line-height:1.4;">Estrategia UGC</li>
-            <li style="font-size:14px; line-height:1.4;">Contenido UGC para marcas</li>
-            <li style="font-size:14px; line-height:1.4;">Contenido para redes sociales</li>
-            <li style="font-size:14px; line-height:1.4;">Fotografía de marca y producto</li>
-            <li style="font-size:14px; line-height:1.4;">Producción audiovisual</li>
-            <li style="font-size:14px; line-height:1.4;">Campañas digitales y paid media</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all14 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all15 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all16 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all17 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all18 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all19 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all20 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all21 }}</li>
           </ul>
         </div>
         <div>
           <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">WEB &amp; DIGITAL</div>
           <ul>
-            <li style="font-size:14px; line-height:1.4;">Diseño y desarrollo web</li>
-            <li style="font-size:14px; line-height:1.4;">Sitios web corporativos</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all22 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all23 }}</li>
             <li style="font-size:14px; line-height:1.4;">Landing pages</li>
             <li style="font-size:14px; line-height:1.4;">E-commerce</li>
-            <li style="font-size:14px; line-height:1.4;">Arquitectura de información y UX</li>
-            <li style="font-size:14px; line-height:1.4;">Desarrollo WordPress</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all24 }}</li>
+            <li style="font-size:14px; line-height:1.4;">{{ t.all25 }}</li>
           </ul>
         </div>
       </div>
@@ -567,8 +582,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="equipo" data-key="equipo" ref="{{ refEquipo }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsEquipo }}" style="{{ revealEquipo }}">
       <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px);">
-        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:520px;">Equipo</h2>
-        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">No trabajamos como un proveedor distante: nos integramos directamente con los equipos.</p>
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:520px;">{{ t.teamH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.teamP }}</p>
       </div>
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:28px 20px; align-items:start;">
         <sc-for list="{{ team }}" as="t" hint-placeholder-count="9">
@@ -585,28 +600,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 06B CASO DESTACADO -->
   <section id="caso-destacado" data-key="casoDestacado" ref="{{ refCasoDestacado }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsCasoDestacado }}" style="{{ revealCasoDestacado }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">SERVICIO DESTACADO</div>
-      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">CAVA como un <span class="wm-word" data-text="departamento externo" style="background-image:linear-gradient(var(--text),var(--text)); background-repeat:no-repeat; background-size:100% 68%; background-position:0 52%; color:var(--paper); padding:0 10px;"><span class="wm-word-inner">departamento externo</span></span> operando para cadenas de restaurantes.</h2>
-      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">Acompañamos a El Patrón del Sushi en la construcción, orden y escalamiento de su comunicación de marca para fortalecer su presencia en toda la red.</p>
+      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.featLabel }}</div>
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">{{ t.featH2a }} <span class="wm-word" data-text="{{ t.featWord }}" style="background-image:linear-gradient(var(--text),var(--text)); background-repeat:no-repeat; background-size:100% 68%; background-position:0 52%; color:var(--paper); padding:0 10px;"><span class="wm-word-inner">{{ t.featWord }}</span></span> {{ t.featH2b }}</h2>
+      <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">{{ t.featP }}</p>
       <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(32px,4vw,48px) 32px; margin-bottom:clamp(40px,6vw,64px);">
         <div>
           <div style="font-size:13px; color:var(--num); margin-bottom:12px;">01</div>
-          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">Diagnóstico del negocio</div>
-          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">Entrevistas con gerencia, encargados y franquiciados para entender problemas reales, oportunidades y brechas de comunicación.</div>
+          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">{{ t.feat1T }}</div>
+          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">{{ t.feat1D }}</div>
         </div>
         <div>
           <div style="font-size:13px; color:var(--num); margin-bottom:12px;">02</div>
-          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">Sistema de marca y comunicación</div>
-          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">Definición de tono, línea creativa, criterios visuales, contenidos, campañas y herramientas para unificar la marca.</div>
+          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">{{ t.feat2T }}</div>
+          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">{{ t.feat2D }}</div>
         </div>
         <div>
           <div style="font-size:13px; color:var(--num); margin-bottom:12px;">03</div>
-          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">Operación y escalamiento</div>
-          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">Implementación mensual de contenidos, campañas, diseño, comunicación y mejoras continuas para acompañar el crecimiento de la red.</div>
+          <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:10px;">{{ t.feat3T }}</div>
+          <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">{{ t.feat3D }}</div>
         </div>
       </div>
       <div style="border-top:1px solid var(--line); padding-top:clamp(24px,4vw,32px);">
-        <p style="font-size:clamp(18px,2.2vw,26px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; max-width:820px; margin:0;">No somos solo un proveedor de piezas: somos un socio estratégico para <span style="background:var(--text); color:var(--paper); padding:0 10px; box-decoration-break:clone; -webkit-box-decoration-break:clone;">ordenar, activar y hacer crecer la marca.</span></p>
+        <p style="font-size:clamp(18px,2.2vw,26px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; max-width:820px; margin:0;">{{ t.featQuote }} <span style="background:var(--text); color:var(--paper); padding:0 10px; box-decoration-break:clone; -webkit-box-decoration-break:clone;">{{ t.featQuoteHi }}</span></p>
       </div>
     </div>
   </section>
@@ -614,7 +629,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- 07 TESTIMONIOS -->
   <section id="testimonios" data-key="testimonios" ref="{{ refTestimonios }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
     <div class="reveal {{ revealClsTestimonios }}" style="{{ revealTestimonios }}">
-      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 clamp(40px,6vw,64px);">La mejor referencia<br/>es haber trabajado juntos.</h2>
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 clamp(40px,6vw,64px);">{{ t.testiH2a }}<br/>{{ t.testiH2b }}</h2>
       <sc-for list="{{ testimonials }}" as="tm" hint-placeholder-count="3">
         <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,2.4fr); gap:24px; padding:clamp(20px,3vw,28px) 0; border-top:1px solid var(--line);">
           <div style="font-size:11px; letter-spacing:0.04em; color:var(--secondary);">{{ tm.company }}</div>
@@ -631,10 +646,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="contacto" data-key="contacto" ref="{{ refContacto }}" style="position:relative; overflow:hidden; padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px) clamp(40px,6vw,64px); border-top:1px solid var(--line);">
     <img src="assets/logos/cava-sintesis.png" alt="" class="theme-invert" style="position:absolute; top:50%; right:clamp(-40px,2vw,40px); transform:translateY(-50%); width:clamp(280px,32vw,440px); height:auto; opacity:0.04; pointer-events:none;">
     <div class="reveal {{ revealClsContacto }}" style="{{ revealContacto }}; position:relative;">
-      <h2 style="font-size:clamp(48px,7vw,110px); line-height:0.9; letter-spacing:-0.04em; font-weight:400; margin:0 0 28px;">Hablemos.</h2>
+      <h2 style="font-size:clamp(48px,7vw,110px); line-height:0.9; letter-spacing:-0.04em; font-weight:400; margin:0 0 28px;">{{ t.ctaH2 }}</h2>
       <div style="display:flex; gap:clamp(24px,5vw,64px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:14px; line-height:1.55; max-width:420px; color:var(--secondary); margin:0;">Cuéntanos qué está pasando en tu negocio, tu marca o tu comunicación. Podemos ayudarte a ordenar el desafío, detectar oportunidades y definir una dirección clara para avanzar.</p>
-        <a href="https://wa.me/56954621640" target="_blank" onClick="{{ openWaModal }}" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">Hablemos de tu marca →</a>
+        <p style="font-size:14px; line-height:1.55; max-width:420px; color:var(--secondary); margin:0;">{{ t.ctaP }}</p>
+        <a href="https://wa.me/56954621640" target="_blank" onClick="{{ openWaModal }}" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.ctaBtn }}</a>
       </div>
     </div>
   </section>
@@ -646,14 +661,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
       <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
     </div>
-    <span>Pensar / Decir / Hacer.</span>
+    <span>{{ t.footerTag }}</span>
   </footer>
 
   <div style="overflow:hidden; padding-top:clamp(8px,2vw,16px);">
     <div style="font-size:clamp(64px,14vw,260px); line-height:0.82; letter-spacing:-0.03em; white-space:nowrap; color:var(--text); margin:0; padding:0 clamp(12px,2vw,24px);"><span class="wm-cava">CAVA</span><span class="wm-estudio">ESTUDIO</span></div>
   </div>
 
-  <button id="cava-wa-float" onClick="{{ openWaModal }}" aria-label="Hablemos por WhatsApp">
+  <button id="cava-wa-float" onClick="{{ openWaModal }}" aria-label="{{ t.ariaWa }}">
     <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M16.01 3C9.38 3 4 8.37 4 15c0 2.22.61 4.3 1.67 6.08L4 29l8.13-1.63A11.9 11.9 0 0 0 16.01 27C22.64 27 28 21.63 28 15S22.64 3 16.01 3Z" fill="#000000"/>
       <path d="M22.1 18.02c-.34-.17-2-.99-2.31-1.1-.31-.11-.53-.17-.76.17-.22.34-.87 1.1-1.07 1.32-.2.22-.39.25-.73.08-.34-.17-1.44-.53-2.74-1.69-1.01-.9-1.7-2.02-1.9-2.36-.2-.34-.02-.52.15-.69.15-.15.34-.39.5-.59.17-.2.22-.34.34-.56.11-.22.06-.42-.03-.59-.08-.17-.76-1.83-1.04-2.51-.27-.65-.55-.56-.76-.57-.2-.01-.42-.01-.64-.01-.22 0-.59.08-.9.42-.31.34-1.18 1.15-1.18 2.81 0 1.66 1.21 3.26 1.38 3.48.17.22 2.38 3.64 5.77 5.1.81.35 1.44.56 1.93.71.81.26 1.55.22 2.13.13.65-.1 2-.82 2.28-1.6.28-.79.28-1.46.2-1.6-.08-.14-.31-.22-.65-.39Z" fill="#ffffff"/>
@@ -664,44 +679,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="cava-wa-modal-backdrop" onClick="{{ closeWaModalBackdrop }}">
       <div id="cava-wa-modal" onClick="{{ stopProp }}">
         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;">
-          <h3 style="font-size:20px; font-weight:600; margin:0; letter-spacing:-0.01em;">Hablemos.</h3>
+          <h3 style="font-size:20px; font-weight:600; margin:0; letter-spacing:-0.01em;">{{ t.ctaH2 }}</h3>
           <span onClick="{{ closeWaModal }}" style="cursor:pointer; font-size:20px; line-height:1; color:var(--secondary); padding:2px 6px;">×</span>
         </div>
-        <p style="font-size:13px; color:var(--secondary); line-height:1.5; margin:0 0 22px;">Contanos un poco de tu proyecto y te escribimos directo por WhatsApp.</p>
+        <p style="font-size:13px; color:var(--secondary); line-height:1.5; margin:0 0 22px;">{{ t.modalP }}</p>
         <form onSubmit="{{ submitWaModal }}">
           <div class="cava-wa-field">
-            <label>Nombre y apellido</label>
+            <label>{{ t.fName }}</label>
             <input class="cava-wa-input" type="text" name="nombre" required="{{ true }}" />
           </div>
           <div class="cava-wa-field">
-            <label>Nombre de la empresa</label>
+            <label>{{ t.fCompany }}</label>
             <input class="cava-wa-input" type="text" name="empresa" required="{{ true }}" />
           </div>
           <div class="cava-wa-field">
-            <label>Tamaño del equipo</label>
+            <label>{{ t.fTeam }}</label>
             <select class="cava-wa-input" name="equipo" required="{{ true }}">
-              <option value="">Selecciona una opción</option>
-              <option value="0 a 9 personas">0 a 9 personas</option>
-              <option value="10 a 20 personas">10 a 20 personas</option>
-              <option value="más de 20 personas">Más de 20 personas</option>
-              <option value="más de 100 personas">Más de 100 personas</option>
+              <option value="">{{ t.fSelect }}</option>
+              <option value="{{ t.fTeam1 }}">{{ t.fTeam1 }}</option>
+              <option value="{{ t.fTeam2 }}">{{ t.fTeam2 }}</option>
+              <option value="{{ t.fTeam3v }}">{{ t.fTeam3 }}</option>
+              <option value="{{ t.fTeam4v }}">{{ t.fTeam4 }}</option>
             </select>
           </div>
           <div class="cava-wa-field">
-            <label>Rubro de la empresa</label>
+            <label>{{ t.fIndustry }}</label>
             <input class="cava-wa-input" type="text" name="rubro" required="{{ true }}" />
           </div>
           <div class="cava-wa-field">
-            <label>Presupuesto estimado para el proyecto</label>
+            <label>{{ t.fBudget }}</label>
             <select class="cava-wa-input" name="presupuesto" required="{{ true }}">
-              <option value="">Selecciona una opción</option>
-              <option value="$450.000 a $800.000">$450.000 a $800.000</option>
-              <option value="$1.000.000 a $1.500.000">$1.000.000 a $1.500.000</option>
-              <option value="más de $1.500.000">Más de $1.500.000</option>
-              <option value="no tenemos un piso definido">No tenemos un piso definido</option>
+              <option value="">{{ t.fSelect }}</option>
+              <option value="{{ t.fBud1 }}">{{ t.fBud1 }}</option>
+              <option value="{{ t.fBud2 }}">{{ t.fBud2 }}</option>
+              <option value="{{ t.fBud3v }}">{{ t.fBud3 }}</option>
+              <option value="{{ t.fBud4v }}">{{ t.fBud4 }}</option>
             </select>
           </div>
-          <button type="submit" style="width:100%; background:var(--text); color:var(--paper); border:none; border-radius:999px; padding:14px; font-size:13px; letter-spacing:0.03em; cursor:pointer; margin-top:8px; transition:opacity 300ms ease;" style-hover="opacity:0.8;">Enviar por WhatsApp →</button>
+          <button type="submit" style="width:100%; background:var(--text); color:var(--paper); border:none; border-radius:999px; padding:14px; font-size:13px; letter-spacing:0.03em; cursor:pointer; margin-top:8px; transition:opacity 300ms ease;" style-hover="opacity:0.8;">{{ t.fSend }}</button>
         </form>
       </div>
     </div>
@@ -712,7 +727,457 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { visible: { home: true }, openPanels: {}, lightboxOpen: false, lightboxIdx: 0, lightboxImgIdx: 0, mobileMenuOpen: false, waModalOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), visible: { home: true }, openPanels: {}, lightboxOpen: false, lightboxIdx: 0, lightboxImgIdx: 0, mobileMenuOpen: false, waModalOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "navServices": "SERVICIOS",
+      "navWork": "PORTAFOLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTACTO",
+      "heroMin": "64px",
+      "heroH1": "Ayudamos a tu marca a comunicar con",
+      "heroWord": "claridad.",
+      "heroP": "Estrategia, creatividad y diseño para marcas que necesitan ordenar lo que son, comunicar mejor y avanzar con coherencia.",
+      "heroSvc3": "Marketing & Comunicación",
+      "heroSvc4": "Desarrollo Web",
+      "heroCta": "Hablemos →",
+      "heroTag": "ESTRATEGIA + DISEÑO — DESDE 2010",
+      "svcH2": "Pensamos, construimos y activamos marcas.",
+      "svcP": "No trabajamos piezas aisladas: construimos soluciones coherentes en distintos puntos de contacto.",
+      "casesLabel": "CASOS DE ESTUDIO",
+      "casesH2": "Distintas industrias. La misma forma de construir marca.",
+      "casesP": "Profundiza en cómo llevamos tres marcas desde el desafío inicial hasta un sistema de identidad aplicado en cada punto de contacto.",
+      "workH2a": "Más de 15 años",
+      "workH2b": "construyendo identidad.",
+      "workP1": "Con presencia en Chile, China, Brasil,",
+      "workP2": "Japón, USA, Europa, etc.",
+      "methodH2": "Cómo trabajamos",
+      "methodP": "Un método simple para llegar a soluciones claras: pensar, decir y hacer.",
+      "cavaH2": "Metodología C.A.V.A.",
+      "cavaP": "Una metodología para pasar de la claridad a la acción.",
+      "collabH2": "Cómo colaboramos",
+      "allH2": "Todo lo que hacemos",
+      "allP": "Estrategia, creatividad y ejecución para construir marcas más claras, coherentes y elegibles.",
+      "allStrategy": "ESTRATEGIA",
+      "allBrand": "MARCA & DISEÑO",
+      "allContent": "CONTENIDO & CAMPAÑAS",
+      "all01": "Estrategia de marca",
+      "all02": "Posicionamiento y propuesta de valor",
+      "all03": "Arquitectura de marca y portafolio",
+      "all04": "Estrategia de comunicación",
+      "all05": "Benchmark y análisis competitivo",
+      "all06": "Estrategia de contenidos",
+      "all07": "Branding e identidad visual",
+      "all08": "Rebranding y evolución de marca",
+      "all09": "Sistemas y guías de marca",
+      "all10": "Diseño de packaging",
+      "all11": "Diseño editorial",
+      "all12": "Presentaciones y herramientas comerciales",
+      "all13": "Registro legal de marcas",
+      "all14": "Dirección creativa",
+      "all15": "Campañas de comunicación",
+      "all16": "Estrategia UGC",
+      "all17": "Contenido UGC para marcas",
+      "all18": "Contenido para redes sociales",
+      "all19": "Fotografía de marca y producto",
+      "all20": "Producción audiovisual",
+      "all21": "Campañas digitales y paid media",
+      "all22": "Diseño y desarrollo web",
+      "all23": "Sitios web corporativos",
+      "all24": "Arquitectura de información y UX",
+      "all25": "Desarrollo WordPress",
+      "teamH2": "Equipo",
+      "teamP": "No trabajamos como un proveedor distante: nos integramos directamente con los equipos.",
+      "featLabel": "SERVICIO DESTACADO",
+      "featH2a": "CAVA como un",
+      "featWord": "departamento externo",
+      "featH2b": "operando para cadenas de restaurantes.",
+      "featP": "Acompañamos a El Patrón del Sushi en la construcción, orden y escalamiento de su comunicación de marca para fortalecer su presencia en toda la red.",
+      "feat1T": "Diagnóstico del negocio",
+      "feat1D": "Entrevistas con gerencia, encargados y franquiciados para entender problemas reales, oportunidades y brechas de comunicación.",
+      "feat2T": "Sistema de marca y comunicación",
+      "feat2D": "Definición de tono, línea creativa, criterios visuales, contenidos, campañas y herramientas para unificar la marca.",
+      "feat3T": "Operación y escalamiento",
+      "feat3D": "Implementación mensual de contenidos, campañas, diseño, comunicación y mejoras continuas para acompañar el crecimiento de la red.",
+      "featQuote": "No somos solo un proveedor de piezas: somos un socio estratégico para",
+      "featQuoteHi": "ordenar, activar y hacer crecer la marca.",
+      "testiH2a": "La mejor referencia",
+      "testiH2b": "es haber trabajado juntos.",
+      "ctaH2": "Hablemos.",
+      "ctaP": "Cuéntanos qué está pasando en tu negocio, tu marca o tu comunicación. Podemos ayudarte a ordenar el desafío, detectar oportunidades y definir una dirección clara para avanzar.",
+      "ctaBtn": "Hablemos de tu marca →",
+      "footerTag": "Pensar / Decir / Hacer.",
+      "modalP": "Contanos un poco de tu proyecto y te escribimos directo por WhatsApp.",
+      "fName": "Nombre y apellido",
+      "fCompany": "Nombre de la empresa",
+      "fTeam": "Tamaño del equipo",
+      "fIndustry": "Rubro de la empresa",
+      "fBudget": "Presupuesto estimado para el proyecto",
+      "fSelect": "Selecciona una opción",
+      "fTeam1": "0 a 9 personas",
+      "fTeam2": "10 a 20 personas",
+      "fTeam3": "Más de 20 personas",
+      "fTeam4": "Más de 100 personas",
+      "fBud1": "$450.000 a $800.000",
+      "fBud2": "$1.000.000 a $1.500.000",
+      "fBud3": "Más de $1.500.000",
+      "fBud4": "No tenemos un piso definido",
+      "fSend": "Enviar por WhatsApp →",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "ariaWa": "Hablemos por WhatsApp",
+      "fTeam3v": "más de 20 personas",
+      "fTeam4v": "más de 100 personas",
+      "fBud4v": "no tenemos un piso definido",
+      "fBud3v": "más de $1.500.000",
+      "docTitle": "CAVA Estudio | Branding, Packaging y Comunicación de Marca",
+      "docDesc": "Estudio de branding en Chile: identidad de marca, packaging, marketing y desarrollo web. Ayudamos a marcas a comunicar con claridad desde 2010.",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "waHello": "Hola CAVA Estudio! Vengo desde la web 👋",
+      "waName": "Nombre",
+      "waCompany": "Empresa",
+      "waTeam": "Tamaño del equipo",
+      "waIndustry": "Rubro",
+      "waBudget": "Presupuesto estimado",
+      "services": [
+        {"name": "Branding", "desc": "Construimos marcas con una idea clara detrás: identidad, posición y sistema visual."},
+        {"name": "Packaging", "desc": "Diseñamos envases que comunican valor y ayudan al producto a destacar."},
+        {"name": "Marketing & Comunicación", "desc": "Mensajes, campañas y contenido para mantener la marca activa y reconocible."},
+        {"name": "Desarrollo Web", "desc": "Sitios claros, funcionales y alineados con la identidad de la marca."},
+        {"name": "Soporte Continuo", "desc": "Nos integramos al equipo para sostener la comunicación en el tiempo."}
+      ],
+      "method": [
+        {"title": "Pensar", "desc": "Antes de diseñar, entendemos el contexto, el negocio, los públicos y los desafíos que hay que resolver."},
+        {"title": "Decir", "desc": "Definimos qué debe comunicar la marca, cuál es su idea central y cómo debe sonar."},
+        {"title": "Hacer", "desc": "Transformamos la estrategia en sistemas y piezas concretas: identidad, packaging, contenido y experiencias digitales."}
+      ],
+      "cavaSteps": [
+        {"name": "Contexto", "desc": "Comprender el negocio, el mercado, las audiencias y el desafío real."},
+        {"name": "Arquitectura", "desc": "Definir la dirección: qué queremos decir, representar y priorizar."},
+        {"name": "Visualización", "desc": "Convertir la estrategia en una expresión clara, reconocible y coherente."},
+        {"name": "Activación", "desc": "Llevar la marca a la realidad, sostenerla, medirla y hacerla evolucionar."}
+      ],
+      "modalities": [
+        {"title": "Soporte continuo", "desc": "Para marcas que necesitan diseño, contenido y comunicación de manera constante. Nos integramos al equipo para resolver requerimientos y mantener la marca activa en el tiempo."},
+        {"title": "Proyecto spot", "desc": "Para desafíos específicos con un comienzo, un proceso y un resultado claramente definidos: branding, packaging, sitios web, campañas."},
+        {"title": "Por campañas", "desc": "Un servicio programado de anuncios y contenido para marcas que necesitan presencia constante en redes durante un período definido."}
+      ],
+      "roles": ["Dirección general / Co fundador", "Dirección general / Co fundador", "Planner", "Director creativo / Experto en packaging", "Diseñador Senior e Ilustrador", "Diseñador Senior / Experto en Branding", "Artista visual & audiovisual", "Desarrollador Web", "Community Manager", "Asesor Legal"],
+      "testimonials": [
+        {"quote": "CAVA logró traducir la esencia de la Cerveza Del Puerto en una identidad sólida y un packaging con carácter, coherente con nuestra historia y pensado para destacar.", "who": "Matías Elton / Branding y Packaging"},
+        {"quote": "Con CAVA encontramos un equipo creativo, ordenado y comprometido. Entienden nuestras necesidades y conocen de la industria en la que interactuamos.", "who": "Jefry Pitronello / Gerente de Marketing y Desarrollo"},
+        {"quote": "Más que resolver piezas puntuales, CAVA se integró a nuestro trabajo diario, aportando criterio, coherencia y continuidad para mantener la marca siempre activa.", "who": "Matías Frenkel / Soporte continuo"}
+      ],
+      "caseStudies": [
+        {"name": "CAVA x Industria del Vino", "desc": "Branding, packaging y proyectos OEM para viñas y mercados internacionales."},
+        {"name": "Smile & Move", "desc": "Rebranding y branding espacial para una clínica de odontología y kinesiología."},
+        {"name": "Orgullo Cruzado", "desc": "Branding, packaging y e-commerce para una colección de vinos."},
+        {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."}
+      ],
+      "proj": {}
+    },
+    en: {
+      "navServices": "SERVICES",
+      "navWork": "PORTFOLIO",
+      "navMethod": "METHOD",
+      "navContact": "CONTACT",
+      "heroMin": "50px",
+      "heroH1": "We help your brand communicate with",
+      "heroWord": "clarity.",
+      "heroP": "Strategy, creativity and design for brands that need to organize who they are, communicate better and move forward with coherence.",
+      "heroSvc3": "Marketing & Communication",
+      "heroSvc4": "Web Development",
+      "heroCta": "Let’s talk →",
+      "heroTag": "STRATEGY + DESIGN — SINCE 2010",
+      "svcH2": "We think, build and activate brands.",
+      "svcP": "We don’t work on isolated pieces: we build coherent solutions across different touchpoints.",
+      "casesLabel": "CASE STUDIES",
+      "casesH2": "Different industries. The same way of building a brand.",
+      "casesP": "See how we took three brands from the initial challenge to an identity system applied at every touchpoint.",
+      "workH2a": "More than 15 years",
+      "workH2b": "building identity.",
+      "workP1": "With a presence in Chile, China, Brazil,",
+      "workP2": "Japan, USA, Europe, etc.",
+      "methodH2": "How we work",
+      "methodP": "A simple method to reach clear solutions: think, say and do.",
+      "cavaH2": "The C.A.V.A. Methodology",
+      "cavaP": "A methodology to move from clarity to action.",
+      "collabH2": "How we collaborate",
+      "allH2": "Everything we do",
+      "allP": "Strategy, creativity and execution to build brands that are clearer, more coherent and easier to choose.",
+      "allStrategy": "STRATEGY",
+      "allBrand": "BRAND & DESIGN",
+      "allContent": "CONTENT & CAMPAIGNS",
+      "all01": "Brand strategy",
+      "all02": "Positioning and value proposition",
+      "all03": "Brand and portfolio architecture",
+      "all04": "Communication strategy",
+      "all05": "Benchmark and competitive analysis",
+      "all06": "Content strategy",
+      "all07": "Branding and visual identity",
+      "all08": "Rebranding and brand evolution",
+      "all09": "Brand systems and guidelines",
+      "all10": "Packaging design",
+      "all11": "Editorial design",
+      "all12": "Presentations and sales tools",
+      "all13": "Legal trademark registration",
+      "all14": "Creative direction",
+      "all15": "Communication campaigns",
+      "all16": "UGC strategy",
+      "all17": "UGC content for brands",
+      "all18": "Social media content",
+      "all19": "Brand and product photography",
+      "all20": "Audiovisual production",
+      "all21": "Digital campaigns and paid media",
+      "all22": "Web design and development",
+      "all23": "Corporate websites",
+      "all24": "Information architecture and UX",
+      "all25": "WordPress development",
+      "teamH2": "Team",
+      "teamP": "We don’t work like a distant supplier: we embed ourselves directly in our clients’ teams.",
+      "featLabel": "FEATURED SERVICE",
+      "featH2a": "CAVA as an",
+      "featWord": "external department",
+      "featH2b": "operating for restaurant chains.",
+      "featP": "We support El Patrón del Sushi in building, organizing and scaling its brand communication to strengthen its presence across the whole network.",
+      "feat1T": "Business diagnosis",
+      "feat1D": "Interviews with management, store managers and franchisees to understand real problems, opportunities and communication gaps.",
+      "feat2T": "Brand and communication system",
+      "feat2D": "Definition of tone, creative line, visual criteria, content, campaigns and tools to unify the brand.",
+      "feat3T": "Operation and scaling",
+      "feat3D": "Monthly rollout of content, campaigns, design, communication and continuous improvements to support the network’s growth.",
+      "featQuote": "We are not just a supplier of pieces: we are a strategic partner to",
+      "featQuoteHi": "organize, activate and grow the brand.",
+      "testiH2a": "The best reference",
+      "testiH2b": "is having worked together.",
+      "ctaH2": "Let’s talk.",
+      "ctaP": "Tell us what’s going on in your business, your brand or your communication. We can help you organize the challenge, spot opportunities and set a clear direction to move forward.",
+      "ctaBtn": "Let’s talk about your brand →",
+      "footerTag": "Think / Say / Do.",
+      "modalP": "Tell us a little about your project and we’ll message you directly on WhatsApp.",
+      "fName": "Full name",
+      "fCompany": "Company name",
+      "fTeam": "Team size",
+      "fIndustry": "Company industry",
+      "fBudget": "Estimated project budget",
+      "fSelect": "Select an option",
+      "fTeam1": "0 to 9 people",
+      "fTeam2": "10 to 20 people",
+      "fTeam3": "More than 20 people",
+      "fTeam4": "More than 100 people",
+      "fBud1": "CLP $450,000 to $800,000",
+      "fBud2": "CLP $1,000,000 to $1,500,000",
+      "fBud3": "More than CLP $1,500,000",
+      "fBud4": "We don’t have a set minimum",
+      "fSend": "Send via WhatsApp →",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "ariaWa": "Chat with us on WhatsApp",
+      "fTeam3v": "more than 20 people",
+      "fTeam4v": "more than 100 people",
+      "fBud4v": "we don’t have a set minimum",
+      "fBud3v": "more than CLP $1,500,000",
+      "docTitle": "CAVA Estudio | Branding, Packaging and Brand Communication",
+      "docDesc": "Branding studio in Chile: brand identity, packaging, marketing and web development. We’ve helped brands communicate with clarity since 2010.",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "waHello": "Hi CAVA Estudio! I’m reaching out from your website 👋",
+      "waName": "Name",
+      "waCompany": "Company",
+      "waTeam": "Team size",
+      "waIndustry": "Industry",
+      "waBudget": "Estimated budget",
+      "services": [
+        {"name": "Branding", "desc": "We build brands with a clear idea behind them: identity, positioning and visual system."},
+        {"name": "Packaging", "desc": "We design packaging that communicates value and helps the product stand out."},
+        {"name": "Marketing & Communication", "desc": "Messages, campaigns and content to keep the brand active and recognizable."},
+        {"name": "Web Development", "desc": "Clear, functional websites aligned with the brand’s identity."},
+        {"name": "Ongoing Support", "desc": "We join the team to sustain communication over time."}
+      ],
+      "method": [
+        {"title": "Think", "desc": "Before designing, we understand the context, the business, the audiences and the challenges to solve."},
+        {"title": "Say", "desc": "We define what the brand should communicate, what its core idea is and how it should sound."},
+        {"title": "Do", "desc": "We turn strategy into concrete systems and pieces: identity, packaging, content and digital experiences."}
+      ],
+      "cavaSteps": [
+        {"name": "Context", "desc": "Understand the business, the market, the audiences and the real challenge."},
+        {"name": "Architecture", "desc": "Define the direction: what we want to say, represent and prioritize."},
+        {"name": "Visualization", "desc": "Turn strategy into a clear, recognizable and coherent expression."},
+        {"name": "Activation", "desc": "Bring the brand to life, sustain it, measure it and make it evolve."}
+      ],
+      "modalities": [
+        {"title": "Ongoing support", "desc": "For brands that need design, content and communication on a constant basis. We join your team to handle requests and keep the brand active over time."},
+        {"title": "One-off project", "desc": "For specific challenges with a clearly defined start, process and outcome: branding, packaging, websites, campaigns."},
+        {"title": "By campaign", "desc": "A scheduled ads and content service for brands that need a constant social media presence over a defined period."}
+      ],
+      "roles": ["General Management / Co-founder", "General Management / Co-founder", "Planner", "Creative Director / Packaging Expert", "Senior Designer & Illustrator", "Senior Designer / Branding Expert", "Visual & Audiovisual Artist", "Web Developer", "Community Manager", "Legal Advisor"],
+      "testimonials": [
+        {"quote": "CAVA managed to translate the essence of Cerveza Del Puerto into a solid identity and packaging with character, consistent with our history and designed to stand out.", "who": "Matías Elton / Branding and Packaging"},
+        {"quote": "With CAVA we found a creative, organized and committed team. They understand our needs and know the industry we operate in.", "who": "Jefry Pitronello / Marketing & Development Manager"},
+        {"quote": "More than solving one-off pieces, CAVA became part of our day-to-day work, bringing judgment, coherence and continuity to keep the brand always active.", "who": "Matías Frenkel / Ongoing support"}
+      ],
+      "caseStudies": [
+        {"name": "CAVA x Wine Industry", "desc": "Branding, packaging and OEM projects for wineries and international markets."},
+        {"name": "Smile & Move", "desc": "Rebranding and spatial branding for a dentistry and physiotherapy clinic."},
+        {"name": "Orgullo Cruzado", "desc": "Branding, packaging and e-commerce for a wine collection."},
+        {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."}
+      ],
+      "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}}
+    },
+    pt: {
+      "navServices": "SERVIÇOS",
+      "navWork": "PORTFÓLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTATO",
+      "heroMin": "64px",
+      "heroH1": "Ajudamos a sua marca a comunicar com",
+      "heroWord": "clareza.",
+      "heroP": "Estratégia, criatividade e design para marcas que precisam organizar o que são, comunicar melhor e avançar com coerência.",
+      "heroSvc3": "Marketing & Comunicação",
+      "heroSvc4": "Desenvolvimento Web",
+      "heroCta": "Vamos conversar →",
+      "heroTag": "ESTRATÉGIA + DESIGN — DESDE 2010",
+      "svcH2": "Pensamos, construímos e ativamos marcas.",
+      "svcP": "Não trabalhamos peças isoladas: construímos soluções coerentes em diferentes pontos de contato.",
+      "casesLabel": "ESTUDOS DE CASO",
+      "casesH2": "Diferentes indústrias. A mesma forma de construir marca.",
+      "casesP": "Veja como levamos três marcas do desafio inicial a um sistema de identidade aplicado em cada ponto de contato.",
+      "workH2a": "Mais de 15 anos",
+      "workH2b": "construindo identidade.",
+      "workP1": "Com presença no Chile, na China, no Brasil,",
+      "workP2": "Japão, EUA, Europa etc.",
+      "methodH2": "Como trabalhamos",
+      "methodP": "Um método simples para chegar a soluções claras: pensar, dizer e fazer.",
+      "cavaH2": "Metodologia C.A.V.A.",
+      "cavaP": "Uma metodologia para passar da clareza à ação.",
+      "collabH2": "Como colaboramos",
+      "allH2": "Tudo o que fazemos",
+      "allP": "Estratégia, criatividade e execução para construir marcas mais claras, coerentes e fáceis de escolher.",
+      "allStrategy": "ESTRATÉGIA",
+      "allBrand": "MARCA & DESIGN",
+      "allContent": "CONTEÚDO & CAMPANHAS",
+      "all01": "Estratégia de marca",
+      "all02": "Posicionamento e proposta de valor",
+      "all03": "Arquitetura de marca e portfólio",
+      "all04": "Estratégia de comunicação",
+      "all05": "Benchmark e análise competitiva",
+      "all06": "Estratégia de conteúdo",
+      "all07": "Branding e identidade visual",
+      "all08": "Rebranding e evolução de marca",
+      "all09": "Sistemas e guias de marca",
+      "all10": "Design de embalagem",
+      "all11": "Design editorial",
+      "all12": "Apresentações e ferramentas comerciais",
+      "all13": "Registro legal de marcas",
+      "all14": "Direção criativa",
+      "all15": "Campanhas de comunicação",
+      "all16": "Estratégia de UGC",
+      "all17": "Conteúdo UGC para marcas",
+      "all18": "Conteúdo para redes sociais",
+      "all19": "Fotografia de marca e produto",
+      "all20": "Produção audiovisual",
+      "all21": "Campanhas digitais e mídia paga",
+      "all22": "Design e desenvolvimento web",
+      "all23": "Sites corporativos",
+      "all24": "Arquitetura de informação e UX",
+      "all25": "Desenvolvimento WordPress",
+      "teamH2": "Equipe",
+      "teamP": "Não trabalhamos como um fornecedor distante: nos integramos diretamente às equipes.",
+      "featLabel": "SERVIÇO EM DESTAQUE",
+      "featH2a": "A CAVA como um",
+      "featWord": "departamento externo",
+      "featH2b": "operando para redes de restaurantes.",
+      "featP": "Acompanhamos o El Patrón del Sushi na construção, organização e escalonamento da sua comunicação de marca para fortalecer sua presença em toda a rede.",
+      "feat1T": "Diagnóstico do negócio",
+      "feat1D": "Entrevistas com gerência, encarregados e franqueados para entender problemas reais, oportunidades e lacunas de comunicação.",
+      "feat2T": "Sistema de marca e comunicação",
+      "feat2D": "Definição de tom, linha criativa, critérios visuais, conteúdos, campanhas e ferramentas para unificar a marca.",
+      "feat3T": "Operação e escalonamento",
+      "feat3D": "Implementação mensal de conteúdos, campanhas, design, comunicação e melhorias contínuas para acompanhar o crescimento da rede.",
+      "featQuote": "Não somos apenas um fornecedor de peças: somos um parceiro estratégico para",
+      "featQuoteHi": "organizar, ativar e fazer crescer a marca.",
+      "testiH2a": "A melhor referência",
+      "testiH2b": "é termos trabalhado juntos.",
+      "ctaH2": "Vamos conversar.",
+      "ctaP": "Conte-nos o que está acontecendo no seu negócio, na sua marca ou na sua comunicação. Podemos ajudar a organizar o desafio, detectar oportunidades e definir uma direção clara para avançar.",
+      "ctaBtn": "Vamos falar da sua marca →",
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "modalP": "Conte um pouco sobre o seu projeto e escrevemos direto pelo WhatsApp.",
+      "fName": "Nome e sobrenome",
+      "fCompany": "Nome da empresa",
+      "fTeam": "Tamanho da equipe",
+      "fIndustry": "Setor da empresa",
+      "fBudget": "Orçamento estimado para o projeto",
+      "fSelect": "Selecione uma opção",
+      "fTeam1": "0 a 9 pessoas",
+      "fTeam2": "10 a 20 pessoas",
+      "fTeam3": "Mais de 20 pessoas",
+      "fTeam4": "Mais de 100 pessoas",
+      "fBud1": "CLP $450.000 a $800.000",
+      "fBud2": "CLP $1.000.000 a $1.500.000",
+      "fBud3": "Mais de CLP $1.500.000",
+      "fBud4": "Não temos um piso definido",
+      "fSend": "Enviar pelo WhatsApp →",
+      "ariaTheme": "Alterar tema",
+      "ariaMenu": "Abrir menu",
+      "ariaWa": "Fale conosco pelo WhatsApp",
+      "fTeam3v": "mais de 20 pessoas",
+      "fTeam4v": "mais de 100 pessoas",
+      "fBud4v": "não temos um piso definido",
+      "fBud3v": "mais de CLP $1.500.000",
+      "docTitle": "CAVA Estudio | Branding, Packaging e Comunicação de Marca",
+      "docDesc": "Estúdio de branding no Chile: identidade de marca, packaging, marketing e desenvolvimento web. Ajudamos marcas a comunicar com clareza desde 2010.",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "waHello": "Olá CAVA Estudio! Venho pelo site 👋",
+      "waName": "Nome",
+      "waCompany": "Empresa",
+      "waTeam": "Tamanho da equipe",
+      "waIndustry": "Setor",
+      "waBudget": "Orçamento estimado",
+      "services": [
+        {"name": "Branding", "desc": "Construímos marcas com uma ideia clara por trás: identidade, posicionamento e sistema visual."},
+        {"name": "Packaging", "desc": "Projetamos embalagens que comunicam valor e ajudam o produto a se destacar."},
+        {"name": "Marketing & Comunicação", "desc": "Mensagens, campanhas e conteúdo para manter a marca ativa e reconhecível."},
+        {"name": "Desenvolvimento Web", "desc": "Sites claros, funcionais e alinhados com a identidade da marca."},
+        {"name": "Suporte Contínuo", "desc": "Nos integramos à equipe para sustentar a comunicação ao longo do tempo."}
+      ],
+      "method": [
+        {"title": "Pensar", "desc": "Antes de projetar, entendemos o contexto, o negócio, os públicos e os desafios a resolver."},
+        {"title": "Dizer", "desc": "Definimos o que a marca deve comunicar, qual é a sua ideia central e como ela deve soar."},
+        {"title": "Fazer", "desc": "Transformamos a estratégia em sistemas e peças concretas: identidade, embalagem, conteúdo e experiências digitais."}
+      ],
+      "cavaSteps": [
+        {"name": "Contexto", "desc": "Compreender o negócio, o mercado, os públicos e o desafio real."},
+        {"name": "Arquitetura", "desc": "Definir a direção: o que queremos dizer, representar e priorizar."},
+        {"name": "Visualização", "desc": "Transformar a estratégia em uma expressão clara, reconhecível e coerente."},
+        {"name": "Ativação", "desc": "Levar a marca para a realidade, sustentá-la, medi-la e fazê-la evoluir."}
+      ],
+      "modalities": [
+        {"title": "Suporte contínuo", "desc": "Para marcas que precisam de design, conteúdo e comunicação de forma constante. Nos integramos à equipe para resolver demandas e manter a marca ativa ao longo do tempo."},
+        {"title": "Projeto pontual", "desc": "Para desafios específicos com início, processo e resultado claramente definidos: branding, embalagem, sites, campanhas."},
+        {"title": "Por campanhas", "desc": "Um serviço programado de anúncios e conteúdo para marcas que precisam de presença constante nas redes durante um período definido."}
+      ],
+      "roles": ["Direção geral / Cofundador", "Direção geral / Cofundador", "Planner", "Diretor criativo / Especialista em packaging", "Designer Sênior e Ilustrador", "Designer Sênior / Especialista em Branding", "Artista visual e audiovisual", "Desenvolvedor Web", "Community Manager", "Assessor Jurídico"],
+      "testimonials": [
+        {"quote": "A CAVA conseguiu traduzir a essência da Cerveza Del Puerto em uma identidade sólida e em uma embalagem com personalidade, coerente com a nossa história e pensada para se destacar.", "who": "Matías Elton / Branding e Packaging"},
+        {"quote": "Com a CAVA encontramos uma equipe criativa, organizada e comprometida. Eles entendem as nossas necessidades e conhecem o setor em que atuamos.", "who": "Jefry Pitronello / Gerente de Marketing e Desenvolvimento"},
+        {"quote": "Mais do que resolver peças pontuais, a CAVA se integrou ao nosso trabalho diário, trazendo critério, coerência e continuidade para manter a marca sempre ativa.", "who": "Matías Frenkel / Suporte contínuo"}
+      ],
+      "caseStudies": [
+        {"name": "CAVA x Indústria do Vinho", "desc": "Branding, embalagem e projetos OEM para vinícolas e mercados internacionais."},
+        {"name": "Smile & Move", "desc": "Rebranding e branding espacial para uma clínica de odontologia e fisioterapia."},
+        {"name": "Orgullo Cruzado", "desc": "Branding, embalagem e e-commerce para uma coleção de vinhos."},
+        {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."}
+      ],
+      "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}}
+    }
+  };
   _portfolioData = [
     { id: 'p-elpatron', name: 'El Patrón del Sushi', cat: 'Soporte continuo', year: '2026', desc: 'Soporte continuo de comunicación y contenido para una marca gastronómica.', img: 'assets/eps-loop-poster.jpg', video: 'assets/eps-loop.mp4' },
     { id: 'p-nat100', name: 'Nutz', cat: 'Branding + Packaging', year: '2026', desc: 'Identidad de marca y sistema de packaging para una nueva línea de producto.', img: 'assets/p-nutz-cover.jpg', video: 'assets/p-nutz.mp4', images: ['assets/p-nutz-cover.jpg','assets/p-nutz-2.jpg','assets/p-nutz-3.jpg','assets/p-nutz-4.jpg','assets/p-nutz-5.jpg','assets/p-nutz.jpg'] },
@@ -767,6 +1232,7 @@ class Component extends DCLogic {
   }
 
   componentDidMount() {
+    this._applyLang();
     this._ioReveal = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) this.setState((s) => ({ visible: { ...s.visible, [e.target.dataset.key]: true } }));
@@ -816,19 +1282,43 @@ class Component extends DCLogic {
     this.setState((s) => ({ lightboxImgIdx: (s.lightboxImgIdx + dir + n) % n }));
   }
 
+  // Project names stay as they are; category and description follow the language
+  // (the Spanish originals live in _portfolioData, so `es` has no overrides).
   portfolioData() {
-    return this._portfolioData;
+    const o = (this._i18n[this.state.lang] || this._i18n.es).proj || {};
+    return this._portfolioData.map((p) => (o[p.id] ? { ...p, ...o[p.id] } : p));
+  }
+
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
   }
 
   renderVals() {
-    this._lbProj = this._portfolioData[this.state.lightboxIdx] || null;
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
+    const portfolioData = this.portfolioData();
+    this._lbProj = portfolioData[this.state.lightboxIdx] || null;
     this._lbImgs = this._lbProj ? (this._lbProj.images || [this._lbProj.img]) : [];
     const openPanels = this.state.openPanels;
     const panelStyle = (key) => openPanels[key] ? 'max-height:120px;' : 'max-height:0px;';
     const arrowStyle = (key) => openPanels[key] ? 'transform:rotate(45deg);' : '';
     const dark = this.state.theme === 'dark';
     return {
-      themeLabel: dark ? 'Claro' : 'Oscuro',
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
       themeDotLeft: dark ? '13px' : '1px',
       toggleTheme: () => this.setState((s) => {
         const next = s.theme === 'dark' ? 'light' : 'dark';
@@ -848,13 +1338,13 @@ class Component extends DCLogic {
         const form = e.target;
         const data = Object.fromEntries(new FormData(form).entries());
         const lines = [
-          'Hola CAVA Estudio! Vengo desde la web 👋',
+          t.waHello,
           '',
-          `Nombre: ${data.nombre}`,
-          `Empresa: ${data.empresa}`,
-          `Tamaño del equipo: ${data.equipo}`,
-          `Rubro: ${data.rubro}`,
-          `Presupuesto estimado: ${data.presupuesto}`
+          `${t.waName}: ${data.nombre}`,
+          `${t.waCompany}: ${data.empresa}`,
+          `${t.waTeam}: ${data.equipo}`,
+          `${t.waIndustry}: ${data.rubro}`,
+          `${t.waBudget}: ${data.presupuesto}`
         ];
         const msg = encodeURIComponent(lines.join('\n'));
         const url = `https://wa.me/56954621640?text=${msg}`;
@@ -936,56 +1426,34 @@ class Component extends DCLogic {
         ];
         return [...base, ...base];
       })(),
-      services: [
-        { n: '01', name: 'Branding', desc: 'Construimos marcas con una idea clara detrás: identidad, posición y sistema visual.' },
-        { n: '02', name: 'Packaging', desc: 'Diseñamos envases que comunican valor y ayudan al producto a destacar.' },
-        { n: '03', name: 'Marketing & Comunicación', desc: 'Mensajes, campañas y contenido para mantener la marca activa y reconocible.' },
-        { n: '04', name: 'Desarrollo Web', desc: 'Sitios claros, funcionales y alineados con la identidad de la marca.' },
-        { n: '05', name: 'Soporte Continuo', desc: 'Nos integramos al equipo para sostener la comunicación en el tiempo.' }
-      ],
-      portfolio: this._portfolioData.map((p) => ({
+      services: t.services.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x })),
+      portfolio: portfolioData.map((p) => ({
         ...p,
         showImage: !p.video,
         videoRef: p.video ? (el) => { if (el && el.dataset.lazySrc !== p.video) { el.dataset.lazySrc = p.video; el.poster = p.img; this._observeLazyVideo(el); } } : undefined,
       })),
       caseStudies: [
-        { id: 'case-industria-vino', img: 'assets/case-industria-vino.webp', name: 'CAVA x Industria del Vino', desc: 'Branding, packaging y proyectos OEM para viñas y mercados internacionales.', href: '/industria-del-vino' },
-        { id: 'case-smile-move', img: 'assets/case-smile-move.jpg', name: 'Smile & Move', desc: 'Rebranding y branding espacial para una clínica de odontología y kinesiología.', href: '/smileandmove' },
-        { id: 'case-orgullo-cruzado', img: 'assets/case-orgullo-cruzado.jpg', name: 'Orgullo Cruzado', desc: 'Branding, packaging y e-commerce para una colección de vinos.', href: '/orgullo-cruzado' },
-        { id: 'case-agro', img: 'assets/case-agro.jpg', name: 'CAVA x Agro', desc: 'Estrategia, diseño y soporte creativo continuo para la industria agro.', href: '/agro' }
-      ],
-      method: [
-        { key: 'proceso-0', n: '01', title: 'Pensar', desc: 'Antes de diseñar, entendemos el contexto, el negocio, los públicos y los desafíos que hay que resolver.', panelStyle: panelStyle('proceso-0'), arrowStyle: arrowStyle('proceso-0') },
-        { key: 'proceso-1', n: '02', title: 'Decir', desc: 'Definimos qué debe comunicar la marca, cuál es su idea central y cómo debe sonar.', panelStyle: panelStyle('proceso-1'), arrowStyle: arrowStyle('proceso-1') },
-        { key: 'proceso-2', n: '03', title: 'Hacer', desc: 'Transformamos la estrategia en sistemas y piezas concretas: identidad, packaging, contenido y experiencias digitales.', panelStyle: panelStyle('proceso-2'), arrowStyle: arrowStyle('proceso-2') }
-      ],
-      cavaSteps: [
-        { letter: 'C', name: 'Contexto', desc: 'Comprender el negocio, el mercado, las audiencias y el desafío real.' },
-        { letter: 'A', name: 'Arquitectura', desc: 'Definir la dirección: qué queremos decir, representar y priorizar.' },
-        { letter: 'V', name: 'Visualización', desc: 'Convertir la estrategia en una expresión clara, reconocible y coherente.' },
-        { letter: 'A', name: 'Activación', desc: 'Llevar la marca a la realidad, sostenerla, medirla y hacerla evolucionar.' }
-      ],
-      modalities: [
-        { n: '01', title: 'Soporte continuo', desc: 'Para marcas que necesitan diseño, contenido y comunicación de manera constante. Nos integramos al equipo para resolver requerimientos y mantener la marca activa en el tiempo.' },
-        { n: '02', title: 'Proyecto spot', desc: 'Para desafíos específicos con un comienzo, un proceso y un resultado claramente definidos: branding, packaging, sitios web, campañas.' },
-        { n: '03', title: 'Por campañas', desc: 'Un servicio programado de anuncios y contenido para marcas que necesitan presencia constante en redes durante un período definido.' }
-      ],
+        { id: 'case-industria-vino', img: 'assets/case-industria-vino.webp', href: '/industria-del-vino' },
+        { id: 'case-smile-move', img: 'assets/case-smile-move.jpg', href: '/smileandmove' },
+        { id: 'case-orgullo-cruzado', img: 'assets/case-orgullo-cruzado.jpg', href: '/orgullo-cruzado' },
+        { id: 'case-agro', img: 'assets/case-agro.jpg', href: '/agro' }
+      ].map((c, i) => ({ ...c, ...t.caseStudies[i] })),
+      method: t.method.map((x, i) => ({ key: 'proceso-' + i, n: String(i + 1).padStart(2, '0'), ...x, panelStyle: panelStyle('proceso-' + i), arrowStyle: arrowStyle('proceso-' + i) })),
+      cavaSteps: t.cavaSteps.map((x, i) => ({ letter: 'CAVA'[i], ...x })),
+      modalities: t.modalities.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x })),
       team: [
-        { id: 't-patricio', name: 'Patricio Palma', role: 'Dirección general / Co fundador', img: 'assets/t-patricio.jpg' },
-        { id: 't-alexis-2', name: 'Alexis Lazcano', role: 'Dirección general / Co fundador', img: 'assets/t-alexis.jpg' },
-        { id: 't-gianinna', name: 'Gianinna Bernal', role: 'Planner', img: 'assets/t-gianinna.jpg' },
-        { id: 't-marcelo', name: 'Marcelo Vásquez', role: 'Director creativo / Experto en packaging', img: 'assets/t-marcelo.jpg' },
-        { id: 't-nicolas', name: 'Nicolas Muñoz', role: 'Diseñador Senior e Ilustrador', img: 'assets/t-nicolas.jpg' },
-        { id: 't-francisco', name: 'Francisco Castro', role: 'Diseñador Senior / Experto en Branding', img: 'assets/t-francisco.jpg' },
-        { id: 't-fabio', name: 'Fabio Lazcano', role: 'Artista visual & audiovisual', img: 'assets/t-fabio.jpg' },
-        { id: 't-rodrigo', name: 'Rodrigo Muñoz', role: 'Desarrollador Web', img: 'assets/t-rodrigo.jpg' },
-        { id: 't-jose', name: 'José Donoso', role: 'Asesor Legal', img: 'assets/t-jose.jpg' }
-      ].map((m) => ({ ...m, altText: m.name + ' — ' + m.role })),
-      testimonials: [
-        { company: 'Cerveza Del Puerto', quote: 'CAVA logró traducir la esencia de la Cerveza Del Puerto en una identidad sólida y un packaging con carácter, coherente con nuestra historia y pensado para destacar.', who: 'Matías Elton / Branding y Packaging' },
-        { company: 'Valle Secreto', quote: 'Con CAVA encontramos un equipo creativo, ordenado y comprometido. Entienden nuestras necesidades y conocen de la industria en la que interactuamos.', who: 'Jefry Pitronello / Gerente de Marketing y Desarrollo' },
-        { company: 'Viña Santa Irene', quote: 'Más que resolver piezas puntuales, CAVA se integró a nuestro trabajo diario, aportando criterio, coherencia y continuidad para mantener la marca siempre activa.', who: 'Matías Frenkel / Soporte continuo' }
-      ]
+        { id: 't-patricio', name: 'Patricio Palma', img: 'assets/t-patricio.jpg' },
+        { id: 't-alexis-2', name: 'Alexis Lazcano', img: 'assets/t-alexis.jpg' },
+        { id: 't-gianinna', name: 'Gianinna Bernal', img: 'assets/t-gianinna.jpg' },
+        { id: 't-marcelo', name: 'Marcelo Vásquez', img: 'assets/t-marcelo.jpg' },
+        { id: 't-nicolas', name: 'Nicolas Muñoz', img: 'assets/t-nicolas.jpg' },
+        { id: 't-francisco', name: 'Francisco Castro', img: 'assets/t-francisco.jpg' },
+        { id: 't-fabio', name: 'Fabio Lazcano', img: 'assets/t-fabio.jpg' },
+        { id: 't-rodrigo', name: 'Rodrigo Muñoz', img: 'assets/t-rodrigo.jpg' },
+        { id: 't-camila', name: 'Camila Palma', img: 'assets/t-camila.jpg' },
+        { id: 't-jose', name: 'José Donoso', img: 'assets/t-jose.jpg' }
+      ].map((m, i) => ({ ...m, role: t.roles[i], altText: m.name + ' — ' + t.roles[i] })),
+      testimonials: t.testimonials.map((x, i) => ({ company: ['Cerveza Del Puerto','Valle Secreto','Viña Santa Irene'][i], ...x }))
     };
   }
 }
