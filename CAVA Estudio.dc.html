@@ -868,7 +868,7 @@ class Component extends DCLogic {
         {"title": "Proyecto spot", "desc": "Para desafíos específicos con un comienzo, un proceso y un resultado claramente definidos: branding, packaging, sitios web, campañas."},
         {"title": "Por campañas", "desc": "Un servicio programado de anuncios y contenido para marcas que necesitan presencia constante en redes durante un período definido."}
       ],
-      "roles": ["Dirección general / Co fundador", "Dirección general / Co fundador", "Planner", "Director creativo / Experto en packaging", "Diseñador Senior e Ilustrador", "Diseñador Senior / Experto en Branding", "Diseñadora Gráfica Senior", "Artista visual & audiovisual", "Desarrollador Web", "Community Manager", "Asesor Legal"],
+      "roles": ["Dirección general / Co fundador", "Dirección general / Co fundador", "Planner", "Director creativo / Experto en packaging", "Diseñador Senior e Ilustrador", "Diseñador Senior / Experto en Branding", "Diseñadora Gráfica Senior", "Artista visual & audiovisual", "Desarrollador Web", "Community Manager", "Ejecutiva Comercial", "Asesor Legal"],
       "testimonials": [
         {"quote": "CAVA logró traducir la esencia de la Cerveza Del Puerto en una identidad sólida y un packaging con carácter, coherente con nuestra historia y pensado para destacar.", "who": "Matías Elton / Branding y Packaging"},
         {"quote": "Con CAVA encontramos un equipo creativo, ordenado y comprometido. Entienden nuestras necesidades y conocen de la industria en la que interactuamos.", "who": "Jefry Pitronello / Gerente de Marketing y Desarrollo"},
@@ -1017,7 +1017,7 @@ class Component extends DCLogic {
         {"title": "One-off project", "desc": "For specific challenges with a clearly defined start, process and outcome: branding, packaging, websites, campaigns."},
         {"title": "By campaign", "desc": "A scheduled ads and content service for brands that need a constant social media presence over a defined period."}
       ],
-      "roles": ["General Management / Co-founder", "General Management / Co-founder", "Planner", "Creative Director / Packaging Expert", "Senior Designer & Illustrator", "Senior Designer / Branding Expert", "Senior Graphic Designer", "Visual & Audiovisual Artist", "Web Developer", "Community Manager", "Legal Advisor"],
+      "roles": ["General Management / Co-founder", "General Management / Co-founder", "Planner", "Creative Director / Packaging Expert", "Senior Designer & Illustrator", "Senior Designer / Branding Expert", "Senior Graphic Designer", "Visual & Audiovisual Artist", "Web Developer", "Community Manager", "Sales Executive", "Legal Advisor"],
       "testimonials": [
         {"quote": "CAVA managed to translate the essence of Cerveza Del Puerto into a solid identity and packaging with character, consistent with our history and designed to stand out.", "who": "Matías Elton / Branding and Packaging"},
         {"quote": "With CAVA we found a creative, organized and committed team. They understand our needs and know the industry we operate in.", "who": "Jefry Pitronello / Marketing & Development Manager"},
@@ -1166,7 +1166,7 @@ class Component extends DCLogic {
         {"title": "Projeto pontual", "desc": "Para desafios específicos com início, processo e resultado claramente definidos: branding, embalagem, sites, campanhas."},
         {"title": "Por campanhas", "desc": "Um serviço programado de anúncios e conteúdo para marcas que precisam de presença constante nas redes durante um período definido."}
       ],
-      "roles": ["Direção geral / Cofundador", "Direção geral / Cofundador", "Planner", "Diretor criativo / Especialista em packaging", "Designer Sênior e Ilustrador", "Designer Sênior / Especialista em Branding", "Designer Gráfica Sênior", "Artista visual e audiovisual", "Desenvolvedor Web", "Community Manager", "Assessor Jurídico"],
+      "roles": ["Direção geral / Cofundador", "Direção geral / Cofundador", "Planner", "Diretor criativo / Especialista em packaging", "Designer Sênior e Ilustrador", "Designer Sênior / Especialista em Branding", "Designer Gráfica Sênior", "Artista visual e audiovisual", "Desenvolvedor Web", "Community Manager", "Executiva Comercial", "Assessor Jurídico"],
       "testimonials": [
         {"quote": "A CAVA conseguiu traduzir a essência da Cerveza Del Puerto em uma identidade sólida e em uma embalagem com personalidade, coerente com a nossa história e pensada para se destacar.", "who": "Matías Elton / Branding e Packaging"},
         {"quote": "Com a CAVA encontramos uma equipe criativa, organizada e comprometida. Eles entendem as nossas necessidades e conhecem o setor em que atuamos.", "who": "Jefry Pitronello / Gerente de Marketing e Desenvolvimento"},
@@ -1455,6 +1455,7 @@ class Component extends DCLogic {
         { id: 't-fabio', name: 'Fabio Lazcano', img: 'assets/t-fabio.jpg' },
         { id: 't-rodrigo', name: 'Rodrigo Muñoz', img: 'assets/t-rodrigo.jpg' },
         { id: 't-camila', name: 'Camila Palma', img: 'assets/t-camila.jpg' },
+        { id: 't-dominique', name: 'Dominique Gonzalez', img: 'assets/t-dominique.jpg' },
         { id: 't-jose', name: 'José Donoso', img: 'assets/t-jose.jpg' }
       ].map((m, i) => ({ ...m, role: t.roles[i], altText: m.name + ' — ' + t.roles[i] })),
       testimonials: t.testimonials.map((x, i) => ({ company: ['Cerveza Del Puerto','Valle Secreto','Viña Santa Irene'][i], ...x }))
