@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Event snippet for Whatsapp directo conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18175229677/x22tCPOYw-0cEO39z9pD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18175229677"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18175229677');
+</script>
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5SC8KG3L');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
+<script src="./support.js"></script>
+<script src="./image-slot.js"></script>
+<script>
+(function(){
+  var DARK_VARS = { '--paper':'#0d0d0d', '--text':'#f2f2f0', '--secondary':'#9a9a9a', '--subtle':'#555555', '--line':'rgba(255,255,255,.12)', '--num':'#4d4d4d', '--nav-bg':'rgba(13,13,13,.85)' };
+  var PROPS = ['--paper','--text','--secondary','--subtle','--line','--num','--nav-bg'];
+  window.__cavaApplyTheme = function(t){
+    var root = document.documentElement;
+    root.setAttribute('data-theme', t);
+    PROPS.forEach(function(p){
+      if (t === 'dark') root.style.setProperty(p, DARK_VARS[p]);
+      else root.style.removeProperty(p);
+    });
+  };
+  try {
+    var t = localStorage.getItem('cava-theme') || ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light');
+    window.__cavaApplyTheme(t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SC8KG3L"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<x-dc>
+<helmet>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><text x='50' y='78' font-size='80' text-anchor='middle'>🖤</text></svg>">
+<title>Inteligencia Aplicada | CAVA Estudio</title>
+<meta name="description" content="IA aplicada a negocios con criterio de marca: conectamos branding, sistemas comerciales, sistemas de control e inteligencia artificial en una sola cadena trazable.">
+<link rel="canonical" href="https://cavaestudio.cl/inteligencia-aplicada">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CAVA Estudio">
+<meta property="og:title" content="Inteligencia Aplicada | CAVA Estudio">
+<meta property="og:description" content="IA aplicada a negocios con criterio de marca: conectamos branding, sistemas comerciales, sistemas de control e inteligencia artificial en una sola cadena trazable.">
+<meta property="og:url" content="https://cavaestudio.cl/inteligencia-aplicada">
+<meta property="og:image" content="https://cavaestudio.cl/assets/logos/cava-horizontal.png">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inteligencia Aplicada | CAVA Estudio">
+<meta name="twitter:description" content="IA aplicada a negocios con criterio de marca: conectamos branding, sistemas comerciales, sistemas de control e inteligencia artificial en una sola cadena trazable.">
+<meta name="twitter:image" content="https://cavaestudio.cl/assets/logos/cava-horizontal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #ffffff;
+    --text: #111111;
+    --secondary: #777777;
+    --subtle: #b0b0ab;
+    --line: rgba(0,0,0,.09);
+    --num: #BABABA;
+  }
+  html[data-theme="dark"] {
+    --paper: #0d0d0d;
+    --text: #f2f2f0;
+    --secondary: #9a9a9a;
+    --subtle: #555555;
+    --line: rgba(255,255,255,.12);
+    --num: #4d4d4d;
+    --nav-bg: rgba(13,13,13,.85);
+  }
+  html[data-theme="dark"] .theme-invert { filter: invert(1); }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Inter',sans-serif; }
+  a { color: inherit; }
+  html { scroll-behavior: smooth; }
+  button { font-family:inherit; }
+
+  @media (max-width: 680px) {
+    .nav-links { display: none !important; }
+    .nav-burger { display: flex !important; align-items:center; justify-content:center; }
+    .ia-hide-sm { display:none !important; }
+    .ia-panel-grid { grid-template-columns:1fr !important; gap:14px !important; }
+    .ia-case { grid-template-columns:minmax(0,1fr) !important; }
+    .ia-case > div { min-width:0; }
+    .ia-demo-grid { grid-template-columns:1fr !important; }
+    .ia-demo-frame { aspect-ratio:auto !important; height:520px; }
+    .ia-demo-frame .ia-demo-img { object-fit:cover; object-position:var(--px,50%) 50%; }
+    .ia-demo-ifr { width:100% !important; height:100% !important; transform:none !important; }
+  }
+
+  /* ---- scroll reveal (same feel as the Home) ---- */
+  .ia-rv { opacity:0; transform:translateY(18px); transition:opacity 650ms cubic-bezier(.22,.61,.36,1), transform 650ms cubic-bezier(.22,.61,.36,1); }
+  .ia-rv.in { opacity:1; transform:none; }
+  .ia-stag > * { opacity:0; transform:translateY(14px); transition:opacity 550ms cubic-bezier(.22,.61,.36,1), transform 550ms cubic-bezier(.22,.61,.36,1); }
+  .ia-rv.in .ia-stag > * { opacity:1; transform:none; }
+  .ia-rv.in .ia-stag > *:nth-child(1) { transition-delay:80ms; }
+  .ia-rv.in .ia-stag > *:nth-child(2) { transition-delay:170ms; }
+  .ia-rv.in .ia-stag > *:nth-child(3) { transition-delay:260ms; }
+  .ia-rv.in .ia-stag > *:nth-child(4) { transition-delay:350ms; }
+  .ia-rv.in .ia-stag > *:nth-child(5) { transition-delay:440ms; }
+  .ia-rv.in .ia-stag > *:nth-child(6) { transition-delay:530ms; }
+  .ia-rv.in .ia-stag > *:nth-child(7) { transition-delay:620ms; }
+  .ia-rv.in .ia-stag > *:nth-child(8) { transition-delay:710ms; }
+
+  /* ---- hero ---- */
+  .ia-line { display:block; overflow:hidden; padding-bottom:.1em; margin-bottom:-.1em; }
+  .ia-line > span { display:block; animation:iaUp 950ms cubic-bezier(.22,.61,.36,1) both; }
+  .ia-line:nth-child(2) > span { animation-delay:120ms; }
+  @keyframes iaUp { from { transform:translateY(105%); } to { transform:none; } }
+  .ia-fade { animation:iaFade 800ms cubic-bezier(.22,.61,.36,1) both; }
+  @keyframes iaFade { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  .ia-glow { position:absolute; top:-18%; right:-12%; width:min(62vw,820px); aspect-ratio:1; border-radius:50%; background:radial-gradient(closest-side, rgba(128,128,128,.17), rgba(128,128,128,0)); animation:iaFloat 16s ease-in-out infinite alternate; pointer-events:none; }
+  @keyframes iaFloat { from { transform:translate(0,0) scale(1); } to { transform:translate(-5%,7%) scale(1.12); } }
+  .ia-chips { display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; text-decoration:none; }
+  .ia-chip { border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-size:12px; letter-spacing:0.03em; color:var(--secondary); animation:iaChip 6s ease-in-out infinite; }
+  .ia-chip:nth-of-type(2) { animation-delay:1.5s; }
+  .ia-chip:nth-of-type(3) { animation-delay:3s; }
+  .ia-chip:nth-of-type(4) { animation-delay:4.5s; }
+  @keyframes iaChip { 0%, 24% { background:var(--text); color:var(--paper); border-color:var(--text); } 32%, 100% { background:transparent; color:var(--secondary); border-color:var(--line); } }
+  .ia-arrow { color:var(--subtle); font-size:12px; }
+
+  /* ---- chain ---- */
+  .ia-node { background:none; border:none; padding:0 14px 0 0; margin:0; text-align:left; cursor:pointer; display:flex; flex-direction:column; align-items:flex-start; gap:6px; transition:color 350ms ease; }
+  .ia-node:focus-visible { outline:1px solid var(--text); outline-offset:6px; border-radius:6px; }
+  .ia-dot { display:block; width:15px; height:15px; border-radius:999px; box-sizing:border-box; transition:background 450ms ease, border-color 450ms ease, transform 450ms ease; }
+  @keyframes iaPulse { 0% { box-shadow:0 0 0 0 rgba(128,128,128,.55); } 100% { box-shadow:0 0 0 14px rgba(128,128,128,0); } }
+  .ia-node:hover .ia-dot { transform:scale(1.25); }
+
+  /* ---- method ---- */
+  .ia-draw { height:1px; background:var(--text); width:0; transition:width 1400ms cubic-bezier(.22,.61,.36,1) 150ms; margin-bottom:clamp(24px,3vw,36px); }
+  .ia-rv.in .ia-draw { width:100%; }
+  .ia-step { display:block; width:100%; text-align:left; background:none; border:0; padding:0; margin:0; color:inherit; font:inherit; cursor:pointer; }
+  .ia-step:focus-visible { outline:2px solid var(--text); outline-offset:6px; border-radius:4px; }
+  .ia-mline { position:relative; height:1px; background:var(--line); margin-bottom:clamp(22px,2.6vw,30px); }
+  .ia-mline::before { content:''; position:absolute; left:0; top:0; height:1px; width:0; background:var(--text); }
+  .ia-mdot { position:absolute; left:0; top:-4px; width:9px; height:9px; border-radius:50%; background:var(--paper); border:1px solid var(--subtle); transition:background 400ms ease, border-color 400ms ease, transform 400ms ease; }
+  .ia-step[data-s="done"] .ia-mline::before { width:100%; }
+  .ia-rv.in .ia-step[data-s="active"] .ia-mline::before { animation:iaFill 2800ms linear forwards; }
+  .ia-meth.manual .ia-step[data-s="active"] .ia-mline::before { animation:none; width:100%; }
+  .ia-step[data-s="done"] .ia-mdot, .ia-step[data-s="active"] .ia-mdot { background:var(--text); border-color:var(--text); }
+  .ia-step[data-s="active"] .ia-mdot { transform:scale(1.35); animation:iaMdot 2.2s ease-out infinite; }
+  .ia-step .ia-letter { color:var(--num); transition:color 500ms ease, transform 500ms ease; }
+  .ia-step[data-s="done"] .ia-letter, .ia-step[data-s="active"] .ia-letter { color:var(--text); }
+  .ia-step[data-s="active"] .ia-letter { transform:translateX(6px); }
+  .ia-step .ia-sbody { opacity:.5; transition:opacity 500ms ease; }
+  .ia-step[data-s="done"] .ia-sbody, .ia-step[data-s="active"] .ia-sbody, .ia-step:hover .ia-sbody { opacity:1; }
+  .ia-step:hover .ia-letter { color:var(--text); }
+  @keyframes iaFill { from { width:0; } to { width:100%; } }
+  @keyframes iaMdot { 0% { box-shadow:0 0 0 0 rgba(128,128,128,.6); } 100% { box-shadow:0 0 0 9px rgba(128,128,128,0); } }
+  @media (prefers-reduced-motion: reduce) { .ia-step[data-s="active"] .ia-mdot { animation:none; } }
+
+  /* ---- applications ---- */
+  .ia-apps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2vw,24px); }
+  @media (min-width:1100px) { .ia-apps { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  @media (max-width:560px) { .ia-apps { grid-template-columns:1fr; } }
+  .ia-chip-btn { background:none; border:1px solid var(--line); border-radius:999px; padding:9px 18px; font-size:12px; letter-spacing:0.03em; cursor:pointer; transition:background 300ms ease, color 300ms ease, border-color 300ms ease; }
+  .ia-chip-btn:focus-visible { outline:1px solid var(--text); outline-offset:3px; }
+  .ia-card { height:100%; border:1px solid var(--line); border-radius:16px; padding:clamp(20px,2.4vw,28px); display:flex; flex-direction:column; gap:10px; transition:opacity 450ms ease, transform 450ms ease, border-color 450ms ease; }
+  .ia-card:hover { border-color:var(--text) !important; transform:translateY(-3px) !important; opacity:1 !important; }
+
+  /* ---- hero orbit ---- */
+  .ia-hero-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(24px,5vw,72px); align-items:center; }
+  .ia-orb-wrap { container-type:inline-size; position:relative; width:calc(100% - clamp(40px,5vw,72px)); max-width:480px; margin-left:auto; margin-right:clamp(20px,2.6vw,36px); }
+  .ia-orb { display:block; width:100%; overflow:visible; }
+  .orb-label { position:absolute; font-size:clamp(12px,1.15vw,16px); letter-spacing:-0.01em; color:var(--secondary); white-space:nowrap; animation:iaLabelC 6s ease-in-out infinite; }
+  .orb-core-text { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); padding-left:0.03em; font-size:clamp(9px,2.6cqw,13px); letter-spacing:0.03em; color:var(--text); white-space:nowrap; }
+  .orb-ring { fill:none; stroke:var(--line); stroke-width:1; }
+  .orb-dash { fill:none; stroke:var(--subtle); stroke-width:1; stroke-dasharray:2 9; transform-origin:200px 200px; animation:iaSpinRev 70s linear infinite; }
+  .orb-spin { transform-origin:200px 200px; animation:iaSpin 6s linear infinite; }
+  .orb-comet { fill:none; stroke:var(--text); stroke-width:2; stroke-linecap:round; stroke-dasharray:70 810; stroke-dashoffset:70; }
+  .orb-pulse { fill:none; stroke:var(--text); stroke-width:1; opacity:0; transform-origin:200px 200px; animation:iaRing 4s ease-out infinite; }
+  .orb-pulse.b { animation-delay:2s; }
+  .orb-core { fill:var(--paper); stroke:var(--line); stroke-width:1; }
+  .orb-node { fill:var(--paper); stroke:var(--subtle); stroke-width:1.5; transform-box:fill-box; transform-origin:center; animation:iaNode 6s ease-in-out infinite; }
+  .orb-n1 { animation-delay:1.5s; } .orb-n2 { animation-delay:3s; } .orb-n3 { animation-delay:4.5s; }
+  @keyframes iaSpin { to { transform:rotate(360deg); } }
+  @keyframes iaSpinRev { to { transform:rotate(-360deg); } }
+  @keyframes iaRing { 0% { transform:scale(.45); opacity:.5; } 100% { transform:scale(1.55); opacity:0; } }
+  @keyframes iaNode { 0%, 14% { fill:var(--text); stroke:var(--text); transform:scale(1.7); } 30%, 100% { fill:var(--paper); stroke:var(--subtle); transform:scale(1); } }
+  @keyframes iaLabelC { 0%, 14% { color:var(--text); } 30%, 100% { color:var(--secondary); } }
+  .ia-cta { display:flex; flex-direction:column; align-items:flex-end; text-align:right; }
+  @media (max-width:900px) {
+    .ia-hero-grid { grid-template-columns:1fr; }
+    .ia-orb-wrap { width:calc(100% - 56px); max-width:320px; margin:0 auto; }
+  }
+  @media (max-width:680px) {
+    .ia-cta { align-items:flex-start; text-align:left; }
+  }
+
+  /* ---- interactive sheets ---- */
+  .ia-demo-grid { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:clamp(24px,4vw,56px); align-items:start; }
+  .ia-demo-bar { display:flex; align-items:center; gap:7px; padding:11px 14px; border-bottom:1px solid var(--line); }
+  .ia-demo-bar > i { width:9px; height:9px; border-radius:50%; background:var(--line); border:1px solid var(--subtle); box-sizing:border-box; }
+  .ia-demo-url { flex:1; margin-left:10px; text-align:center; font-size:11px; letter-spacing:0.03em; color:var(--secondary); border:1px solid var(--line); border-radius:999px; padding:4px 12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .ia-demo-frame { position:relative; width:100%; aspect-ratio:1440/735; overflow:hidden; background:#ffffff; --s:.5; }
+  .ia-demo-item { position:absolute; inset:0; }
+  .ia-demo-img { position:absolute; inset:0; width:100%; height:100%; display:block; object-fit:cover; transition:opacity 500ms ease; }
+  .ia-demo-ifr { position:absolute; top:0; left:0; width:1440px; height:735px; border:0; transform-origin:0 0; transform:scale(var(--s)); transition:opacity 500ms ease; background:#fff; }
+  .ia-demo-go { position:absolute; inset:0; width:100%; height:100%; border:0; margin:0; padding:0; background:linear-gradient(to top, rgba(0,0,0,.28), rgba(0,0,0,0) 45%); cursor:pointer; display:flex; align-items:flex-end; justify-content:center; padding-bottom:clamp(16px,3vw,32px); transition:opacity 400ms ease; }
+  .ia-demo-go > span { display:inline-flex; align-items:center; gap:10px; background:var(--text); color:var(--paper); border-radius:999px; padding:12px 22px; font-size:13px; letter-spacing:0.03em; box-shadow:0 8px 28px rgba(0,0,0,.28); transition:transform 300ms ease; }
+  .ia-demo-go:hover > span { transform:translateY(-3px); }
+  .ia-demo-go:focus-visible { outline:2px solid var(--text); outline-offset:-6px; }
+  .ia-demo-go > span > i { width:8px; height:8px; border-radius:50%; background:var(--paper); animation:iaPulseLight 1.9s ease-out infinite; }
+  @keyframes iaPulseLight { 0% { box-shadow:0 0 0 0 rgba(128,128,128,.7); } 100% { box-shadow:0 0 0 10px rgba(128,128,128,0); } }
+  .ia-demo-pt { display:flex; gap:12px; font-size:14px; line-height:1.5; padding:11px 0; border-top:1px solid var(--line); }
+
+  /* ---- real case ---- */
+  .ia-case { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:clamp(28px,4vw,56px); border:1px solid var(--line); border-radius:20px; padding:clamp(22px,3.4vw,48px); transition:border-color 350ms ease; }
+  .ia-case:hover { border-color:var(--text); }
+  .ia-status { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:11px; letter-spacing:0.05em; color:var(--secondary); }
+  .ia-status > i { width:7px; height:7px; border-radius:50%; background:var(--text); animation:iaPulse 1.9s ease-out infinite; }
+  .ia-benefit { display:flex; gap:12px; font-size:14px; line-height:1.5; padding:11px 0; border-top:1px solid var(--line); }
+  .ia-mock { border:1px solid var(--line); border-radius:14px; padding:clamp(18px,2.4vw,28px); display:flex; flex-direction:column; gap:clamp(20px,2.6vw,28px); background:rgba(128,128,128,.045); }
+  .ia-tl { position:relative; display:grid; flex:1; align-content:space-evenly; min-height:96px; padding:4px 0 2px; }
+  .ia-tl-row { position:relative; height:10px; border-radius:999px; background:var(--line); }
+  .ia-tl-bar { position:absolute; top:0; bottom:0; left:var(--l); width:0; border-radius:999px; background:var(--text); opacity:.88; transition:width 1100ms cubic-bezier(.22,.61,.36,1) var(--d); }
+  .ia-rv.in .ia-tl-bar { width:var(--w); }
+  .ia-tl-now { position:absolute; top:-6px; bottom:-6px; left:38%; width:1px; background:var(--text); }
+  .ia-tl-now > span { position:absolute; top:-15px; left:50%; transform:translateX(-50%); font-size:10px; letter-spacing:0.06em; text-transform:uppercase; color:var(--secondary); white-space:nowrap; }
+
+  /* ---- web cases ---- */
+  .ia-webs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(14px,1.8vw,24px); }
+  .ia-web { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:20px; overflow:hidden; transition:border-color 350ms ease; }
+  .ia-web:hover { border-color:var(--text); }
+  .ia-web-shot { display:block; position:relative; aspect-ratio:1537/784; overflow:hidden; border-bottom:1px solid var(--line); background:#111; }
+  .ia-web-shot img { width:100%; height:100%; object-fit:cover; display:block; transition:transform 900ms cubic-bezier(.22,.61,.36,1); }
+  .ia-web:hover .ia-web-shot img { transform:scale(1.04); }
+  .ia-web-body { padding:clamp(18px,2vw,28px); display:flex; flex-direction:column; flex:1; }
+  @media (max-width:900px) { .ia-webs { grid-template-columns:1fr; } }
+
+  .ia-case2 { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); margin-top:clamp(20px,3vw,32px); }
+  .ia-si-scroll { border-radius:14px; }
+  .ia-si-swipe { display:none; }
+  @media (max-width:680px) {
+    .ia-si-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:thin; padding-bottom:6px; }
+    .ia-si-scroll .ia-si-frame { width:880px; max-width:none; }
+    .ia-si-swipe { display:block; font-size:12px; color:var(--secondary); margin:8px 0 0; }
+  }
+  .ia-si-frame { position:relative; width:100%; aspect-ratio:1537/784; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#111; }
+  .ia-si-item { position:absolute; inset:0; display:block; }
+  .ia-si-item img { width:100%; height:100%; display:block; object-fit:cover; }
+  .ia-si-cap { min-height:2.9em; font-size:14px; line-height:1.45; margin:16px 0 14px; }
+
+  /* ---- criterio ---- */
+  .ia-crit { border-top:1px solid var(--line); padding-top:20px; transition:border-color 350ms ease; }
+  .ia-crit:hover { border-top-color:var(--text); }
+  .ia-grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:clamp(24px,3vw,40px); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    html { scroll-behavior:auto; }
+  }
+</style>
+</helmet>
+
+<div class="theme-root" style="position:relative; background:var(--paper); color:var(--text); overflow-x:hidden; min-height:100vh; display:flex; flex-direction:column;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
+    <a href="/" style="display:block; line-height:0;">
+      <img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;">
+    </a>
+    <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none; color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+        <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
+          <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
+        </span>
+        {{ themeLabel }}
+      </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
+    </div>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+  </nav>
+  <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none; color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+        <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
+          <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
+        </span>
+        {{ themeLabel }}
+      </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- HERO -->
+  <section style="position:relative; overflow:hidden; padding:clamp(56px,10vw,120px) clamp(24px,5vw,64px) clamp(48px,7vw,80px);">
+    <div class="ia-glow" aria-hidden="true"></div>
+    <div class="ia-hero-grid" style="position:relative;">
+      <div>
+        <div class="ia-fade" style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:clamp(20px,3vw,32px);">{{ t.eyebrow }}</div>
+        <h1 style="font-size:clamp(42px,6.8vw,112px); line-height:0.95; letter-spacing:-0.04em; font-weight:400; margin:0 0 clamp(24px,4vw,36px);"><span class="ia-line"><span>{{ t.h1a }}</span></span><span class="ia-line"><span>{{ t.h1b }}</span></span></h1>
+        <p class="ia-fade" style="animation-delay:350ms; font-size:clamp(15px,1.4vw,18px); line-height:1.55; color:var(--secondary); max-width:520px; margin:0 0 clamp(28px,4vw,40px);">{{ t.intro }}</p>
+        <div class="ia-fade" style="animation-delay:500ms; display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+          <a href="{{ waLink }}" target="_blank" style="text-decoration:none; background:var(--text); color:var(--paper); border-radius:999px; padding:14px 26px; font-size:13px; letter-spacing:0.03em; transition:opacity 300ms ease;" style-hover="opacity:0.8;">{{ t.ctaPrimary }}</a>
+          <a href="#trazabilidad" style="text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:13px 24px; font-size:13px; letter-spacing:0.03em; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ t.ctaSecondary }}</a>
+        </div>
+      </div>
+      <a href="#trazabilidad" class="ia-fade" style="animation-delay:300ms; display:block;" aria-label="{{ t.ctaSecondary }}">
+        <div class="ia-orb-wrap">
+        <svg class="ia-orb" viewBox="0 0 400 400" role="img" aria-hidden="true">
+          <circle class="orb-dash" cx="200" cy="200" r="188"/>
+          <circle class="orb-ring" cx="200" cy="200" r="140"/>
+          <circle class="orb-pulse" cx="200" cy="200" r="60"/>
+          <circle class="orb-pulse b" cx="200" cy="200" r="60"/>
+          <g class="orb-spin"><circle class="orb-comet" cx="200" cy="200" r="140" transform="rotate(-90 200 200)"/></g>
+          <circle class="orb-core" cx="200" cy="200" r="60"/>
+          <circle class="orb-node" cx="200" cy="60" r="7"/>
+          <circle class="orb-node orb-n1" cx="340" cy="200" r="7"/>
+          <circle class="orb-node orb-n2" cx="200" cy="340" r="7"/>
+          <circle class="orb-node orb-n3" cx="60" cy="200" r="7"/>
+        </svg>
+          <span class="orb-core-text">{{ t.heroCore }}</span>
+          <span class="orb-label" style="left:50%; top:9.5%; transform:translate(-50%,-50%);">{{ hs0 }}</span>
+          <span class="orb-label" style="left:90.5%; top:51.25%; transform:translateY(-50%); animation-delay:1.5s;">{{ hs1 }}</span>
+          <span class="orb-label" style="left:50%; top:93%; transform:translate(-50%,-50%); animation-delay:3s;">{{ hs2 }}</span>
+          <span class="orb-label" style="left:9.5%; top:51.25%; transform:translate(-100%,-50%); animation-delay:4.5s;">{{ hs3 }}</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- TRAZABILIDAD (interactiva) -->
+  <section id="trazabilidad" data-key="trace" ref="{{ refTrace }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsTrace }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.traceH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.traceP }}</p>
+      </div>
+
+      <div style="position:relative; margin-bottom:clamp(28px,4vw,44px);">
+        <div aria-hidden="true" style="position:absolute; top:7px; left:0; right:0; height:1px; background:var(--line);"></div>
+        <div aria-hidden="true" style="{{ trackStyle }}"></div>
+        <div aria-hidden="true" title="{{ t.loopTitle }}" style="{{ loopStyle }}">↺</div>
+        <div style="position:relative; display:grid; grid-template-columns:repeat(4,minmax(0,1fr));">
+          <sc-for list="{{ nodes }}" as="n" hint-placeholder-count="4">
+            <button class="ia-node" data-i="{{ n.i }}" onClick="{{ pickLayer }}" aria-pressed="{{ n.pressed }}" style="{{ n.btnStyle }}" style-hover="color:var(--text);">
+              <span class="ia-dot" style="{{ n.dotStyle }}"></span>
+              <span style="font-size:13px; color:var(--num); margin-top:10px;">{{ n.n }}</span>
+              <span style="font-size:clamp(15px,2vw,26px); letter-spacing:-0.01em; line-height:1.15;">{{ n.short }}</span>
+              <span class="ia-hide-sm" style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase;">{{ n.tag }}</span>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+
+      <div style="display:grid;">
+        <sc-for list="{{ panels }}" as="p" hint-placeholder-count="4">
+          <div aria-hidden="{{ p.hidden }}" style="{{ p.style }}">
+            <div class="ia-panel-grid" style="display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:clamp(20px,4vw,56px); align-items:start;">
+              <div>
+                <div style="font-size:clamp(28px,3.6vw,52px); line-height:1; letter-spacing:-0.03em; margin-bottom:12px;">{{ p.name }}</div>
+                <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase;">{{ p.tag }}</div>
+              </div>
+              <div>
+                <p style="font-size:clamp(15px,1.3vw,17px); line-height:1.5; margin:0 0 18px;">{{ p.desc }}</p>
+                <p style="font-size:13px; line-height:1.5; color:var(--secondary); margin:0 0 22px;"><span style="color:var(--text);">→</span> {{ p.flow }}</p>
+                <a href="#aplicaciones" tabindex="{{ p.tab }}" style="font-size:12px; letter-spacing:0.03em; text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ p.seeText }}</a>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-size:13px; color:var(--secondary); margin:clamp(24px,3vw,32px) 0 0;">{{ t.traceNote }}</p>
+    </div>
+  </section>
+
+  <!-- FICHAS INTERACTIVAS (demos) -->
+  <section id="fichas" data-key="demo" ref="{{ refDemo }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsDemo }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px); margin-bottom:clamp(28px,4vw,40px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.demoH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.demoP }}</p>
+      </div>
+      <div role="group" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:clamp(24px,3vw,32px);">
+        <sc-for list="{{ demoTabs }}" as="c" hint-placeholder-count="3">
+          <button class="ia-chip-btn" data-i="{{ c.i }}" onClick="{{ pickDemo }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+      <div class="ia-demo-grid">
+        <div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:12px;">{{ demoCur.kind }}</div>
+          <div style="font-size:clamp(28px,3vw,42px); line-height:1.02; letter-spacing:-0.03em; margin-bottom:clamp(18px,2.4vw,28px);">{{ demoCur.name }}</div>
+          <div>
+            <sc-for list="{{ demoPoints }}" as="b" hint-placeholder-count="3">
+              <div class="ia-demo-pt"><span aria-hidden="true">→</span><span>{{ b.text }}</span></div>
+            </sc-for>
+          </div>
+          <a href="{{ demoCur.url }}" target="_blank" rel="noopener" style="display:inline-block; margin-top:20px; font-size:12px; letter-spacing:0.03em; text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ t.demoOpen }}</a>
+        </div>
+        <div style="border:1px solid var(--line); border-radius:16px; overflow:hidden;">
+          <div class="ia-demo-bar" aria-hidden="true"><i></i><i></i><i></i><span class="ia-demo-url">{{ demoCur.host }}</span></div>
+          <div class="ia-demo-frame" ref="{{ refFrame }}">
+            <sc-for list="{{ demoItems }}" as="d" hint-placeholder-count="3">
+              <div class="ia-demo-item" aria-hidden="{{ d.hidden }}" style="{{ d.itemStyle }}">
+                <img class="ia-demo-img" src="{{ d.poster }}" alt="{{ d.alt }}" loading="lazy" style="{{ d.imgStyle }}">
+                <iframe class="ia-demo-ifr" data-i="{{ d.i }}" data-live="{{ d.src }}" title="{{ d.name }}" tabindex="{{ d.tab }}" style="{{ d.ifrStyle }}"></iframe>
+                <button class="ia-demo-go" data-i="{{ d.i }}" onClick="{{ goLive }}" tabindex="{{ d.goTab }}" style="{{ d.goStyle }}"><span><i></i>{{ t.demoHint }}</span></button>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+      <a href="{{ waDemoLink }}" target="_blank" style="display:inline-block; margin-top:clamp(22px,3vw,32px); font-size:13px; letter-spacing:0.03em; text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ t.demoMore }}</a>
+    </div>
+  </section>
+
+  <!-- METODOLOGIA -->
+  <section id="metodologia" data-key="method" ref="{{ refMethod }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsMethod }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.methodH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.methodP }}</p>
+      </div>
+      <div class="ia-meth {{ methClass }}">
+        <div class="ia-stag" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:clamp(28px,4vw,48px) 32px;">
+          <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+            <button type="button" class="ia-step" data-i="{{ s.i }}" data-s="{{ s.state }}" aria-current="{{ s.cur }}" onClick="{{ pickMeth }}">
+              <div class="ia-mline"><i class="ia-mdot"></i></div>
+              <div class="ia-letter" style="font-size:clamp(40px,5vw,72px); line-height:1; font-weight:400; letter-spacing:-0.02em; margin-bottom:14px;">{{ s.letter }}</div>
+              <div class="ia-sbody">
+                <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:8px;">{{ s.name }}</div>
+                <div style="font-size:13px; line-height:1.55; color:var(--secondary); max-width:260px;">{{ s.desc }}</div>
+              </div>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APLICACIONES (filtrables) -->
+  <section id="aplicaciones" data-key="apps" ref="{{ refApps }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsApps }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px); margin-bottom:clamp(28px,4vw,40px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.appsH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.appsP }}</p>
+      </div>
+      <div role="group" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:clamp(24px,3vw,32px);">
+        <sc-for list="{{ chips }}" as="c" hint-placeholder-count="4">
+          <button class="ia-chip-btn" data-f="{{ c.key }}" onClick="{{ pickFilter }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+      <div class="ia-apps ia-stag">
+        <sc-for list="{{ apps }}" as="a" hint-placeholder-count="8">
+          <div>
+            <div class="ia-card" style="{{ a.style }}">
+              <div style="font-size:13px; color:var(--num);">{{ a.n }}</div>
+              <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em;">{{ a.name }}</div>
+              <div style="font-size:13px; line-height:1.55; color:var(--secondary); flex:1;">{{ a.desc }}</div>
+              <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; padding-top:12px; border-top:1px solid var(--line); margin-top:6px;">{{ a.tags }}</div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASOS REALES -->
+  <section id="casos" data-key="cases" ref="{{ refCases }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsCases }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px); margin-bottom:clamp(28px,4vw,40px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.casesH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.casesP }}</p>
+      </div>
+      <div class="ia-case">
+        <div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin-bottom:clamp(18px,2.4vw,26px);">
+            <span style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase;">{{ t.feat.client }}</span>
+            <span class="ia-status"><i></i>{{ t.feat.status }}</span>
+          </div>
+          <h3 style="font-size:clamp(26px,3vw,44px); line-height:1.02; letter-spacing:-0.03em; font-weight:400; margin:0 0 16px;">{{ t.feat.title }}</h3>
+          <p style="font-size:clamp(14px,1.2vw,16px); line-height:1.55; color:var(--secondary); margin:0 0 12px; max-width:440px;">{{ t.feat.desc }}</p>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:clamp(22px,3vw,34px);">{{ t.feat.layers }}</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:10px; color:var(--text);">{{ t.feat.benefitsLabel }}</div>
+          <div>
+            <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="4">
+              <div class="ia-benefit"><span aria-hidden="true">→</span><span>{{ b.text }}</span></div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div class="ia-mock">
+          <div>
+            <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:16px;">{{ t.feat.stepsLabel }}</div>
+            <div style="position:relative;">
+              <div aria-hidden="true" style="position:absolute; top:7px; left:0; right:0; height:1px; background:var(--line);"></div>
+              <div aria-hidden="true" style="{{ caseTrackStyle }}"></div>
+              <div style="position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr));">
+                <sc-for list="{{ caseNodes }}" as="n" hint-placeholder-count="3">
+                  <button class="ia-node" data-i="{{ n.i }}" onClick="{{ pickCaseStep }}" aria-pressed="{{ n.pressed }}" style="{{ n.btnStyle }}" style-hover="color:var(--text);">
+                    <span class="ia-dot" style="{{ n.dotStyle }}"></span>
+                    <span style="font-size:13px; color:var(--num); margin-top:10px;">{{ n.n }}</span>
+                    <span style="font-size:clamp(15px,1.6vw,20px); letter-spacing:-0.01em; line-height:1.15;">{{ n.name }}</span>
+                  </button>
+                </sc-for>
+              </div>
+            </div>
+            <div style="display:grid; margin-top:18px;">
+              <sc-for list="{{ casePanels }}" as="p" hint-placeholder-count="3">
+                <p aria-hidden="{{ p.hidden }}" style="{{ p.style }}">{{ p.desc }}</p>
+              </sc-for>
+            </div>
+          </div>
+
+          <div aria-hidden="true" style="flex:1; display:flex; flex-direction:column;">
+            <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:36px;">{{ t.feat.timelineLabel }}</div>
+            <div class="ia-tl">
+              <div class="ia-tl-row"><div class="ia-tl-bar" style="--l:0%; --w:34%; --d:150ms;"></div></div>
+              <div class="ia-tl-row"><div class="ia-tl-bar" style="--l:14%; --w:46%; --d:300ms;"></div></div>
+              <div class="ia-tl-row"><div class="ia-tl-bar" style="--l:30%; --w:38%; --d:450ms;"></div></div>
+              <div class="ia-tl-row"><div class="ia-tl-bar" style="--l:54%; --w:40%; --d:600ms;"></div></div>
+              <div class="ia-tl-now"><span>{{ t.feat.today }}</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ia-case ia-case2">
+        <div>
+          <div class="ia-si-scroll">
+            <div class="ia-si-frame">
+              <sc-for list="{{ siItems }}" as="s" hint-placeholder-count="4">
+                <a class="ia-si-item" href="{{ s.src }}" target="_blank" rel="noopener" aria-hidden="{{ s.hidden }}" tabindex="{{ s.tab }}" style="{{ s.style }}"><img src="{{ s.src }}" alt="{{ s.alt }}" loading="lazy"></a>
+              </sc-for>
+            </div>
+          </div>
+          <p class="ia-si-swipe" aria-hidden="true">{{ t.feat2.swipe }}</p>
+          <p class="ia-si-cap" aria-live="polite">{{ siCur.cap }}</p>
+          <div role="group" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+            <sc-for list="{{ siTabs }}" as="c" hint-placeholder-count="4">
+              <button class="ia-chip-btn" data-i="{{ c.i }}" onClick="{{ pickSi }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}">{{ c.label }}</button>
+            </sc-for>
+          </div>
+          <p style="font-size:12px; line-height:1.5; color:var(--secondary); margin:0;">{{ t.feat2.note }}</p>
+        </div>
+        <div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin-bottom:clamp(18px,2.4vw,26px);">
+            <span style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase;">{{ t.feat2.client }}</span>
+            <span class="ia-status"><i></i>{{ t.feat2.status }}</span>
+          </div>
+          <h3 style="font-size:clamp(26px,3vw,44px); line-height:1.02; letter-spacing:-0.03em; font-weight:400; margin:0 0 16px;">{{ t.feat2.title }}</h3>
+          <p style="font-size:clamp(14px,1.2vw,16px); line-height:1.55; color:var(--secondary); margin:0 0 12px; max-width:440px;">{{ t.feat2.desc }}</p>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:clamp(22px,3vw,34px);">{{ t.feat2.layers }}</div>
+          <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:10px; color:var(--text);">{{ t.feat2.benefitsLabel }}</div>
+          <div>
+            <sc-for list="{{ siBenefits }}" as="b" hint-placeholder-count="3">
+              <div class="ia-benefit"><span aria-hidden="true">→</span><span>{{ b.text }}</span></div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+      <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin:clamp(40px,5vw,64px) 0 clamp(18px,2.4vw,26px); color:var(--text);">{{ t.websLabel }}</div>
+      <div class="ia-webs">
+        <sc-for list="{{ webs }}" as="w" hint-placeholder-count="3">
+          <div class="ia-web">
+            <a class="ia-web-shot" href="{{ w.url }}" target="_blank" rel="noopener" aria-label="{{ w.visit }}: {{ w.client }}"><img src="{{ w.img }}" alt="{{ w.alt }}" loading="lazy"></a>
+            <div class="ia-web-body">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-bottom:16px;">
+                <span class="ia-status"><i></i>{{ w.status }}</span>
+              </div>
+              <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-bottom:10px;">{{ w.client }}</div>
+              <h3 style="font-size:clamp(20px,1.9vw,28px); line-height:1.1; letter-spacing:-0.02em; font-weight:400; margin:0 0 12px;">{{ w.title }}</h3>
+              <p style="font-size:14px; line-height:1.55; color:var(--secondary); margin:0 0 16px;">{{ w.desc }}</p>
+              <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase; margin-top:auto; padding-bottom:16px;">{{ w.layers }}</div>
+              <a href="{{ w.url }}" target="_blank" rel="noopener" style="align-self:flex-start; font-size:13px; letter-spacing:0.03em; text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ w.visit }}</a>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+      <a href="{{ waCaseLink }}" target="_blank" style="display:inline-block; margin-top:clamp(22px,3vw,32px); font-size:13px; letter-spacing:0.03em; text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ t.casesMore }}</a>
+    </div>
+  </section>
+
+  <!-- CRITERIO -->
+  <section id="criterio" data-key="crit" ref="{{ refCrit }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="ia-rv {{ clsCrit }}">
+      <div style="display:flex; gap:clamp(24px,4vw,64px); flex-wrap:wrap; justify-content:space-between; margin-bottom:clamp(40px,6vw,64px);">
+        <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px;">{{ t.critH2 }}</h2>
+        <p style="font-size:14px; line-height:1.5; max-width:280px; color:var(--secondary); margin:0;">{{ t.critP }}</p>
+      </div>
+      <div class="ia-grid4 ia-stag">
+        <sc-for list="{{ crit }}" as="c" hint-placeholder-count="4">
+          <div class="ia-crit">
+            <div style="font-size:13px; color:var(--num); margin-bottom:12px;">{{ c.n }}</div>
+            <div style="font-size:clamp(20px,2vw,26px); font-weight:400; letter-spacing:-0.01em; margin-bottom:8px;">{{ c.title }}</div>
+            <div style="font-size:13px; line-height:1.55; color:var(--secondary); max-width:260px;">{{ c.desc }}</div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section data-key="cta" ref="{{ refCta }}" style="flex:1; padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line); padding-bottom:clamp(64px,10vw,120px);">
+    <div class="ia-rv ia-cta {{ clsCta }}">
+      <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0; max-width:720px; margin-bottom:20px;">{{ t.ctaH2 }}</h2>
+      <p style="font-size:15px; line-height:1.55; color:var(--secondary); max-width:520px; margin:0 0 32px;">{{ t.ctaP }}</p>
+      <a href="{{ waLink }}" target="_blank" style="display:inline-block; text-decoration:none; background:var(--text); color:var(--paper); border-radius:999px; padding:15px 30px; font-size:13px; letter-spacing:0.03em; transition:opacity 300ms ease;" style-hover="opacity:0.8;">{{ t.ctaBtn }}</a>
+    </div>
+  </section>
+
+  <footer style="padding:clamp(24px,4vw,32px) clamp(24px,5vw,64px); border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; font-size:10px; letter-spacing:0.04em; color:var(--secondary);">
+    <span>© CAVA Estudio {{ currentYear }}</span>
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+      <a href="mailto:contacto@cavaestudio.cl" style="text-decoration:none;" style-hover="color:var(--text);">contacto@cavaestudio.cl</a>
+      <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
+      <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
+    </div>
+    <span>{{ t.footerTag }}</span>
+  </footer>
+
+</div>
+
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { lang: CAVA_I18N.initialLang(), mobileMenuOpen: false, active: 0, filter: null, caseStep: 0, siStep: 0, methStep: 0, demo: 0, demoLive: {}, demoReady: {}, visible: {}, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  _auto = true;
+  _autoCase = true;
+  _autoSi = true;
+  _autoDemo = true;
+  _autoMeth = true;
+  _reduceMotion = typeof window !== 'undefined' && !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  _webUrls = ['https://vallesecreto.cl/', 'https://www.vivozen.cl/', 'https://dimerco.vercel.app/'];
+  _webImgs = ['assets/ia-web-vallesecreto.jpg', 'assets/ia-web-vivozen.jpg', 'assets/ia-web-dimerco.jpg'];
+  _siShots = ['assets/ia-si-cronograma.jpg', 'assets/ia-si-prearmado.jpg', 'assets/ia-si-insumos.jpg', 'assets/ia-si-recepcion.jpg', 'assets/ia-si-calendario.jpg'];
+  _els = {};
+  _demoUrls = ['https://trinova-test-black.vercel.app/', 'https://pres-viognier-ae25.vercel.app/ficha/', 'https://florencia-ficha.vercel.app/'];
+  _demoFocus = ['77%', '9%', '13%'];
+  _demoPosters = ['assets/ia-demo-trinova.jpg', 'assets/ia-demo-viognier.jpg', 'assets/ia-demo-florencia.jpg'];
+  _appLayers = [[0], [0], [1], [1], [1], [2], [2], [0, 2]];
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "footerTag": "Pensar / Decir / Hacer.",
+      "navServices": "SERVICIOS",
+      "navWork": "PORTAFOLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTACTO",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "navAI": "IA APLICADA",
+      "docTitle": "Inteligencia Aplicada | CAVA Estudio",
+      "docDesc": "IA aplicada a negocios con criterio de marca: conectamos branding, sistemas comerciales, sistemas de control e inteligencia artificial en una sola cadena trazable.",
+      "eyebrow": "INTELIGENCIA APLICADA",
+      "h1a": "IA con criterio",
+      "h1b": "de marca.",
+      "intro": "La IA no funciona sola. Sin marca, sin procesos y sin métricas, solo automatiza el desorden. En CAVA la conectamos con todo lo que construimos contigo.",
+      "ctaPrimary": "Conversemos →",
+      "ctaSecondary": "Ver cómo funciona ↓",
+      "heroCore": "Trazabilidad",
+      "traceH2": "Una cadena. De la marca a la IA.",
+      "traceP": "Cada capa hereda a la anterior. Toca una para ver qué aporta.",
+      "layers": [
+            {
+                  "name": "Marca",
+                  "short": "Marca",
+                  "tag": "Define quién eres",
+                  "desc": "Identidad, tono y reglas visuales.",
+                  "flow": "Le da voz y criterio a los sistemas comerciales."
+            },
+            {
+                  "name": "Sistemas comerciales",
+                  "short": "Ventas",
+                  "tag": "Define cómo conviertes",
+                  "desc": "Embudo, propuestas, seguimiento y atención.",
+                  "flow": "Le entrega procesos ordenados al control."
+            },
+            {
+                  "name": "Sistemas de control",
+                  "short": "Control",
+                  "tag": "Define qué se mide",
+                  "desc": "Indicadores, procesos y estándares de calidad.",
+                  "flow": "Le fija reglas y métricas a la IA."
+            },
+            {
+                  "name": "IA aplicada",
+                  "short": "IA",
+                  "tag": "Ejecuta a escala",
+                  "desc": "Asistentes y automatizaciones que operan dentro de esas reglas.",
+                  "flow": "Devuelve resultados medibles a la marca."
+            }
+      ],
+      "flowLabel": "Aporta",
+      "traceNote": "Si algo falla, sabes en qué capa corregirlo.",
+      "seeApps": "Ver aplicaciones de esta capa ↓",
+      "seeAllApps": "Ver todas las aplicaciones ↓",
+      "loopTitle": "Vuelve a la marca",
+      "methodH2": "C.A.V.A. aplicado a IA.",
+      "methodP": "Así decidimos dónde la IA sí aporta.",
+      "steps": [
+            {
+                  "name": "Contexto",
+                  "desc": "Mapeamos procesos, datos y equipos."
+            },
+            {
+                  "name": "Arquitectura",
+                  "desc": "Definimos qué se automatiza y qué no."
+            },
+            {
+                  "name": "Visualización",
+                  "desc": "Probamos con un piloto real y acotado."
+            },
+            {
+                  "name": "Activación",
+                  "desc": "Implementamos, medimos y mejoramos."
+            }
+      ],
+      "appsH2": "Dónde aplicamos IA.",
+      "appsP": "Filtra por capa para ver qué cubre cada una.",
+      "filterAll": "Todas",
+      "apps": [
+            {
+                  "name": "Contenido y comunicación",
+                  "desc": "Textos, campañas y calendarios con la voz de tu marca."
+            },
+            {
+                  "name": "Imagen, video y packaging",
+                  "desc": "Exploración visual y variaciones bajo dirección de arte."
+            },
+            {
+                  "name": "Ventas y atención",
+                  "desc": "Asistentes en WhatsApp y web que califican y derivan."
+            },
+            {
+                  "name": "Web y e-commerce",
+                  "desc": "Buscadores y asistentes dentro de tu sitio o tienda."
+            },
+            {
+                  "name": "Propuestas y documentos",
+                  "desc": "Cotizaciones y presentaciones desde tus plantillas."
+            },
+            {
+                  "name": "Procesos y automatización",
+                  "desc": "Flujos que eliminan las tareas repetitivas."
+            },
+            {
+                  "name": "Datos y paneles",
+                  "desc": "Indicadores claros y alertas para decidir con información."
+            },
+            {
+                  "name": "Conocimiento y calidad de marca",
+                  "desc": "Asistentes con tus manuales y revisión contra tu manual de marca."
+            }
+      ],
+      "critH2": "Nuestro criterio.",
+      "critP": "No es la herramienta. Es cómo la usamos.",
+      "crit": [
+            {
+                  "title": "Marca primero",
+                  "desc": "La IA hereda tu identidad, no al revés."
+            },
+            {
+                  "title": "Humano en el circuito",
+                  "desc": "Automatizamos lo repetitivo. Decides tú."
+            },
+            {
+                  "title": "Medible desde el día uno",
+                  "desc": "Cada solución nace con un indicador."
+            },
+            {
+                  "title": "Tus datos, tus reglas",
+                  "desc": "Defines qué se usa y quién accede."
+            }
+      ],
+      "ctaH2": "Partamos por entender tu negocio.",
+      "ctaP": "Una conversación para detectar dónde la IA aporta valor real en tu marca, tu venta o tu operación.",
+      "ctaBtn": "Conversemos por WhatsApp →",
+      "waAI": "Hola CAVA Estudio! Quiero conversar sobre Inteligencia Aplicada 👋",
+      "waCase": "Hola CAVA Estudio! Vi el caso de Los Lirios en Inteligencia Aplicada y tengo un proceso parecido 👋",
+      "casesH2": "Casos reales.",
+      "casesP": "Soluciones que construimos junto a nuestros clientes.",
+      "casesMore": "¿Tienes un proceso parecido? Conversemos →",
+      "websLabel": "Marca y presencia digital",
+      "webVisit": "Visitar sitio ↗",
+      "webs": [
+            {
+                  "client": "Viña Valle Secreto",
+                  "status": "Publicado",
+                  "title": "Una viña boutique, contada desde su territorio.",
+                  "desc": "Sitio trilingüe que lleva la identidad de la viña a la web: sus líneas de vino, la bodega, las experiencias y la reserva de visitas.",
+                  "layers": "Marca + Sistemas comerciales"
+            },
+            {
+                  "client": "vivOzen · Centro de práctica Zen",
+                  "status": "Publicado",
+                  "title": "Una marca serena, hecha sitio web.",
+                  "desc": "Un sitio con el ritmo pausado de la práctica: quiénes son, qué ofrecen y cómo participar, sin ruido ni distracciones.",
+                  "layers": "Marca + Sitio web"
+            },
+            {
+                  "client": "Dimerco · Ingredientes industriales",
+                  "status": "Propuesta",
+                  "title": "La web de una distribuidora técnica.",
+                  "desc": "Propuesta de sitio para 40 años de experiencia: industrias, catálogo y cotización directa, en español e inglés.",
+                  "layers": "Marca + Sistemas comerciales"
+            }
+      ],
+      "feat2": {
+            "client": "Santa Irene · Bodegas y Viñedos",
+            "status": "Prototipo",
+            "title": "Órdenes e insumos, bajo control.",
+            "desc": "Un sistema para seguir cada orden de exportación, desde el pre-armado hasta la carga.",
+            "layers": "Sistemas de control",
+            "benefitsLabel": "Qué gana el negocio",
+            "benefits": [
+                  "Todas las órdenes, su avance y sus atrasos en una sola vista.",
+                  "Mínimos, pallets y contenedor validados antes de crear la orden.",
+                  "Cada insumo con su estado, hasta que llega a bodega."
+            ],
+            "shots": [
+                  {
+                        "tab": "Cronograma",
+                        "cap": "Las órdenes abiertas en una línea de tiempo, con sus atrasos a la vista."
+                  },
+                  {
+                        "tab": "Pre-armado",
+                        "cap": "Valida mínimos, pallets y contenedor, y cruza los insumos con el stock."
+                  },
+                  {
+                        "tab": "Insumos",
+                        "cap": "Cada insumo de cada orden, con su estado hasta que llega a bodega."
+                  },
+                  {
+                        "tab": "Línea de insumos",
+                        "cap": "Cuándo llega cada insumo a bodega, con la fecha probable en planta y desde cuándo se puede producir."
+                  },
+                  {
+                        "tab": "Calendario",
+                        "cap": "Cargas y vencimientos de hitos en un solo calendario."
+                  }
+            ],
+            "swipe": "Desliza para recorrer la captura →",
+            "note": "Capturas del sistema, con nombres y montos reservados. Toca una imagen para verla grande."
+      },
+      "demoH2": "Del PDF a la experiencia.",
+      "demoP": "Fichas técnicas vivas: el producto se explora, no se lee. Pruébalas.",
+      "demoHint": "Toca para explorar",
+      "demoOpen": "Abrir en pantalla completa ↗",
+      "demoClose": "Volver a la imagen",
+      "demoMore": "¿Tu producto merece más que un PDF? Conversemos →",
+      "waDemo": "Hola CAVA Estudio! Vi las fichas interactivas en Inteligencia Aplicada y quiero una para mi producto 👋",
+      "demos": [
+            {
+                  "tab": "Industria",
+                  "name": "Trinova OFPV",
+                  "kind": "Válvula industrial",
+                  "points": [
+                        "Toca el producto y descubre cada componente.",
+                        "Elige el diámetro y ve cotas y peso al instante.",
+                        "Simula el cierre y configura tu especificación."
+                  ]
+            },
+            {
+                  "tab": "Vino",
+                  "name": "Private Viognier",
+                  "kind": "Vino de edición numerada",
+                  "points": [
+                        "Ajusta el análisis técnico y entiende cada dato.",
+                        "Proceso, nota de cata, quiz y maridaje en un solo lugar.",
+                        "Disponible en español, inglés y portugués."
+                  ]
+            },
+            {
+                  "tab": "Flores",
+                  "name": "Alexander Fleming",
+                  "kind": "Peonía de corte",
+                  "points": [
+                        "Temporada y cadena de frío, hora por hora.",
+                        "La apertura de la flor, día a día.",
+                        "Todo lo que necesita el florista al recibir la caja."
+                  ]
+            }
+      ],
+      "feat": {
+            "client": "Comercializadora Los Lirios",
+            "status": "En desarrollo",
+            "title": "Órdenes de compra, del stock al proveedor.",
+            "desc": "Un sistema que toma todo el stock, arma las órdenes de compra y las envía por correo a los proveedores.",
+            "layers": "Sistemas de control + IA aplicada",
+            "benefitsLabel": "Qué gana el negocio",
+            "benefits": [
+                  "Menos horas armando órdenes a mano.",
+                  "Compras basadas en el stock real.",
+                  "Cada proveedor recibe su orden por correo, sin pasos manuales.",
+                  "Los insumos, a la vista en el tiempo."
+            ],
+            "stepsLabel": "Cómo funciona",
+            "steps": [
+                  {
+                        "name": "Stock",
+                        "desc": "Reúne todo el stock en un solo lugar."
+                  },
+                  {
+                        "name": "Órdenes",
+                        "desc": "Arma las órdenes de compra a partir de ese stock."
+                  },
+                  {
+                        "name": "Proveedores",
+                        "desc": "Envía cada orden por correo al proveedor que corresponde."
+                  }
+            ],
+            "timelineLabel": "Línea de tiempo de insumos",
+            "today": "Hoy"
+      }
+    },
+    en: {
+      "footerTag": "Think / Say / Do.",
+      "navServices": "SERVICES",
+      "navWork": "PORTFOLIO",
+      "navMethod": "METHOD",
+      "navContact": "CONTACT",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "navAI": "APPLIED AI",
+      "docTitle": "Applied Intelligence | CAVA Estudio",
+      "docDesc": "AI applied to business with brand judgment: we connect branding, commercial systems, control systems and artificial intelligence into one traceable chain.",
+      "eyebrow": "APPLIED INTELLIGENCE",
+      "h1a": "AI with",
+      "h1b": "brand judgment.",
+      "intro": "AI doesn’t work on its own. Without a brand, processes and metrics, it only automates the mess. At CAVA we connect it to everything we build with you.",
+      "ctaPrimary": "Let’s talk →",
+      "ctaSecondary": "See how it works ↓",
+      "heroCore": "Traceability",
+      "traceH2": "One chain. From brand to AI.",
+      "traceP": "Each layer inherits from the one before. Tap one to see what it brings.",
+      "layers": [
+            {
+                  "name": "Brand",
+                  "short": "Brand",
+                  "tag": "Defines who you are",
+                  "desc": "Identity, tone and visual rules.",
+                  "flow": "Gives the commercial systems a voice and judgment."
+            },
+            {
+                  "name": "Commercial systems",
+                  "short": "Sales",
+                  "tag": "Defines how you convert",
+                  "desc": "Funnel, proposals, follow-up and service.",
+                  "flow": "Hands orderly processes to control."
+            },
+            {
+                  "name": "Control systems",
+                  "short": "Control",
+                  "tag": "Defines what gets measured",
+                  "desc": "Indicators, processes and quality standards.",
+                  "flow": "Sets the rules and metrics for AI."
+            },
+            {
+                  "name": "Applied AI",
+                  "short": "AI",
+                  "tag": "Executes at scale",
+                  "desc": "Assistants and automations that operate within those rules.",
+                  "flow": "Returns measurable results to the brand."
+            }
+      ],
+      "flowLabel": "Contributes",
+      "traceNote": "If something fails, you know which layer to fix.",
+      "seeApps": "See this layer’s applications ↓",
+      "seeAllApps": "See all applications ↓",
+      "loopTitle": "Back to the brand",
+      "methodH2": "C.A.V.A. applied to AI.",
+      "methodP": "This is how we decide where AI really helps.",
+      "steps": [
+            {
+                  "name": "Context",
+                  "desc": "We map processes, data and teams."
+            },
+            {
+                  "name": "Architecture",
+                  "desc": "We define what gets automated and what doesn’t."
+            },
+            {
+                  "name": "Visualization",
+                  "desc": "We test with a real, focused pilot."
+            },
+            {
+                  "name": "Activation",
+                  "desc": "We implement, measure and improve."
+            }
+      ],
+      "appsH2": "Where we apply AI.",
+      "appsP": "Filter by layer to see what each one covers.",
+      "filterAll": "All",
+      "apps": [
+            {
+                  "name": "Content and communication",
+                  "desc": "Copy, campaigns and calendars in your brand’s voice."
+            },
+            {
+                  "name": "Image, video and packaging",
+                  "desc": "Visual exploration and variations under art direction."
+            },
+            {
+                  "name": "Sales and service",
+                  "desc": "Assistants on WhatsApp and the web that qualify and hand over."
+            },
+            {
+                  "name": "Web and e-commerce",
+                  "desc": "Search and assistants inside your site or store."
+            },
+            {
+                  "name": "Proposals and documents",
+                  "desc": "Quotes and presentations from your own templates."
+            },
+            {
+                  "name": "Processes and automation",
+                  "desc": "Flows that remove repetitive tasks."
+            },
+            {
+                  "name": "Data and dashboards",
+                  "desc": "Clear indicators and alerts to decide with information."
+            },
+            {
+                  "name": "Knowledge and brand quality",
+                  "desc": "Assistants with your manuals and review against your brand guidelines."
+            }
+      ],
+      "critH2": "Our judgment.",
+      "critP": "It’s not the tool. It’s how we use it.",
+      "crit": [
+            {
+                  "title": "Brand first",
+                  "desc": "AI inherits your identity, not the other way around."
+            },
+            {
+                  "title": "Human in the loop",
+                  "desc": "We automate the repetitive. You decide."
+            },
+            {
+                  "title": "Measurable from day one",
+                  "desc": "Every solution is born with an indicator."
+            },
+            {
+                  "title": "Your data, your rules",
+                  "desc": "You define what’s used and who has access."
+            }
+      ],
+      "ctaH2": "Let’s start by understanding your business.",
+      "ctaP": "A conversation to find where AI brings real value to your brand, your sales or your operation.",
+      "ctaBtn": "Talk to us on WhatsApp →",
+      "waAI": "Hi CAVA Estudio! I’d like to talk about Applied Intelligence 👋",
+      "waCase": "Hi CAVA Estudio! I saw the Los Lirios case in Applied Intelligence and I have a similar process 👋",
+      "casesH2": "Real cases.",
+      "casesP": "Solutions we build together with our clients.",
+      "casesMore": "Have a similar process? Let’s talk →",
+      "websLabel": "Brand and digital presence",
+      "webVisit": "Visit site ↗",
+      "webs": [
+            {
+                  "client": "Valle Secreto Winery",
+                  "status": "Live",
+                  "title": "A boutique winery, told through its land.",
+                  "desc": "A trilingual site that brings the winery’s identity to the web: its wine lines, the cellar, the experiences and visit bookings.",
+                  "layers": "Brand + Commercial systems"
+            },
+            {
+                  "client": "vivOzen · Zen practice center",
+                  "status": "Live",
+                  "title": "A serene brand, made into a website.",
+                  "desc": "A site with the unhurried rhythm of the practice: who they are, what they offer and how to join, with no noise or distractions.",
+                  "layers": "Brand + Website"
+            },
+            {
+                  "client": "Dimerco · Industrial ingredients",
+                  "status": "Proposal",
+                  "title": "The website of a technical distributor.",
+                  "desc": "A site proposal for 40 years of experience: industries, catalog and direct quote requests, in Spanish and English.",
+                  "layers": "Brand + Commercial systems"
+            }
+      ],
+      "feat2": {
+            "client": "Santa Irene · Wineries and Vineyards",
+            "status": "Prototype",
+            "title": "Orders and supplies, under control.",
+            "desc": "A system to follow every export order, from pre-assembly to loading.",
+            "layers": "Control systems",
+            "benefitsLabel": "What the business gains",
+            "benefits": [
+                  "All orders, their progress and delays in a single view.",
+                  "Minimums, pallets and container validated before creating the order.",
+                  "Every supply item with its status, until it reaches the warehouse."
+            ],
+            "shots": [
+                  {
+                        "tab": "Timeline",
+                        "cap": "Open orders on a timeline, with delays in plain sight."
+                  },
+                  {
+                        "tab": "Pre-assembly",
+                        "cap": "Validates minimums, pallets and container, and matches supplies against stock."
+                  },
+                  {
+                        "tab": "Supplies",
+                        "cap": "Every supply item of every order, with its status until it reaches the warehouse."
+                  },
+                  {
+                        "tab": "Supply timeline",
+                        "cap": "When each supply item reaches the warehouse, with the likely date at the plant and the earliest production start."
+                  },
+                  {
+                        "tab": "Calendar",
+                        "cap": "Loadings and milestone deadlines in a single calendar."
+                  }
+            ],
+            "swipe": "Swipe to explore the screenshot →",
+            "note": "System screenshots, with names and amounts withheld. Tap an image to see it larger."
+      },
+      "demoH2": "From PDF to experience.",
+      "demoP": "Living product sheets: the product is explored, not read. Try them.",
+      "demoHint": "Tap to explore",
+      "demoOpen": "Open full screen ↗",
+      "demoClose": "Back to the image",
+      "demoMore": "Does your product deserve more than a PDF? Let’s talk →",
+      "waDemo": "Hi CAVA Estudio! I saw the interactive product sheets in Applied Intelligence and I want one for my product 👋",
+      "demos": [
+            {
+                  "tab": "Industry",
+                  "name": "Trinova OFPV",
+                  "kind": "Industrial valve",
+                  "points": [
+                        "Tap the product and discover each component.",
+                        "Pick the diameter and see dimensions and weight instantly.",
+                        "Simulate the closing and configure your specification."
+                  ]
+            },
+            {
+                  "tab": "Wine",
+                  "name": "Private Viognier",
+                  "kind": "Numbered-edition wine",
+                  "points": [
+                        "Adjust the technical analysis and understand every figure.",
+                        "Process, tasting note, quiz and pairing in one place.",
+                        "Available in Spanish, English and Portuguese."
+                  ]
+            },
+            {
+                  "tab": "Flowers",
+                  "name": "Alexander Fleming",
+                  "kind": "Cut peony",
+                  "points": [
+                        "Season and cold chain, hour by hour.",
+                        "The flower opening, day by day.",
+                        "Everything the florist needs when the box arrives."
+                  ]
+            }
+      ],
+      "feat": {
+            "client": "Comercializadora Los Lirios",
+            "status": "In development",
+            "title": "Purchase orders, from stock to supplier.",
+            "desc": "A system that takes all the stock, builds the purchase orders and emails them to the suppliers.",
+            "layers": "Control systems + Applied AI",
+            "benefitsLabel": "What the business gains",
+            "benefits": [
+                  "Less time building orders by hand.",
+                  "Purchasing based on real stock.",
+                  "Each supplier gets their order by email, with no manual steps.",
+                  "Supplies visible over time."
+            ],
+            "stepsLabel": "How it works",
+            "steps": [
+                  {
+                        "name": "Stock",
+                        "desc": "Gathers all the stock in one place."
+                  },
+                  {
+                        "name": "Orders",
+                        "desc": "Builds the purchase orders from that stock."
+                  },
+                  {
+                        "name": "Suppliers",
+                        "desc": "Emails each order to the right supplier."
+                  }
+            ],
+            "timelineLabel": "Supplies timeline",
+            "today": "Today"
+      }
+    },
+    pt: {
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "navServices": "SERVIÇOS",
+      "navWork": "PORTFÓLIO",
+      "navMethod": "MÉTODO",
+      "navContact": "CONTATO",
+      "ariaTheme": "Alternar tema",
+      "ariaMenu": "Abrir menu",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "navAI": "IA APLICADA",
+      "docTitle": "Inteligência Aplicada | CAVA Estudio",
+      "docDesc": "IA aplicada a negócios com critério de marca: conectamos branding, sistemas comerciais, sistemas de controle e inteligência artificial em uma única cadeia rastreável.",
+      "eyebrow": "INTELIGÊNCIA APLICADA",
+      "h1a": "IA com critério",
+      "h1b": "de marca.",
+      "intro": "A IA não funciona sozinha. Sem marca, sem processos e sem métricas, ela só automatiza a bagunça. Na CAVA, a conectamos com tudo o que construímos com você.",
+      "ctaPrimary": "Vamos conversar →",
+      "ctaSecondary": "Ver como funciona ↓",
+      "heroCore": "Rastreabilidade",
+      "traceH2": "Uma cadeia. Da marca à IA.",
+      "traceP": "Cada camada herda da anterior. Toque em uma para ver o que ela traz.",
+      "layers": [
+            {
+                  "name": "Marca",
+                  "short": "Marca",
+                  "tag": "Define quem você é",
+                  "desc": "Identidade, tom e regras visuais.",
+                  "flow": "Dá voz e critério aos sistemas comerciais."
+            },
+            {
+                  "name": "Sistemas comerciais",
+                  "short": "Vendas",
+                  "tag": "Define como você converte",
+                  "desc": "Funil, propostas, acompanhamento e atendimento.",
+                  "flow": "Entrega processos organizados ao controle."
+            },
+            {
+                  "name": "Sistemas de controle",
+                  "short": "Controle",
+                  "tag": "Define o que se mede",
+                  "desc": "Indicadores, processos e padrões de qualidade.",
+                  "flow": "Define regras e métricas para a IA."
+            },
+            {
+                  "name": "IA aplicada",
+                  "short": "IA",
+                  "tag": "Executa em escala",
+                  "desc": "Assistentes e automações que operam dentro dessas regras.",
+                  "flow": "Devolve resultados mensuráveis à marca."
+            }
+      ],
+      "flowLabel": "Contribui",
+      "traceNote": "Se algo falha, você sabe em qual camada corrigir.",
+      "seeApps": "Ver aplicações desta camada ↓",
+      "seeAllApps": "Ver todas as aplicações ↓",
+      "loopTitle": "Volta para a marca",
+      "methodH2": "C.A.V.A. aplicado à IA.",
+      "methodP": "Assim decidimos onde a IA realmente ajuda.",
+      "steps": [
+            {
+                  "name": "Contexto",
+                  "desc": "Mapeamos processos, dados e equipes."
+            },
+            {
+                  "name": "Arquitetura",
+                  "desc": "Definimos o que se automatiza e o que não."
+            },
+            {
+                  "name": "Visualização",
+                  "desc": "Testamos com um piloto real e delimitado."
+            },
+            {
+                  "name": "Ativação",
+                  "desc": "Implementamos, medimos e melhoramos."
+            }
+      ],
+      "appsH2": "Onde aplicamos IA.",
+      "appsP": "Filtre por camada para ver o que cada uma cobre.",
+      "filterAll": "Todas",
+      "apps": [
+            {
+                  "name": "Conteúdo e comunicação",
+                  "desc": "Textos, campanhas e calendários com a voz da sua marca."
+            },
+            {
+                  "name": "Imagem, vídeo e packaging",
+                  "desc": "Exploração visual e variações sob direção de arte."
+            },
+            {
+                  "name": "Vendas e atendimento",
+                  "desc": "Assistentes no WhatsApp e na web que qualificam e encaminham."
+            },
+            {
+                  "name": "Web e e-commerce",
+                  "desc": "Buscas e assistentes dentro do seu site ou loja."
+            },
+            {
+                  "name": "Propostas e documentos",
+                  "desc": "Orçamentos e apresentações a partir dos seus modelos."
+            },
+            {
+                  "name": "Processos e automação",
+                  "desc": "Fluxos que eliminam tarefas repetitivas."
+            },
+            {
+                  "name": "Dados e painéis",
+                  "desc": "Indicadores claros e alertas para decidir com informação."
+            },
+            {
+                  "name": "Conhecimento e qualidade de marca",
+                  "desc": "Assistentes com seus manuais e revisão contra o seu manual de marca."
+            }
+      ],
+      "critH2": "Nosso critério.",
+      "critP": "Não é a ferramenta. É como a usamos.",
+      "crit": [
+            {
+                  "title": "Marca primeiro",
+                  "desc": "A IA herda a sua identidade, não o contrário."
+            },
+            {
+                  "title": "Humano no circuito",
+                  "desc": "Automatizamos o repetitivo. Você decide."
+            },
+            {
+                  "title": "Mensurável desde o primeiro dia",
+                  "desc": "Cada solução nasce com um indicador."
+            },
+            {
+                  "title": "Seus dados, suas regras",
+                  "desc": "Você define o que é usado e quem acessa."
+            }
+      ],
+      "ctaH2": "Vamos começar entendendo o seu negócio.",
+      "ctaP": "Uma conversa para detectar onde a IA agrega valor real na sua marca, nas suas vendas ou na sua operação.",
+      "ctaBtn": "Conversar no WhatsApp →",
+      "waAI": "Olá CAVA Estudio! Quero conversar sobre Inteligência Aplicada 👋",
+      "waCase": "Olá CAVA Estudio! Vi o caso da Los Lirios em Inteligência Aplicada e tenho um processo parecido 👋",
+      "casesH2": "Casos reais.",
+      "casesP": "Soluções que construímos junto com nossos clientes.",
+      "casesMore": "Tem um processo parecido? Vamos conversar →",
+      "websLabel": "Marca e presença digital",
+      "webVisit": "Visitar site ↗",
+      "webs": [
+            {
+                  "client": "Vinícola Valle Secreto",
+                  "status": "No ar",
+                  "title": "Uma vinícola boutique, contada a partir do seu território.",
+                  "desc": "Site trilíngue que leva a identidade da vinícola para a web: suas linhas de vinho, a cantina, as experiências e a reserva de visitas.",
+                  "layers": "Marca + Sistemas comerciais"
+            },
+            {
+                  "client": "vivOzen · Centro de prática Zen",
+                  "status": "No ar",
+                  "title": "Uma marca serena, feita site.",
+                  "desc": "Um site com o ritmo calmo da prática: quem são, o que oferecem e como participar, sem ruído nem distrações.",
+                  "layers": "Marca + Site"
+            },
+            {
+                  "client": "Dimerco · Ingredientes industriais",
+                  "status": "Proposta",
+                  "title": "O site de uma distribuidora técnica.",
+                  "desc": "Proposta de site para 40 anos de experiência: indústrias, catálogo e cotação direta, em espanhol e inglês.",
+                  "layers": "Marca + Sistemas comerciais"
+            }
+      ],
+      "feat2": {
+            "client": "Santa Irene · Vinícola e Vinhedos",
+            "status": "Protótipo",
+            "title": "Pedidos e insumos, sob controle.",
+            "desc": "Um sistema para acompanhar cada pedido de exportação, do pré-armado ao embarque.",
+            "layers": "Sistemas de controle",
+            "benefitsLabel": "O que o negócio ganha",
+            "benefits": [
+                  "Todos os pedidos, seu andamento e seus atrasos em uma única visão.",
+                  "Mínimos, pallets e contêiner validados antes de criar o pedido.",
+                  "Cada insumo com seu status, até chegar ao armazém."
+            ],
+            "shots": [
+                  {
+                        "tab": "Cronograma",
+                        "cap": "Os pedidos abertos em uma linha do tempo, com os atrasos à vista."
+                  },
+                  {
+                        "tab": "Pré-armado",
+                        "cap": "Valida mínimos, pallets e contêiner, e cruza os insumos com o estoque."
+                  },
+                  {
+                        "tab": "Insumos",
+                        "cap": "Cada insumo de cada pedido, com seu status até chegar ao armazém."
+                  },
+                  {
+                        "tab": "Linha de insumos",
+                        "cap": "Quando cada insumo chega ao armazém, com a data provável na planta e o início possível da produção."
+                  },
+                  {
+                        "tab": "Calendário",
+                        "cap": "Embarques e vencimentos de marcos em um só calendário."
+                  }
+            ],
+            "swipe": "Deslize para percorrer a captura →",
+            "note": "Capturas do sistema, com nomes e valores reservados. Toque em uma imagem para vê-la maior."
+      },
+      "demoH2": "Do PDF à experiência.",
+      "demoP": "Fichas técnicas vivas: o produto se explora, não se lê. Experimente.",
+      "demoHint": "Toque para explorar",
+      "demoOpen": "Abrir em tela cheia ↗",
+      "demoClose": "Voltar à imagem",
+      "demoMore": "O seu produto merece mais que um PDF? Vamos conversar →",
+      "waDemo": "Olá CAVA Estudio! Vi as fichas interativas em Inteligência Aplicada e quero uma para o meu produto 👋",
+      "demos": [
+            {
+                  "tab": "Indústria",
+                  "name": "Trinova OFPV",
+                  "kind": "Válvula industrial",
+                  "points": [
+                        "Toque no produto e descubra cada componente.",
+                        "Escolha o diâmetro e veja medidas e peso na hora.",
+                        "Simule o fechamento e configure sua especificação."
+                  ]
+            },
+            {
+                  "tab": "Vinho",
+                  "name": "Private Viognier",
+                  "kind": "Vinho de edição numerada",
+                  "points": [
+                        "Ajuste a análise técnica e entenda cada dado.",
+                        "Processo, nota de prova, quiz e harmonização em um só lugar.",
+                        "Disponível em espanhol, inglês e português."
+                  ]
+            },
+            {
+                  "tab": "Flores",
+                  "name": "Alexander Fleming",
+                  "kind": "Peônia de corte",
+                  "points": [
+                        "Temporada e cadeia de frio, hora a hora.",
+                        "A abertura da flor, dia a dia.",
+                        "Tudo o que o florista precisa ao receber a caixa."
+                  ]
+            }
+      ],
+      "feat": {
+            "client": "Comercializadora Los Lirios",
+            "status": "Em desenvolvimento",
+            "title": "Pedidos de compra, do estoque ao fornecedor.",
+            "desc": "Um sistema que reúne todo o estoque, monta os pedidos de compra e os envia por e-mail aos fornecedores.",
+            "layers": "Sistemas de controle + IA aplicada",
+            "benefitsLabel": "O que o negócio ganha",
+            "benefits": [
+                  "Menos horas montando pedidos à mão.",
+                  "Compras baseadas no estoque real.",
+                  "Cada fornecedor recebe seu pedido por e-mail, sem etapas manuais.",
+                  "Insumos visíveis ao longo do tempo."
+            ],
+            "stepsLabel": "Como funciona",
+            "steps": [
+                  {
+                        "name": "Estoque",
+                        "desc": "Reúne todo o estoque em um só lugar."
+                  },
+                  {
+                        "name": "Pedidos",
+                        "desc": "Monta os pedidos de compra a partir desse estoque."
+                  },
+                  {
+                        "name": "Fornecedores",
+                        "desc": "Envia cada pedido por e-mail ao fornecedor certo."
+                  }
+            ],
+            "timelineLabel": "Linha do tempo de insumos",
+            "today": "Hoje"
+      }
+    }
+  };
+
+  mkRef(key) {
+    if (!this['_ref_' + key]) this['_ref_' + key] = (el) => { this._els[key] = el; };
+    return this['_ref_' + key];
+  }
+  cls(key) { return this.state.visible[key] ? 'in' : ''; }
+
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidMount() {
+    this._applyLang();
+    // Reveal sections as they scroll into view.
+    const show = (k) => { if (this.state.visible[k]) return; this.setState((s) => ({ visible: { ...s.visible, [k]: true } })); };
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) show(e.target.dataset.key); });
+    }, { threshold: 0.12 });
+    Object.keys(this._els).forEach((k) => {
+      const el = this._els[k];
+      if (!el || k === 'frame') return;
+      this._io.observe(el);
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(k);
+    });
+    // The live sheets are laid out for a 1440px screen and scaled down to fit their frame.
+    const frame = this._els.frame;
+    if (frame && window.ResizeObserver) {
+      this._ro = new ResizeObserver(() => frame.style.setProperty('--s', String(frame.clientWidth / 1440)));
+      this._ro.observe(frame);
+      frame.style.setProperty('--s', String(frame.clientWidth / 1440));
+    }
+    if (frame) {
+      // `load` does not bubble, so listen in the capture phase to know when a live sheet has finished loading.
+      frame.addEventListener('load', (e) => {
+        const el = e.target;
+        if (!el || el.tagName !== 'IFRAME' || !/^https?:/.test(el.getAttribute('src') || '')) return;
+        const i = parseInt(el.dataset.i, 10);
+        this.setState((s) => ({ demoReady: { ...s.demoReady, [i]: true } }));
+      }, true);
+    }
+    // The chain plays by itself until the visitor takes over.
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce) {
+      this._timer = setInterval(() => {
+        if (!this._auto || !this.state.visible.trace) return;
+        this.setState((s) => ({ active: (s.active + 1) % 4 }));
+      }, 3200);
+      // The case study steps through stock -> orders -> suppliers the same way.
+      this._timerCase = setInterval(() => {
+        if (!this._autoCase || !this.state.visible.cases) return;
+        this.setState((s) => ({ caseStep: (s.caseStep + 1) % 3 }));
+      }, 3000);
+      // The system screenshots rotate too, a little slower so they can be read.
+      this._timerSi = setInterval(() => {
+        if (!this._autoSi || !this.state.visible.cases) return;
+        this.setState((s) => ({ siStep: (s.siStep + 1) % this._siShots.length }));
+      }, 4200);
+      // The method walks through C-A-V-A, filling each step's line as it goes.
+      this._timerMeth = setInterval(() => {
+        if (!this._autoMeth || !this.state.visible.method) return;
+        this.setState((s) => ({ methStep: (s.methStep + 1) % 4 }));
+      }, 2800);
+      // The interactive sheets rotate as well, until one is opened or picked.
+      this._timerDemo = setInterval(() => {
+        if (!this._autoDemo || !this.state.visible.demo) return;
+        if (Object.keys(this.state.demoLive).length) return;
+        this.setState((s) => ({ demo: (s.demo + 1) % this._demoUrls.length }));
+      }, 5000);
+    }
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
+    // Live sheets are only given a src once the visitor asks for them (a src in the markup would be fetched at parse time).
+    document.querySelectorAll('iframe.ia-demo-ifr').forEach((f) => {
+      const want = f.getAttribute('data-live') || '';
+      if (/^https?:/.test(want) && f.getAttribute('src') !== want) f.setAttribute('src', want);
+    });
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+    if (this._ro) this._ro.disconnect();
+    if (this._timer) clearInterval(this._timer);
+    if (this._timerCase) clearInterval(this._timerCase);
+    if (this._timerSi) clearInterval(this._timerSi);
+    if (this._timerDemo) clearInterval(this._timerDemo);
+    if (this._timerMeth) clearInterval(this._timerMeth);
+  }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
+    const dark = this.state.theme === 'dark';
+    const pad = (i) => String(i + 1).padStart(2, '0');
+    const { active, filter } = this.state;
+    const L = t.layers;
+    const fade = 'cubic-bezier(.22,.61,.36,1)';
+
+    const nodes = L.map((x, i) => {
+      const reached = i <= active;
+      return {
+        i, n: pad(i), short: x.short, tag: x.tag,
+        pressed: String(i === active),
+        btnStyle: 'color:' + (i === active ? 'var(--text)' : 'var(--secondary)') + ';',
+        dotStyle: 'background:' + (reached ? 'var(--text)' : 'var(--paper)') + '; border:1px solid ' + (reached ? 'var(--text)' : 'var(--subtle)') + ';' +
+          (i === active ? ' animation:iaPulse 1.9s ease-out infinite;' : '')
+      };
+    });
+    const panels = L.map((x, i) => {
+      const on = i === active;
+      return {
+        name: x.name, tag: x.tag, desc: x.desc, flow: x.flow,
+        hidden: String(!on), tab: on ? '0' : '-1',
+        seeText: i === 3 ? t.seeAllApps : t.seeApps,
+        style: 'grid-area:1/1; border:1px solid var(--line); border-radius:16px; padding:clamp(22px,3vw,40px); opacity:' + (on ? 1 : 0) +
+          '; transform:translateY(' + (on ? '0' : '10px') + '); visibility:' + (on ? 'visible' : 'hidden') +
+          '; transition:opacity 500ms ' + fade + ', transform 500ms ' + fade + ', visibility 0s linear ' + (on ? '0s' : '500ms') + ';'
+      };
+    });
+    const chipStyle = (on) => 'background:' + (on ? 'var(--text)' : 'transparent') + '; color:' + (on ? 'var(--paper)' : 'var(--secondary)') + '; border-color:' + (on ? 'var(--text)' : 'var(--line)') + ';';
+    const chips = [{ key: 'all', label: t.filterAll, pressed: String(filter === null), style: chipStyle(filter === null) }]
+      .concat(L.slice(0, 3).map((x, i) => ({ key: String(i), label: x.name, pressed: String(filter === i), style: chipStyle(filter === i) })));
+    const apps = t.apps.map((x, i) => {
+      const ls = this._appLayers[i];
+      const on = filter === null || ls.indexOf(filter) >= 0;
+      return {
+        n: pad(i), name: x.name, desc: x.desc,
+        tags: ls.map((j) => L[j].short).join(' + '),
+        style: 'opacity:' + (on ? 1 : 0.22) + '; transform:' + (on ? 'none' : 'scale(.98)') + '; border-color:' + (on && filter !== null ? 'var(--text)' : 'var(--line)') + ';'
+      };
+    });
+
+    const cs = this.state.caseStep;
+    const F = t.feat;
+    const caseNodes = F.steps.map((x, i) => {
+      const reached = i <= cs;
+      return {
+        i, n: pad(i), name: x.name,
+        pressed: String(i === cs),
+        btnStyle: 'color:' + (i === cs ? 'var(--text)' : 'var(--secondary)') + ';',
+        dotStyle: 'background:' + (reached ? 'var(--text)' : 'var(--paper)') + '; border:1px solid ' + (reached ? 'var(--text)' : 'var(--subtle)') + ';' +
+          (i === cs ? ' animation:iaPulse 1.9s ease-out infinite;' : '')
+      };
+    });
+    const casePanels = F.steps.map((x, i) => {
+      const on = i === cs;
+      return {
+        desc: x.desc, hidden: String(!on),
+        style: 'grid-area:1/1; margin:0; font-size:clamp(14px,1.2vw,16px); line-height:1.5; opacity:' + (on ? 1 : 0) + '; transform:translateY(' + (on ? '0' : '8px') +
+          '); visibility:' + (on ? 'visible' : 'hidden') + '; transition:opacity 450ms ' + fade + ', transform 450ms ' + fade + ', visibility 0s linear ' + (on ? '0s' : '450ms') + ';'
+      };
+    });
+
+    const si = this.state.siStep;
+    const G = t.feat2;
+    const siItems = G.shots.map((x, i) => {
+      const on = i === si;
+      return {
+        src: this._siShots[i], alt: G.title + ' — ' + x.tab,
+        hidden: String(!on), tab: on ? '0' : '-1',
+        style: 'opacity:' + (on ? 1 : 0) + '; visibility:' + (on ? 'visible' : 'hidden') + '; transition:opacity 600ms ' + fade + ', visibility 0s linear ' + (on ? '0s' : '600ms') + ';'
+      };
+    });
+    const siTabs = G.shots.map((x, i) => ({ i, label: x.tab, pressed: String(i === si), style: chipStyle(i === si) }));
+    const dm = this.state.demo;
+    const live = this.state.demoLive;
+    const hostOf = (u) => u.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    const demoItems = t.demos.map((x, i) => {
+      const on = i === dm;
+      const lv = !!live[i];
+      const rd = !!this.state.demoReady[i];
+      return {
+        i, name: x.name, alt: x.name + ' — ' + x.kind, poster: this._demoPosters[i],
+        src: lv ? this._demoUrls[i] : 'about:blank',
+        hidden: String(!on), tab: on && lv ? '0' : '-1', goTab: on && !lv ? '0' : '-1',
+        itemStyle: '--px:' + this._demoFocus[i] + '; opacity:' + (on ? 1 : 0) + '; visibility:' + (on ? 'visible' : 'hidden') + '; transition:opacity 450ms ' + fade + ', visibility 0s linear ' + (on ? '0s' : '450ms') + ';',
+        imgStyle: 'opacity:' + (rd ? 0 : 1) + '; pointer-events:none;',
+        ifrStyle: 'opacity:' + (rd ? 1 : 0) + '; pointer-events:' + (lv ? 'auto' : 'none') + ';',
+        goStyle: 'opacity:' + (lv ? 0 : 1) + '; pointer-events:' + (lv ? 'none' : 'auto') + ';'
+      };
+    });
+    const demoTabs = t.demos.map((x, i) => ({ i, label: x.tab, pressed: String(i === dm), style: chipStyle(i === dm) }));
+    const dcur = t.demos[dm];
+
+    return {
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
+      themeDotLeft: dark ? '13px' : '1px',
+      toggleTheme: () => this.setState((s) => {
+        const next = s.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('cava-theme', next); window.__cavaApplyTheme(next); } catch (e) {}
+        return { theme: next };
+      }),
+      mobileMenuOpen: this.state.mobileMenuOpen,
+      mobileMenuIcon: this.state.mobileMenuOpen ? '✕' : '☰',
+      toggleMobileMenu: () => this.setState((s) => ({ mobileMenuOpen: !s.mobileMenuOpen })),
+      currentYear: new Date().getFullYear(),
+      waLink: 'https://wa.me/56954621640?text=' + encodeURIComponent(t.waAI),
+      hs0: L[0].short, hs1: L[1].short, hs2: L[2].short, hs3: L[3].short,
+      // chain
+      nodes, panels,
+      trackStyle: 'position:absolute; top:7px; left:0; height:1px; background:var(--text); width:' + (active * 25) + '%; transition:width 700ms ' + fade + ';',
+      loopStyle: 'position:absolute; top:-3px; right:0; font-size:15px; line-height:1; transition:color 500ms ease, transform 700ms ' + fade + '; color:' + (active === 3 ? 'var(--text)' : 'var(--subtle)') + '; transform:rotate(' + (active === 3 ? '-360deg' : '0deg') + ');',
+      pickLayer: (e) => {
+        const i = parseInt(e.currentTarget.dataset.i, 10);
+        this._auto = false;
+        this.setState({ active: i, filter: i === 3 ? null : i });
+      },
+      // second real case
+      siItems, siTabs, siCur: G.shots[si], siBenefits: G.benefits.map((text) => ({ text })),
+      pickSi: (e) => {
+        this._autoSi = false;
+        this.setState({ siStep: parseInt(e.currentTarget.dataset.i, 10) });
+      },
+      // interactive sheets
+      demoItems, demoTabs,
+      demoCur: { kind: dcur.kind, name: dcur.name, url: this._demoUrls[dm], host: hostOf(this._demoUrls[dm]) },
+      demoPoints: dcur.points.map((text) => ({ text })),
+      waDemoLink: 'https://wa.me/56954621640?text=' + encodeURIComponent(t.waDemo),
+      pickDemo: (e) => {
+        this._autoDemo = false;
+        this.setState({ demo: parseInt(e.currentTarget.dataset.i, 10) });
+      },
+      goLive: (e) => {
+        this._autoDemo = false;
+        const i = parseInt(e.currentTarget.dataset.i, 10);
+        this.setState((s) => ({ demoLive: { ...s.demoLive, [i]: true } }));
+      },
+      refFrame: this.mkRef('frame'),
+      // real case
+      caseNodes, casePanels,
+      caseTrackStyle: 'position:absolute; top:7px; left:0; height:1px; background:var(--text); width:' + (cs * (100 / 3)) + '%; transition:width 700ms ' + fade + ';',
+      benefits: F.benefits.map((text) => ({ text })),
+      webs: t.webs.map((w, i) => ({ ...w, url: this._webUrls[i], img: this._webImgs[i], alt: w.client, visit: t.webVisit })),
+      waCaseLink: 'https://wa.me/56954621640?text=' + encodeURIComponent(t.waCase),
+      pickCaseStep: (e) => {
+        this._autoCase = false;
+        this.setState({ caseStep: parseInt(e.currentTarget.dataset.i, 10) });
+      },
+      // methodology, applications, criteria
+      steps: t.steps.map((x, i) => {
+        const ms = this.state.methStep;
+        const state = this._reduceMotion ? 'done' : (i < ms ? 'done' : (i === ms ? 'active' : 'todo'));
+        return { i, letter: 'CAVA'[i], ...x, state, cur: String(state === 'active' && !this._reduceMotion ? 'step' : 'false') };
+      }),
+      methClass: this._autoMeth && !this._reduceMotion ? '' : 'manual',
+      pickMeth: (e) => {
+        this._autoMeth = false;
+        this.setState({ methStep: parseInt(e.currentTarget.dataset.i, 10) });
+      },
+      chips, apps,
+      pickFilter: (e) => {
+        const f = e.currentTarget.dataset.f;
+        this._auto = false;
+        if (f === 'all') this.setState({ filter: null });
+        else this.setState({ filter: parseInt(f, 10), active: parseInt(f, 10) });
+      },
+      crit: t.crit.map((x, i) => ({ n: pad(i), ...x })),
+      // scroll reveal
+      refTrace: this.mkRef('trace'), refMethod: this.mkRef('method'), refApps: this.mkRef('apps'), refCases: this.mkRef('cases'), refDemo: this.mkRef('demo'), refCrit: this.mkRef('crit'), refCta: this.mkRef('cta'),
+      clsTrace: this.cls('trace'), clsMethod: this.cls('method'), clsApps: this.cls('apps'), clsCases: this.cls('cases'), clsDemo: this.cls('demo'), clsCrit: this.cls('crit'), clsCta: this.cls('cta')
+    };
+  }
+}
+</script>
+</body>
+</html>

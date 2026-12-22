@@ -146,6 +146,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   body { margin: 0; background: var(--paper); scroll-behavior: smooth; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
   * { box-sizing: border-box; }
   ::selection { background: rgba(0,0,0,.12); color: var(--text); }
+  .ai-home { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:clamp(32px,5vw,80px); align-items:center; }
+  .ai-row { position:relative; display:grid; grid-template-columns:34px minmax(0,1fr); align-items:baseline; padding:16px 0 16px 0; border-top:1px solid var(--line); }
+  .ai-row:last-of-type { border-bottom:1px solid var(--line); }
+  .ai-row .ai-dot { position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:999px; background:var(--text); animation:aiDot 6s ease-out infinite; }
+  .ai-view { position:relative; width:100%; aspect-ratio:1537/784; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#111; }
+  .ai-shot { position:absolute; inset:0; display:block; transition:opacity 600ms cubic-bezier(.22,.61,.36,1), visibility 0s linear 600ms; }
+  .ai-shot.on { visibility:visible; opacity:1; transition:opacity 600ms cubic-bezier(.22,.61,.36,1), visibility 0s; }
+  .ai-shot img { width:100%; height:100%; object-fit:cover; display:block; transition:transform 900ms cubic-bezier(.22,.61,.36,1); }
+  .ai-view:hover .ai-shot.on img { transform:scale(1.03); }
+  .ai-dotbtn { width:28px; height:28px; padding:0; border:0; background:none; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; }
+  .ai-dotbtn > i { display:block; width:7px; height:7px; border-radius:999px; background:var(--line); border:1px solid var(--subtle); transition:background 300ms ease, transform 300ms ease; }
+  .ai-dotbtn[aria-pressed="true"] > i { background:var(--text); border-color:var(--text); transform:scale(1.25); }
+  @media (max-width:900px) { .ai-home { grid-template-columns:minmax(0,1fr); } }
+  @keyframes aiDot { 0% { box-shadow: 0 0 0 0 rgba(128,128,128,.6); } 25%, 100% { box-shadow: 0 0 0 12px rgba(128,128,128,0); } }
+  @media (prefers-reduced-motion: reduce) { @keyframes aiDot { 0%,100% { box-shadow:none; } } }
   .reveal { opacity: 0; transform: translateY(16px); transition: opacity 600ms cubic-bezier(.22,.61,.36,1), transform 600ms cubic-bezier(.22,.61,.36,1); }
   .reveal.in { opacity: 1; transform: translateY(0); }
   /* Cascading reveal: direct children of a section fade in one after another instead of all at once. Excluded from .logo-strip, whose track already animates its own transform continuously. */
@@ -302,6 +317,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
       <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
       <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
       <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
       <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
@@ -324,6 +340,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#servicios" onClick="{{ navToServicios }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
       <a href="#trabajos" onClick="{{ navToTrabajos }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navWork }}</a>
       <a href="#metodo" onClick="{{ navToMetodo }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
       <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
       <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
@@ -352,7 +369,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           {{ t.heroP }}
         </p>
         <div style="display:flex; flex-direction:column; gap:6px; font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-align:right; margin-left:auto;">
-          <span>Branding</span><span>Packaging</span><span>{{ t.heroSvc3 }}</span><span>{{ t.heroSvc4 }}</span>
+          <span>Branding</span><span>Packaging</span><span>{{ t.heroSvc3 }}</span><span>{{ t.heroSvc4 }}</span><a href="/inteligencia-aplicada" style="color:inherit; text-decoration:none; display:inline-flex; align-items:center; justify-content:flex-end; gap:6px; transition:color 300ms ease;" style-hover="color:var(--text);"><i style="width:5px; height:5px; border-radius:999px; background:var(--text); animation:aiDot 6s ease-out infinite;"></i>{{ t.heroSvc5 }}</a>
         </div>
       </div>
       <div style="margin-top:clamp(32px,5vw,56px); display:flex; align-items:center; gap:24px; flex-wrap:wrap;">
@@ -398,6 +415,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div style="font-size:13px; line-height:1.5; color:var(--secondary); max-width:280px;">{{ s.desc }}</div>
           </div>
         </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02A INTELIGENCIA APLICADA -->
+  <section id="inteligencia-aplicada" data-key="ai" ref="{{ refAi }}" style="padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
+    <div class="reveal {{ revealClsAi }}" style="{{ revealAi }}">
+      <div class="ai-home">
+        <div>
+          <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px;">{{ t.aiH2 }}</h2>
+          <p style="font-size:14px; line-height:1.5; max-width:420px; color:var(--secondary); margin:0 0 clamp(28px,4vw,44px);">{{ t.aiP }}</p>
+          <div>
+            <sc-for list="{{ aiLayers }}" as="l" hint-placeholder-count="4">
+              <div class="ai-row">
+                <span class="ai-dot" style="animation-delay:{{ l.delay }};"></span>
+                <span style="font-size:13px; color:var(--num);">{{ l.n }}</span>
+                <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 16px;">
+                  <span style="font-size:clamp(18px,1.8vw,24px); letter-spacing:-0.01em;">{{ l.name }}</span>
+                  <span style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); text-transform:uppercase;">{{ l.tag }}</span>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <a href="/inteligencia-aplicada" style="display:inline-block; margin-top:clamp(28px,4vw,40px); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:13px 24px; font-size:13px; letter-spacing:0.03em; transition:border-color 300ms ease;" style-hover="border-color:var(--text);">{{ t.aiCta }}</a>
+        </div>
+        <div>
+          <div class="ai-view">
+            <sc-for list="{{ aiShots }}" as="x" hint-placeholder-count="4">
+              <a class="ai-shot {{ x.cls }}" href="{{ x.href }}" aria-hidden="{{ x.hidden }}" tabindex="{{ x.tab }}" style="opacity:{{ x.op }}; visibility:{{ x.vis }};"><img src="{{ x.src }}" alt="{{ x.alt }}" loading="lazy"></a>
+            </sc-for>
+          </div>
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-top:16px;">
+            <div style="min-width:0;">
+              <div style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--secondary); margin-bottom:6px;">{{ aiCur.tag }}</div>
+              <div style="font-size:14px; line-height:1.45;" aria-live="polite">{{ aiCur.cap }}</div>
+            </div>
+            <div role="group" style="display:flex; flex-shrink:0; margin:-6px -6px 0 0;">
+              <sc-for list="{{ aiDots }}" as="d" hint-placeholder-count="4">
+                <button type="button" class="ai-dotbtn" data-i="{{ d.i }}" aria-pressed="{{ d.pressed }}" aria-label="{{ d.label }}" onClick="{{ pickAi }}"><i></i></button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -730,13 +790,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { lang: CAVA_I18N.initialLang(), visible: { home: true }, openPanels: {}, lightboxOpen: false, lightboxIdx: 0, lightboxImgIdx: 0, mobileMenuOpen: false, waModalOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), visible: { home: true }, openPanels: {}, lightboxOpen: false, lightboxIdx: 0, lightboxImgIdx: 0, mobileMenuOpen: false, waModalOpen: false, aiShot: 0, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
   // Copy in the three languages the site is offered in. `es` is the original text.
   _i18n = {
     es: {
       "navServices": "SERVICIOS",
       "navWork": "PORTAFOLIO",
       "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "aiH2": "Inteligencia Aplicada.",
+      "aiP": "IA con criterio de marca: conectamos branding, sistemas comerciales, sistemas de control y automatización en una sola cadena trazable.",
+      "aiLayers": [{"name": "Marca", "tag": "Define quién eres"}, {"name": "Sistemas comerciales", "tag": "Define cómo conviertes"}, {"name": "Sistemas de control", "tag": "Define qué se mide"}, {"name": "IA aplicada", "tag": "Ejecuta a escala"}],
+      "aiCta": "Conocer Inteligencia Aplicada →",
+      "aiShots": [{"tag": "Santa Irene · Sistema de control", "cap": "Cuándo llega cada insumo a bodega, con la fecha probable en planta."}, {"tag": "Trinova · Ficha interactiva", "cap": "El producto se explora, no se lee."}, {"tag": "Santa Irene · Pre-armado", "cap": "Mínimos, pallets y contenedor validados antes de crear la orden."}, {"tag": "Valle Secreto · Ficha de vino", "cap": "Una ficha técnica viva para cada cepa."}],
+      "aiDotLabel": "Ir a la imagen {n}",
       "navContact": "CONTACTO",
       "heroMin": "64px",
       "heroH1": "Ayudamos a tu marca a comunicar con",
@@ -744,6 +811,7 @@ class Component extends DCLogic {
       "heroP": "Estrategia, creatividad y diseño para marcas que necesitan ordenar lo que son, comunicar mejor y avanzar con coherencia.",
       "heroSvc3": "Marketing & Comunicación",
       "heroSvc4": "Desarrollo Web",
+      "heroSvc5": "Inteligencia Aplicada",
       "heroCta": "Hablemos →",
       "heroTag": "ESTRATEGIA + DISEÑO — DESDE 2010",
       "svcH2": "Pensamos, construimos y activamos marcas.",
@@ -886,6 +954,13 @@ class Component extends DCLogic {
       "navServices": "SERVICES",
       "navWork": "PORTFOLIO",
       "navMethod": "METHOD",
+      "navAI": "APPLIED AI",
+      "aiH2": "Applied Intelligence.",
+      "aiP": "AI with brand judgment: we connect branding, commercial systems, control systems and automation into one traceable chain.",
+      "aiLayers": [{"name": "Brand", "tag": "Defines who you are"}, {"name": "Commercial systems", "tag": "Defines how you convert"}, {"name": "Control systems", "tag": "Defines what gets measured"}, {"name": "Applied AI", "tag": "Executes at scale"}],
+      "aiCta": "Explore Applied Intelligence →",
+      "aiShots": [{"tag": "Santa Irene · Control system", "cap": "When each supply item reaches the warehouse, with the likely date at the plant."}, {"tag": "Trinova · Interactive sheet", "cap": "The product is explored, not read."}, {"tag": "Santa Irene · Pre-assembly", "cap": "Minimums, pallets and container validated before the order is created."}, {"tag": "Valle Secreto · Wine sheet", "cap": "A living technical sheet for every grape."}],
+      "aiDotLabel": "Go to image {n}",
       "navContact": "CONTACT",
       "heroMin": "50px",
       "heroH1": "We help your brand communicate with",
@@ -893,6 +968,7 @@ class Component extends DCLogic {
       "heroP": "Strategy, creativity and design for brands that need to organize who they are, communicate better and move forward with coherence.",
       "heroSvc3": "Marketing & Communication",
       "heroSvc4": "Web Development",
+      "heroSvc5": "Applied Intelligence",
       "heroCta": "Let’s talk →",
       "heroTag": "STRATEGY + DESIGN — SINCE 2010",
       "svcH2": "We think, build and activate brands.",
@@ -1035,6 +1111,13 @@ class Component extends DCLogic {
       "navServices": "SERVIÇOS",
       "navWork": "PORTFÓLIO",
       "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "aiH2": "Inteligência Aplicada.",
+      "aiP": "IA com critério de marca: conectamos branding, sistemas comerciais, sistemas de controle e automação em uma única cadeia rastreável.",
+      "aiLayers": [{"name": "Marca", "tag": "Define quem você é"}, {"name": "Sistemas comerciais", "tag": "Define como você converte"}, {"name": "Sistemas de controle", "tag": "Define o que se mede"}, {"name": "IA aplicada", "tag": "Executa em escala"}],
+      "aiCta": "Conhecer Inteligência Aplicada →",
+      "aiShots": [{"tag": "Santa Irene · Sistema de controle", "cap": "Quando cada insumo chega ao armazém, com a data provável na planta."}, {"tag": "Trinova · Ficha interativa", "cap": "O produto se explora, não se lê."}, {"tag": "Santa Irene · Pré-armado", "cap": "Mínimos, pallets e contêiner validados antes de criar o pedido."}, {"tag": "Valle Secreto · Ficha de vinho", "cap": "Uma ficha técnica viva para cada uva."}],
+      "aiDotLabel": "Ir para a imagem {n}",
       "navContact": "CONTATO",
       "heroMin": "64px",
       "heroH1": "Ajudamos a sua marca a comunicar com",
@@ -1042,6 +1125,7 @@ class Component extends DCLogic {
       "heroP": "Estratégia, criatividade e design para marcas que precisam organizar o que são, comunicar melhor e avançar com coerência.",
       "heroSvc3": "Marketing & Comunicação",
       "heroSvc4": "Desenvolvimento Web",
+      "heroSvc5": "Inteligência Aplicada",
       "heroCta": "Vamos conversar →",
       "heroTag": "ESTRATÉGIA + DESIGN — DESDE 2010",
       "svcH2": "Pensamos, construímos e ativamos marcas.",
@@ -1234,8 +1318,23 @@ class Component extends DCLogic {
     this._ioVideo.observe(el);
   }
 
+  _autoAi = true;
+  _aiShots = [
+    { src: 'assets/ia-si-recepcion.jpg', href: '/inteligencia-aplicada#casos' },
+    { src: 'assets/ia-demo-trinova.jpg', href: '/inteligencia-aplicada#fichas' },
+    { src: 'assets/ia-si-prearmado.jpg', href: '/inteligencia-aplicada#casos' },
+    { src: 'assets/ia-demo-viognier.jpg', href: '/inteligencia-aplicada#fichas' },
+  ];
+
   componentDidMount() {
     this._applyLang();
+    // The Applied Intelligence preview rotates by itself until the visitor picks an image.
+    if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      this._timerAi = setInterval(() => {
+        if (!this._autoAi || !this.state.visible.ai) return;
+        this.setState((st) => ({ aiShot: (st.aiShot + 1) % this._aiShots.length }));
+      }, 3800);
+    }
     this._ioReveal = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) this.setState((s) => ({ visible: { ...s.visible, [e.target.dataset.key]: true } }));
@@ -1275,6 +1374,7 @@ class Component extends DCLogic {
   componentWillUnmount() {
     if (this._ioReveal) this._ioReveal.disconnect();
     if (this._ioVideo) this._ioVideo.disconnect();
+    if (this._timerAi) clearInterval(this._timerAi);
     if (this._onKeyDown) window.removeEventListener('keydown', this._onKeyDown);
   }
 
@@ -1372,6 +1472,7 @@ class Component extends DCLogic {
       revealLogoStrip: this.reveal('logo-strip'),
       revealHeroVideo: this.reveal('hero-video'),
       revealServicios: this.reveal('servicios'),
+      revealAi: this.reveal('ai'),
       revealTrabajos: this.reveal('trabajos'),
       revealCasosEstudio: this.reveal('casosEstudio'),
       revealMetodo: this.reveal('metodo'),
@@ -1386,6 +1487,7 @@ class Component extends DCLogic {
       revealClsLogoStrip: this.revealCls('logo-strip'),
       revealClsHeroVideo: this.revealCls('hero-video'),
       revealClsServicios: this.revealCls('servicios'),
+      revealClsAi: this.revealCls('ai'),
       revealClsTrabajos: this.revealCls('trabajos'),
       revealClsCasosEstudio: this.revealCls('casosEstudio'),
       revealClsMetodo: this.revealCls('metodo'),
@@ -1400,6 +1502,7 @@ class Component extends DCLogic {
       refLogoStrip: this.mkRef('logo-strip'),
       refHeroVideo: this.mkRef('hero-video'),
       refServicios: this.mkRef('servicios'),
+      refAi: this.mkRef('ai'),
       refTrabajos: this.mkRef('trabajos'),
       refCasosEstudio: this.mkRef('casosEstudio'),
       refMetodo: this.mkRef('metodo'),
@@ -1430,6 +1533,17 @@ class Component extends DCLogic {
         return [...base, ...base];
       })(),
       services: t.services.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x })),
+      aiLayers: t.aiLayers.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), delay: (i * 1.5) + 's', ...x })),
+      aiShots: this._aiShots.map((x, i) => {
+        const on = i === this.state.aiShot;
+        return { src: x.src, href: x.href, alt: t.aiShots[i].tag, cls: on ? 'on' : '', hidden: String(!on), tab: on ? '0' : '-1', op: on ? 1 : 0, vis: on ? 'visible' : 'hidden' };
+      }),
+      aiCur: t.aiShots[this.state.aiShot],
+      aiDots: this._aiShots.map((x, i) => ({ i, pressed: String(i === this.state.aiShot), label: t.aiDotLabel.replace('{n}', String(i + 1)) })),
+      pickAi: (e) => {
+        this._autoAi = false;
+        this.setState({ aiShot: parseInt(e.currentTarget.dataset.i, 10) });
+      },
       portfolio: portfolioData.map((p) => ({
         ...p,
         showImage: !p.video,

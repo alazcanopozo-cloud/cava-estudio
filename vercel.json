@@ -73,6 +73,11 @@
       "source": "/CAVA%20Vino.dc.html",
       "destination": "/industria-del-vino",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Inteligencia%20Aplicada.dc.html",
+      "destination": "/inteligencia-aplicada",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -99,6 +104,10 @@
     {
       "source": "/industria-del-vino",
       "destination": "/CAVA%20Vino.dc.html"
+    },
+    {
+      "source": "/inteligencia-aplicada",
+      "destination": "/CAVA%20Inteligencia%20Aplicada.dc.html"
     }
   ]
 }
