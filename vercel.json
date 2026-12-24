@@ -93,6 +93,11 @@
       "source": "/CAVA%20Cuadritos.dc.html",
       "destination": "/cuadritos",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20La%20Promesa.dc.html",
+      "destination": "/la-promesa",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -135,6 +140,10 @@
     {
       "source": "/cuadritos",
       "destination": "/CAVA%20Cuadritos.dc.html"
+    },
+    {
+      "source": "/la-promesa",
+      "destination": "/CAVA%20La%20Promesa.dc.html"
     }
   ]
 }
