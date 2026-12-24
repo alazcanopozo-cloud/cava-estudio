@@ -88,6 +88,11 @@
       "source": "/CAVA%20Nutz.dc.html",
       "destination": "/nutz",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Cuadritos.dc.html",
+      "destination": "/cuadritos",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -126,6 +131,10 @@
     {
       "source": "/nutz",
       "destination": "/CAVA%20Nutz.dc.html"
+    },
+    {
+      "source": "/cuadritos",
+      "destination": "/CAVA%20Cuadritos.dc.html"
     }
   ]
 }
