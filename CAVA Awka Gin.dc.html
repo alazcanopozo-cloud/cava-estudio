@@ -326,13 +326,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- STATEMENT -->
-  <section data-key="statement" ref="{{ refStatement }}" class="aw-sec">
-    <div class="aw-wrap aw-rv {{ clsStatement }}">
-      <p class="aw-statement">{{ t.statement }}</p>
-    </div>
-  </section>
-
   <!-- PROCESS -->
   <section id="proceso" data-key="proc" ref="{{ refProc }}" style="padding:clamp(56px,8vw,112px) 0 clamp(8px,2vw,24px); border-top:1px solid var(--line);">
     <div class="aw-wrap aw-rv {{ clsProc }}">
@@ -514,7 +507,6 @@ class Component extends DCLogic {
             }
       ],
       "scroll": "Ver el proceso ↓",
-      "statement": "Montaña, caballos salvajes y cobre. Un gin que se siente artesanal y se ve premium.",
       "procEyebrow": "Proceso",
       "procH2": "De la idea a la botella.",
       "steps": [
@@ -614,7 +606,6 @@ class Component extends DCLogic {
             }
       ],
       "scroll": "See the process ↓",
-      "statement": "Mountain, wild horses and copper. A gin that feels handcrafted and looks premium.",
       "procEyebrow": "Process",
       "procH2": "From the idea to the bottle.",
       "steps": [
@@ -714,7 +705,6 @@ class Component extends DCLogic {
             }
       ],
       "scroll": "Ver o processo ↓",
-      "statement": "Montanha, cavalos selvagens e cobre. Um gin que parece artesanal e se vê premium.",
       "procEyebrow": "Processo",
       "procH2": "Da ideia à garrafa.",
       "steps": [
@@ -863,8 +853,8 @@ class Component extends DCLogic {
         this._autoHot = false;
         this.setState({ hot: parseInt(e.currentTarget.dataset.i, 10) });
       },
-      refStatement: this.mkRef('statement'), refProc: this.mkRef('proc'), refS1: this.mkRef('s1'), refS2: this.mkRef('s2'), refS3: this.mkRef('s3'), refS4: this.mkRef('s4'), refScene: this.mkRef('scene'), refEnd: this.mkRef('end'),
-      clsStatement: this.cls('statement'), clsProc: this.cls('proc'), clsS1: this.cls('s1'), clsS2: this.cls('s2'), clsS3: this.cls('s3'), clsS4: this.cls('s4'), clsScene: this.cls('scene'), clsEnd: this.cls('end')
+      refProc: this.mkRef('proc'), refS1: this.mkRef('s1'), refS2: this.mkRef('s2'), refS3: this.mkRef('s3'), refS4: this.mkRef('s4'), refScene: this.mkRef('scene'), refEnd: this.mkRef('end'),
+      clsProc: this.cls('proc'), clsS1: this.cls('s1'), clsS2: this.cls('s2'), clsS3: this.cls('s3'), clsS4: this.cls('s4'), clsScene: this.cls('scene'), clsEnd: this.cls('end')
     };
   }
 }
