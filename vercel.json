@@ -78,6 +78,11 @@
       "source": "/CAVA%20Inteligencia%20Aplicada.dc.html",
       "destination": "/inteligencia-aplicada",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Awka%20Gin.dc.html",
+      "destination": "/awka-gin",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -108,6 +113,10 @@
     {
       "source": "/inteligencia-aplicada",
       "destination": "/CAVA%20Inteligencia%20Aplicada.dc.html"
+    },
+    {
+      "source": "/awka-gin",
+      "destination": "/CAVA%20Awka%20Gin.dc.html"
     }
   ]
 }
