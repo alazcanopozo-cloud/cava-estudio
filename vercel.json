@@ -83,6 +83,11 @@
       "source": "/CAVA%20Awka%20Gin.dc.html",
       "destination": "/awka-gin",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Nutz.dc.html",
+      "destination": "/nutz",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -117,6 +122,10 @@
     {
       "source": "/awka-gin",
       "destination": "/CAVA%20Awka%20Gin.dc.html"
+    },
+    {
+      "source": "/nutz",
+      "destination": "/CAVA%20Nutz.dc.html"
     }
   ]
 }
