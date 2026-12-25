@@ -118,6 +118,11 @@
       "source": "/CAVA%20Teamo.dc.html",
       "destination": "/te-amo",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Uncle%20Mikes.dc.html",
+      "destination": "/uncle-mikes",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -180,6 +185,10 @@
     {
       "source": "/te-amo",
       "destination": "/CAVA%20Teamo.dc.html"
+    },
+    {
+      "source": "/uncle-mikes",
+      "destination": "/CAVA%20Uncle%20Mikes.dc.html"
     }
   ]
 }
