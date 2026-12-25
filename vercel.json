@@ -143,6 +143,11 @@
       "source": "/CAVA%20Diprosur.dc.html",
       "destination": "/diprosur",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Bocalupo.dc.html",
+      "destination": "/bocalupo",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -225,6 +230,10 @@
     {
       "source": "/diprosur",
       "destination": "/CAVA%20Diprosur.dc.html"
+    },
+    {
+      "source": "/bocalupo",
+      "destination": "/CAVA%20Bocalupo.dc.html"
     }
   ]
 }
