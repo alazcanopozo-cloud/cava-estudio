@@ -203,6 +203,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     .work-grid { grid-template-columns:1fr; }
   }
   .services-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:40px 32px; align-items:start; }
+  @media (min-width:901px) { .cases-grid { grid-template-columns:repeat(5,1fr); gap:40px 24px; } }
   @media (max-width: 900px) {
     .services-grid { grid-template-columns:repeat(2,1fr); }
   }
@@ -468,7 +469,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.casesLabel }}</div>
       <h2 style="font-size:clamp(32px,4vw,64px); line-height:0.95; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:760px;">{{ t.casesH2 }}</h2>
       <p style="font-size:14px; line-height:1.5; color:var(--secondary); max-width:560px; margin:0 0 clamp(40px,6vw,72px);">{{ t.casesP }}</p>
-      <div class="services-grid">
+      <div class="services-grid cases-grid">
         <sc-for list="{{ caseStudies }}" as="cs" hint-placeholder-count="4">
           <a href="{{ cs.href }}" style="display:block; text-decoration:none; color:inherit;">
             <image-slot id="{{ cs.id }}" src="{{ cs.img }}" shape="rect" fit="cover" placeholder="{{ cs.name }}" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle); transition:opacity 300ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.85;"></image-slot>
@@ -950,7 +951,8 @@ class Component extends DCLogic {
         {"name": "CAVA x Industria del Vino", "desc": "Branding, packaging y proyectos OEM para viñas y mercados internacionales."},
         {"name": "Smile & Move", "desc": "Rebranding y branding espacial para una clínica de odontología y kinesiología."},
         {"name": "Orgullo Cruzado", "desc": "Branding, packaging y e-commerce para una colección de vinos."},
-        {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."}
+        {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."},
+        {"name": "CAVA x Hotelería", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos."}
       ],
       "proj": {}
     },
@@ -1108,9 +1110,10 @@ class Component extends DCLogic {
         {"name": "CAVA x Wine Industry", "desc": "Branding, packaging and OEM projects for wineries and international markets."},
         {"name": "Smile & Move", "desc": "Rebranding and spatial branding for a dentistry and physiotherapy clinic."},
         {"name": "Orgullo Cruzado", "desc": "Branding, packaging and e-commerce for a wine collection."},
-        {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."}
+        {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."},
+        {"name": "CAVA x Hospitality", "desc": "Brand, content and direct bookings for lodging and tourist destinations."}
       ],
-      "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-hoteleria": {"name": "Hospitality", "cat": "Branding + Content", "desc": "Brand, content and direct bookings for stays and destinations."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}}
+      "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}}
     },
     pt: {
       "navServices": "SERVIÇOS",
@@ -1266,9 +1269,10 @@ class Component extends DCLogic {
         {"name": "CAVA x Indústria do Vinho", "desc": "Branding, embalagem e projetos OEM para vinícolas e mercados internacionais."},
         {"name": "Smile & Move", "desc": "Rebranding e branding espacial para uma clínica de odontologia e fisioterapia."},
         {"name": "Orgullo Cruzado", "desc": "Branding, embalagem e e-commerce para uma coleção de vinhos."},
-        {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."}
+        {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."},
+        {"name": "CAVA x Hotelaria", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos."}
       ],
-      "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-hoteleria": {"name": "Hotelaria", "cat": "Branding + Conteúdo", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}}
+      "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}}
     }
   };
   _portfolioData = [
@@ -1282,7 +1286,6 @@ class Component extends DCLogic {
     { id: 'p-vallesecreto-cover', name: "The Winemaker´s Secret Barrels", cat: 'Branding + Etiquetas', year: '2020', caseUrl: '/winemakers-secret-barrels', desc: 'Identidad de marca y sistema de etiquetas para vinos.', img: 'assets/p-vallesecreto-1.jpg', video: 'assets/p-vallesecreto.mp4', images: ['assets/p-vallesecreto-1.jpg','assets/p-vallesecreto-2.jpg'] },
     { id: 'p-teamo-cover', name: 'Té Amo', cat: 'Branding + Packaging', year: '2025', caseUrl: '/te-amo', desc: 'Identidad de marca y packaging para una marca de té.', img: 'assets/p-teamo-3.jpg', video: 'assets/p-teamo.mp4', images: ['assets/p-teamo-3.jpg','assets/p-teamo-1.jpg','assets/p-teamo-2.jpg'] },
     { id: 'p-unclemikes-cover', name: "Uncle Mike's", cat: 'Branding', year: '2023', caseUrl: '/uncle-mikes', desc: 'Desarrollo de identidad de marca y sistema visual.', img: 'assets/p-unclemikes-4.jpg', video: 'assets/p-unclemikes.mp4', images: ['assets/p-unclemikes-4.jpg','assets/p-unclemikes-2.jpg','assets/p-unclemikes-3.jpg','assets/p-unclemikes-1.jpg'] },
-    { id: 'p-hoteleria', name: 'Hotelería', cat: 'Branding + Contenido', year: '2026', caseUrl: '/hoteleria', desc: 'Marca, contenido y reservas directas para alojamientos y destinos.', img: 'assets/hotel-hero-poster.webp', video: 'assets/hotel-hero.mp4', images: ['assets/hotel-hero-poster.webp'] },
     { id: 'p-arandanol-cover', name: 'Arandanol', cat: 'Branding + Packaging', year: '2024', desc: 'Identidad de marca y packaging para un producto a base de arándano.', img: 'assets/p-arandanol-1.jpg', video: 'assets/p-arandanol.mp4', images: ['assets/p-arandanol-1.jpg','assets/p-arandanol-2.jpg','assets/p-arandanol-3.jpg'] },
     { id: 'p-palestino-cover', name: 'Palestino', cat: 'Branding + Packaging', year: '2025', desc: 'Identidad de marca y packaging desarrollados para este proyecto.', img: 'assets/p-palestino-3.jpg', video: 'assets/p-palestino.mp4', images: ['assets/p-palestino-3.jpg','assets/p-palestino-1.jpg','assets/p-palestino-2.jpg'] },
     { id: 'p-diprosur', name: 'Diprosur', cat: 'Branding + Packaging', year: '2026', desc: 'Identidad de marca y packaging para una línea de paños multiuso profesionales.', img: 'assets/p-diprosur.jpg', video: 'assets/p-diprosur.mp4' }
@@ -1562,7 +1565,8 @@ class Component extends DCLogic {
         { id: 'case-industria-vino', img: 'assets/case-industria-vino.webp', href: '/industria-del-vino' },
         { id: 'case-smile-move', img: 'assets/case-smile-move.jpg', href: '/smileandmove' },
         { id: 'case-orgullo-cruzado', img: 'assets/case-orgullo-cruzado.jpg', href: '/orgullo-cruzado' },
-        { id: 'case-agro', img: 'assets/case-agro.jpg', href: '/agro' }
+        { id: 'case-agro', img: 'assets/case-agro.jpg', href: '/agro' },
+        { id: 'case-hoteleria', img: 'assets/case-hoteleria.webp', href: '/hoteleria' }
       ].map((c, i) => ({ ...c, ...t.caseStudies[i] })),
       method: t.method.map((x, i) => ({ key: 'proceso-' + i, n: String(i + 1).padStart(2, '0'), ...x, panelStyle: panelStyle('proceso-' + i), arrowStyle: arrowStyle('proceso-' + i) })),
       cavaSteps: t.cavaSteps.map((x, i) => ({ letter: 'CAVA'[i], ...x })),
