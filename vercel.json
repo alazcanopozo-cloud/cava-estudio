@@ -123,6 +123,11 @@
       "source": "/CAVA%20Uncle%20Mikes.dc.html",
       "destination": "/uncle-mikes",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Hoteleria.dc.html",
+      "destination": "/hoteleria",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -189,6 +194,10 @@
     {
       "source": "/uncle-mikes",
       "destination": "/CAVA%20Uncle%20Mikes.dc.html"
+    },
+    {
+      "source": "/hoteleria",
+      "destination": "/CAVA%20Hoteleria.dc.html"
     }
   ]
 }
