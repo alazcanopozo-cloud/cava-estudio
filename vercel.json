@@ -133,6 +133,11 @@
       "source": "/CAVA%20Arandanol.dc.html",
       "destination": "/arandanol",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Palestino.dc.html",
+      "destination": "/palestino",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -207,6 +212,10 @@
     {
       "source": "/arandanol",
       "destination": "/CAVA%20Arandanol.dc.html"
+    },
+    {
+      "source": "/palestino",
+      "destination": "/CAVA%20Palestino.dc.html"
     }
   ]
 }
