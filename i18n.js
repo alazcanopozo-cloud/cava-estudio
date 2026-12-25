@@ -101,3 +101,21 @@
     vals: vals
   };
 })();
+
+/* Mobile touch targets: enlarge the tappable area of small links and the menu
+ * button without moving anything (padding is cancelled by a negative margin),
+ * and keep the footer text readable. */
+(function () {
+  try {
+    var st = document.createElement('style');
+    st.textContent = '@media (max-width:767px){' +
+      '.nav-burger{padding:14px 16px !important;margin:-10px -12px !important}' +
+      '.cu-back,.cu-scroll{display:inline-block;padding:14px 6px;margin-top:-14px;margin-bottom:-14px;margin-left:-6px;margin-right:-6px}' +
+      '.cu-back{margin-bottom:calc(clamp(28px,4vw,48px) - 14px)}' +
+      'footer a{display:inline-block;padding:14px 6px;margin:-14px -6px}' +
+      '.mobile-menu a{display:block;padding:10px 8px;margin:-10px -8px}' +
+      'footer{font-size:12px !important}' +
+      '}';
+    document.head.appendChild(st);
+  } catch (e) {}
+})();

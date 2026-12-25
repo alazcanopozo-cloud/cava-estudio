@@ -253,8 +253,8 @@
     <div class="reveal logo-strip {{ revealClsLogoStrip }}" style="{{ revealLogoStrip }}">
       <div class="logo-strip-track">
         <sc-for list="{{ collabLogos }}" as="lg" hint-placeholder-count="16">
-          <img src="{{ lg.srcLight }}" alt="{{ lg.name }}" class="logo-light" style="height:68px; width:auto; flex-shrink:0;">
-          <img src="{{ lg.srcDark }}" alt="{{ lg.name }}" class="logo-dark" style="height:68px; width:auto; flex-shrink:0;">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" ref="{{ lg.refLight }}" alt="{{ lg.name }}" class="logo-light" style="height:68px; width:auto; flex-shrink:0;">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" ref="{{ lg.refDark }}" alt="{{ lg.name }}" class="logo-dark" style="height:68px; width:auto; flex-shrink:0;">
         </sc-for>
       </div>
     </div>
@@ -920,7 +920,8 @@ class Component extends DCLogic {
         // any viewport width, so the -50% loop never exposes empty space.
         let half = [];
         for (let i = 0; i < 8; i++) half = half.concat(pair);
-        return [...half, ...half];
+        const setSrc = (url) => (el) => { if (el && el.getAttribute('src') !== url) el.setAttribute('src', url); };
+        return [...half, ...half].map((l) => ({ ...l, refLight: setSrc(l.srcLight), refDark: setSrc(l.srcDark) }));
       })(),
       tocItems: ['capitulo1', 'encargo', 'coleccion', 'sistemaVisual', 'packaging', 'digital', 'ecommerce'].map((key, i) => ({ n: String(i + 1).padStart(2, '0'), label: t.toc[i], key })),
       yearStrip: [
