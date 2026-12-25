@@ -98,6 +98,11 @@
       "source": "/CAVA%20La%20Promesa.dc.html",
       "destination": "/la-promesa",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Coquimbo%20Unido.dc.html",
+      "destination": "/coquimbo-unido",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -144,6 +149,10 @@
     {
       "source": "/la-promesa",
       "destination": "/CAVA%20La%20Promesa.dc.html"
+    },
+    {
+      "source": "/coquimbo-unido",
+      "destination": "/CAVA%20Coquimbo%20Unido.dc.html"
     }
   ]
 }
