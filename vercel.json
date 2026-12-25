@@ -148,6 +148,11 @@
       "source": "/CAVA%20Bocalupo.dc.html",
       "destination": "/bocalupo",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Wanderers.dc.html",
+      "destination": "/santiago-wanderers",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -234,6 +239,10 @@
     {
       "source": "/bocalupo",
       "destination": "/CAVA%20Bocalupo.dc.html"
+    },
+    {
+      "source": "/santiago-wanderers",
+      "destination": "/CAVA%20Wanderers.dc.html"
     }
   ]
 }
