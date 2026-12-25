@@ -113,6 +113,11 @@
       "source": "/CAVA%20Winemaker.dc.html",
       "destination": "/winemakers-secret-barrels",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Teamo.dc.html",
+      "destination": "/te-amo",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -171,6 +176,10 @@
     {
       "source": "/winemakers-secret-barrels",
       "destination": "/CAVA%20Winemaker.dc.html"
+    },
+    {
+      "source": "/te-amo",
+      "destination": "/CAVA%20Teamo.dc.html"
     }
   ]
 }
