@@ -103,6 +103,11 @@
       "source": "/CAVA%20Coquimbo%20Unido.dc.html",
       "destination": "/coquimbo-unido",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Copperland.dc.html",
+      "destination": "/copperland",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -153,6 +158,10 @@
     {
       "source": "/coquimbo-unido",
       "destination": "/CAVA%20Coquimbo%20Unido.dc.html"
+    },
+    {
+      "source": "/copperland",
+      "destination": "/CAVA%20Copperland.dc.html"
     }
   ]
 }
