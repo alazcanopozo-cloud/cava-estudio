@@ -138,6 +138,11 @@
       "source": "/CAVA%20Palestino.dc.html",
       "destination": "/palestino",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Diprosur.dc.html",
+      "destination": "/diprosur",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -216,6 +221,10 @@
     {
       "source": "/palestino",
       "destination": "/CAVA%20Palestino.dc.html"
+    },
+    {
+      "source": "/diprosur",
+      "destination": "/CAVA%20Diprosur.dc.html"
     }
   ]
 }
