@@ -74,12 +74,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <meta property="og:title" content="CAVA Estudio | Branding, Packaging y Comunicación de Marca">
 <meta property="og:description" content="Estudio de branding en Chile: identidad de marca, packaging, marketing y desarrollo web. Ayudamos a marcas a comunicar con claridad desde 2010.">
 <meta property="og:url" content="https://cavaestudio.cl/">
-<meta property="og:image" content="https://cavaestudio.cl/assets/logos/cava-horizontal.png">
+<meta property="og:image" content="https://cavaestudio.cl/assets/cava-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CAVA Estudio | Branding, Packaging y Comunicación de Marca">
 <meta name="twitter:description" content="Estudio de branding en Chile: identidad de marca, packaging, marketing y desarrollo web. Ayudamos a marcas a comunicar con claridad desde 2010.">
-<meta name="twitter:image" content="https://cavaestudio.cl/assets/logos/cava-horizontal.png">
+<meta name="twitter:image" content="https://cavaestudio.cl/assets/cava-og.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -385,8 +387,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="reveal logo-strip {{ revealClsLogoStrip }}" style="{{ revealLogoStrip }}">
       <div class="logo-strip-track">
         <sc-for list="{{ clientLogos }}" as="lg" hint-placeholder-count="14">
-          <img src="{{ lg.srcLight }}" alt="{{ lg.name }}" class="logo-light" style="height:20px; width:auto; flex-shrink:0;">
-          <img src="{{ lg.srcDark }}" alt="{{ lg.name }}" class="logo-dark" style="height:20px; width:auto; flex-shrink:0;">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" ref="{{ lg.refLight }}" alt="{{ lg.name }}" class="logo-light" style="height:20px; width:auto; flex-shrink:0;">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" ref="{{ lg.refDark }}" alt="{{ lg.name }}" class="logo-dark" style="height:20px; width:auto; flex-shrink:0;">
         </sc-for>
       </div>
     </div>
@@ -396,7 +398,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section data-key="hero-video" ref="{{ refHeroVideo }}" style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
     <div class="reveal {{ revealClsHeroVideo }}" style="{{ revealHeroVideo }}">
       <video autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" style="display:block; width:100%; height:clamp(280px,60vw,640px); object-fit:cover;">
-        <source src="uploads/cava-estudio-hero-v2.mp4" type="video/mp4">
+        <source src="uploads/cava-estudio-hero-v3.mp4" type="video/mp4">
       </video>
     </div>
   </section>
@@ -1542,7 +1544,8 @@ class Component extends DCLogic {
           { name: 'Valle Secreto', srcLight: 'assets/logos/client-valle-secreto-black.png', srcDark: 'assets/logos/client-valle-secreto-white.png' },
           { name: 'Santa Irene', srcLight: 'assets/logos/client-santa-irene-black.png', srcDark: 'assets/logos/client-santa-irene-white.png' },
         ];
-        return [...base, ...base];
+        const setSrc = (url) => (el) => { if (el && el.getAttribute('src') !== url) el.setAttribute('src', url); };
+        return [...base, ...base].map((l) => ({ ...l, refLight: setSrc(l.srcLight), refDark: setSrc(l.srcDark) }));
       })(),
       services: t.services.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x })),
       aiLayers: t.aiLayers.map((x, i) => ({ n: String(i + 1).padStart(2, '0'), delay: (i * 1.5) + 's', ...x })),
