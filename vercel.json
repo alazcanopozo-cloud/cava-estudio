@@ -178,6 +178,11 @@
       "source": "/CAVA%20Festejar.dc.html",
       "destination": "/festejar",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Casa%20Blanca.dc.html",
+      "destination": "/casa-blanca",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -272,6 +277,10 @@
     {
       "source": "/festejar",
       "destination": "/CAVA%20Festejar.dc.html"
+    },
+    {
+      "source": "/casa-blanca",
+      "destination": "/CAVA%20Casa%20Blanca.dc.html"
     }
   ]
 }
