@@ -183,6 +183,11 @@
       "source": "/CAVA%20Casa%20Blanca.dc.html",
       "destination": "/casa-blanca",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Comun.dc.html",
+      "destination": "/comun",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -281,6 +286,10 @@
     {
       "source": "/casa-blanca",
       "destination": "/CAVA%20Casa%20Blanca.dc.html"
+    },
+    {
+      "source": "/comun",
+      "destination": "/CAVA%20Comun.dc.html"
     }
   ]
 }

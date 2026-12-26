@@ -956,7 +956,8 @@ class Component extends DCLogic {
         {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."},
         {"name": "CAVA x Hotelería", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos."},
         {"name": "Festejar.cl", "desc": "Marca, plataforma web y campañas para un directorio de fiestas y eventos."},
-        {"name": "Casa Blanca", "desc": "Sistema web de cotización y reservas para un centro de eventos."}
+        {"name": "Casa Blanca", "desc": "Sistema web de cotización y reservas para un centro de eventos."},
+        {"name": "Común", "desc": "Identidad, etiquetas y comunicación para una marca de ropa."}
       ],
       "proj": {}
     },
@@ -1117,7 +1118,8 @@ class Component extends DCLogic {
         {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."},
         {"name": "CAVA x Hospitality", "desc": "Brand, content and direct bookings for lodging and tourist destinations."},
         {"name": "Festejar.cl", "desc": "Brand, web platform and campaigns for a directory of parties and events."},
-        {"name": "Casa Blanca", "desc": "Web quote and booking system for an event center."}
+        {"name": "Casa Blanca", "desc": "Web quote and booking system for an event center."},
+        {"name": "Común", "desc": "Identity, labels and communication for a clothing brand."}
       ],
       "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}, "p-bocalupo": {"desc": "Brand identity and packaging for a pizzeria."}, "p-wanderers": {"desc": "Label and can for a beer dedicated to a club's fans."}}
     },
@@ -1278,7 +1280,8 @@ class Component extends DCLogic {
         {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."},
         {"name": "CAVA x Hotelaria", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos."},
         {"name": "Festejar.cl", "desc": "Marca, plataforma web e campanhas para um diretório de festas e eventos."},
-        {"name": "Casa Blanca", "desc": "Sistema web de orçamento e reservas para um centro de eventos."}
+        {"name": "Casa Blanca", "desc": "Sistema web de orçamento e reservas para um centro de eventos."},
+        {"name": "Común", "desc": "Identidade, etiquetas e comunicação para uma marca de roupas."}
       ],
       "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}, "p-bocalupo": {"desc": "Identidade de marca e embalagem para uma pizzaria."}, "p-wanderers": {"desc": "Rótulo e lata para uma cerveja dedicada à torcida de um clube."}}
     }
@@ -1579,7 +1582,8 @@ class Component extends DCLogic {
         { id: 'case-agro', img: 'assets/case-agro.jpg', href: '/agro' },
         { id: 'case-hoteleria', img: 'assets/case-hoteleria.webp', href: '/hoteleria' },
         { id: 'case-festejar', img: 'assets/case-festejar.webp', href: '/festejar' },
-        { id: 'case-casablanca', img: 'assets/case-casablanca.webp', href: '/casa-blanca' }
+        { id: 'case-casablanca', img: 'assets/case-casablanca.webp', href: '/casa-blanca' },
+        { id: 'case-comun', img: 'assets/case-comun.webp', href: '/comun' }
       ].map((c, i) => ({ ...c, ...t.caseStudies[i] })),
       method: t.method.map((x, i) => ({ key: 'proceso-' + i, n: String(i + 1).padStart(2, '0'), ...x, panelStyle: panelStyle('proceso-' + i), arrowStyle: arrowStyle('proceso-' + i) })),
       cavaSteps: t.cavaSteps.map((x, i) => ({ letter: 'CAVA'[i], ...x })),
