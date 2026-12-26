@@ -205,7 +205,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     .work-grid { grid-template-columns:1fr; }
   }
   .services-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:40px 32px; align-items:start; }
-  @media (min-width:901px) { .cases-grid { grid-template-columns:repeat(5,1fr); gap:40px 24px; } }
+  @media (min-width:901px) { .cases-grid { grid-template-columns:repeat(3,1fr); gap:40px 24px; } }
   @media (max-width: 900px) {
     .services-grid { grid-template-columns:repeat(2,1fr); }
   }
@@ -954,7 +954,8 @@ class Component extends DCLogic {
         {"name": "Smile & Move", "desc": "Rebranding y branding espacial para una clínica de odontología y kinesiología."},
         {"name": "Orgullo Cruzado", "desc": "Branding, packaging y e-commerce para una colección de vinos."},
         {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."},
-        {"name": "CAVA x Hotelería", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos."}
+        {"name": "CAVA x Hotelería", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos."},
+        {"name": "Festejar.cl", "desc": "Marca, plataforma web y campañas para un directorio de fiestas y eventos."}
       ],
       "proj": {}
     },
@@ -1113,7 +1114,8 @@ class Component extends DCLogic {
         {"name": "Smile & Move", "desc": "Rebranding and spatial branding for a dentistry and physiotherapy clinic."},
         {"name": "Orgullo Cruzado", "desc": "Branding, packaging and e-commerce for a wine collection."},
         {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."},
-        {"name": "CAVA x Hospitality", "desc": "Brand, content and direct bookings for lodging and tourist destinations."}
+        {"name": "CAVA x Hospitality", "desc": "Brand, content and direct bookings for lodging and tourist destinations."},
+        {"name": "Festejar.cl", "desc": "Brand, web platform and campaigns for a directory of parties and events."}
       ],
       "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}, "p-bocalupo": {"desc": "Brand identity and packaging for a pizzeria."}, "p-wanderers": {"desc": "Label and can for a beer dedicated to a club's fans."}}
     },
@@ -1272,7 +1274,8 @@ class Component extends DCLogic {
         {"name": "Smile & Move", "desc": "Rebranding e branding espacial para uma clínica de odontologia e fisioterapia."},
         {"name": "Orgullo Cruzado", "desc": "Branding, embalagem e e-commerce para uma coleção de vinhos."},
         {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."},
-        {"name": "CAVA x Hotelaria", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos."}
+        {"name": "CAVA x Hotelaria", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos."},
+        {"name": "Festejar.cl", "desc": "Marca, plataforma web e campanhas para um diretório de festas e eventos."}
       ],
       "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}, "p-bocalupo": {"desc": "Identidade de marca e embalagem para uma pizzaria."}, "p-wanderers": {"desc": "Rótulo e lata para uma cerveja dedicada à torcida de um clube."}}
     }
@@ -1571,7 +1574,8 @@ class Component extends DCLogic {
         { id: 'case-smile-move', img: 'assets/case-smile-move.jpg', href: '/smileandmove' },
         { id: 'case-orgullo-cruzado', img: 'assets/case-orgullo-cruzado.jpg', href: '/orgullo-cruzado' },
         { id: 'case-agro', img: 'assets/case-agro.jpg', href: '/agro' },
-        { id: 'case-hoteleria', img: 'assets/case-hoteleria.webp', href: '/hoteleria' }
+        { id: 'case-hoteleria', img: 'assets/case-hoteleria.webp', href: '/hoteleria' },
+        { id: 'case-festejar', img: 'assets/case-festejar.webp', href: '/festejar' }
       ].map((c, i) => ({ ...c, ...t.caseStudies[i] })),
       method: t.method.map((x, i) => ({ key: 'proceso-' + i, n: String(i + 1).padStart(2, '0'), ...x, panelStyle: panelStyle('proceso-' + i), arrowStyle: arrowStyle('proceso-' + i) })),
       cavaSteps: t.cavaSteps.map((x, i) => ({ letter: 'CAVA'[i], ...x })),

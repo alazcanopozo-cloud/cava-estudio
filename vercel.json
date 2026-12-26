@@ -173,6 +173,11 @@
       "source": "/CAVA%20Wanderers.dc.html",
       "destination": "/santiago-wanderers",
       "permanent": true
+    },
+    {
+      "source": "/CAVA%20Festejar.dc.html",
+      "destination": "/festejar",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -263,6 +268,10 @@
     {
       "source": "/santiago-wanderers",
       "destination": "/CAVA%20Wanderers.dc.html"
+    },
+    {
+      "source": "/festejar",
+      "destination": "/CAVA%20Festejar.dc.html"
     }
   ]
 }
