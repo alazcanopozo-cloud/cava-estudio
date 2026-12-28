@@ -476,7 +476,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="services-grid cases-grid">
         <sc-for list="{{ caseStudies }}" as="cs" hint-placeholder-count="4">
           <a href="{{ cs.href }}" style="display:block; text-decoration:none; color:inherit;">
-            <image-slot id="{{ cs.id }}" src="{{ cs.img }}" shape="rect" fit="cover" placeholder="{{ cs.name }}" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle); transition:opacity 300ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.85;"></image-slot>
+            <div style="position:relative;">
+              <image-slot id="{{ cs.id }}" src="{{ cs.img }}" shape="rect" fit="cover" placeholder="{{ cs.name }}" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle); transition:opacity 300ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.85;"></image-slot>
+              <span style="position:absolute; left:12px; top:12px; pointer-events:none; background:var(--paper); color:var(--text); font-size:10px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; line-height:1; padding:7px 11px; border-radius:999px; box-shadow:0 2px 10px rgba(0,0,0,.18);">{{ cs.industry }}</span>
+            </div>
             <div style="margin-top:16px; font-size:15px; font-weight:500;">{{ cs.name }}</div>
             <div style="margin-top:4px; font-size:13px; line-height:1.45; color:var(--secondary);">{{ cs.desc }}</div>
           </a>
@@ -827,7 +830,7 @@ class Component extends DCLogic {
       "svcP": "No trabajamos piezas aisladas: construimos soluciones coherentes en distintos puntos de contacto.",
       "casesLabel": "CASOS DE ESTUDIO",
       "casesH2": "Distintas industrias. La misma forma de construir marca.",
-      "casesP": "Profundiza en cómo llevamos tres marcas desde el desafío inicial hasta un sistema de identidad aplicado en cada punto de contacto.",
+      "casesP": "Profundiza en cómo llevamos cada marca desde el desafío inicial hasta un sistema de identidad aplicado en cada punto de contacto.",
       "workH2a": "Más de 15 años",
       "workH2b": "construyendo identidad.",
       "workP1": "Con presencia en Chile, China, Brasil,",
@@ -952,13 +955,13 @@ class Component extends DCLogic {
         {"quote": "Más que resolver piezas puntuales, CAVA se integró a nuestro trabajo diario, aportando criterio, coherencia y continuidad para mantener la marca siempre activa.", "who": "Matías Frenkel / Soporte continuo"}
       ],
       "caseStudies": [
-        {"name": "CAVA x Industria del Vino", "desc": "Branding, packaging y proyectos OEM para viñas y mercados internacionales."},
-        {"name": "Orgullo Cruzado", "desc": "Branding, packaging y e-commerce para una colección de vinos."},
-        {"name": "CAVA x Agro", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro."},
-        {"name": "CAVA x Hotelería", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos."},
-        {"name": "Festejar.cl", "desc": "Marca, plataforma web y campañas para un directorio de fiestas y eventos."},
-        {"name": "Casa Blanca", "desc": "Sistema web de cotización y reservas para un centro de eventos."},
-        {"name": "Común", "desc": "Identidad, etiquetas y comunicación para una marca de ropa."}
+        {"name": "Viñas", "desc": "Branding, packaging y proyectos OEM para viñas y mercados internacionales.", "industry": "Vino"},
+        {"name": "Orgullo Cruzado", "desc": "Branding, packaging y e-commerce para una colección de vinos.", "industry": "Vino y deporte"},
+        {"name": "Empresas agrícolas", "desc": "Estrategia, diseño y soporte creativo continuo para la industria agro.", "industry": "Agro"},
+        {"name": "Alojamientos turísticos", "desc": "Marca, contenido y reservas directas para alojamientos y destinos turísticos.", "industry": "Turismo y hotelería"},
+        {"name": "Festejar", "desc": "Marca, plataforma web y campañas para un directorio de fiestas y eventos.", "industry": "Eventos"},
+        {"name": "Casa Blanca", "desc": "Sistema web de cotización y reservas para un centro de eventos.", "industry": "Eventos"},
+        {"name": "Común", "desc": "Identidad, etiquetas y comunicación para una marca de ropa.", "industry": "Moda"}
       ],
       "proj": {}
     },
@@ -988,7 +991,7 @@ class Component extends DCLogic {
       "svcP": "We don’t work on isolated pieces: we build coherent solutions across different touchpoints.",
       "casesLabel": "CASE STUDIES",
       "casesH2": "Different industries. The same way of building a brand.",
-      "casesP": "See how we took three brands from the initial challenge to an identity system applied at every touchpoint.",
+      "casesP": "See how we took each brand from the initial challenge to an identity system applied at every touchpoint.",
       "workH2a": "More than 15 years",
       "workH2b": "building identity.",
       "workP1": "With a presence in Chile, China, Brazil,",
@@ -1113,13 +1116,13 @@ class Component extends DCLogic {
         {"quote": "More than solving one-off pieces, CAVA became part of our day-to-day work, bringing judgment, coherence and continuity to keep the brand always active.", "who": "Matías Frenkel / Ongoing support"}
       ],
       "caseStudies": [
-        {"name": "CAVA x Wine Industry", "desc": "Branding, packaging and OEM projects for wineries and international markets."},
-        {"name": "Orgullo Cruzado", "desc": "Branding, packaging and e-commerce for a wine collection."},
-        {"name": "CAVA x Agro", "desc": "Strategy, design and ongoing creative support for the agribusiness industry."},
-        {"name": "CAVA x Hospitality", "desc": "Brand, content and direct bookings for lodging and tourist destinations."},
-        {"name": "Festejar.cl", "desc": "Brand, web platform and campaigns for a directory of parties and events."},
-        {"name": "Casa Blanca", "desc": "Web quote and booking system for an event center."},
-        {"name": "Común", "desc": "Identity, labels and communication for a clothing brand."}
+        {"name": "Wineries", "desc": "Branding, packaging and OEM projects for wineries and international markets.", "industry": "Wine"},
+        {"name": "Orgullo Cruzado", "desc": "Branding, packaging and e-commerce for a wine collection.", "industry": "Wine & sport"},
+        {"name": "Agribusiness companies", "desc": "Strategy, design and ongoing creative support for the agribusiness industry.", "industry": "Agribusiness"},
+        {"name": "Tourist lodging", "desc": "Brand, content and direct bookings for lodging and tourist destinations.", "industry": "Tourism & hospitality"},
+        {"name": "Festejar", "desc": "Brand, web platform and campaigns for a directory of parties and events.", "industry": "Events"},
+        {"name": "Casa Blanca", "desc": "Web quote and booking system for an event center.", "industry": "Events"},
+        {"name": "Común", "desc": "Identity, labels and communication for a clothing brand.", "industry": "Fashion"}
       ],
       "proj": {"p-elpatron": {"cat": "Ongoing support", "desc": "Ongoing communication and content support for a food-service brand."}, "p-nat100": {"desc": "Brand identity and packaging system for a new product line."}, "p-awkagin": {"desc": "Brand identity and packaging for a premium gin."}, "p-cuadritos-cover": {"desc": "Packaging system for a dehydrated fruit line."}, "p-lapromesa": {"desc": "Brand identity and packaging system for a cheese line."}, "p-cervezapuerto-cover": {"desc": "Brand identity and packaging for a craft brewery."}, "p-copperland": {"desc": "Development of a complete brand identity."}, "p-vallesecreto-cover": {"cat": "Branding + Labels", "desc": "Brand identity and label system for wines."}, "p-teamo-cover": {"desc": "Brand identity and packaging for a tea brand."}, "p-unclemikes-cover": {"desc": "Development of a brand identity and visual system."}, "p-arandanol-cover": {"desc": "Brand identity and packaging for a blueberry-based product."}, "p-palestino-cover": {"desc": "Brand identity and packaging developed for this project."}, "p-diprosur": {"desc": "Brand identity and packaging for a line of professional multipurpose cloths."}, "p-bocalupo": {"desc": "Brand identity and packaging for a pizzeria."}, "p-wanderers": {"desc": "Label and can for a beer dedicated to a club's fans."}, "p-smilemove": {"cat": "Rebranding + Spatial branding", "desc": "Rebranding and spatial branding for a dentistry and physiotherapy clinic."}}
     },
@@ -1149,7 +1152,7 @@ class Component extends DCLogic {
       "svcP": "Não trabalhamos peças isoladas: construímos soluções coerentes em diferentes pontos de contato.",
       "casesLabel": "ESTUDOS DE CASO",
       "casesH2": "Diferentes indústrias. A mesma forma de construir marca.",
-      "casesP": "Veja como levamos três marcas do desafio inicial a um sistema de identidade aplicado em cada ponto de contato.",
+      "casesP": "Veja como levamos cada marca do desafio inicial a um sistema de identidade aplicado em cada ponto de contato.",
       "workH2a": "Mais de 15 anos",
       "workH2b": "construindo identidade.",
       "workP1": "Com presença no Chile, na China, no Brasil,",
@@ -1274,13 +1277,13 @@ class Component extends DCLogic {
         {"quote": "Mais do que resolver peças pontuais, a CAVA se integrou ao nosso trabalho diário, trazendo critério, coerência e continuidade para manter a marca sempre ativa.", "who": "Matías Frenkel / Suporte contínuo"}
       ],
       "caseStudies": [
-        {"name": "CAVA x Indústria do Vinho", "desc": "Branding, embalagem e projetos OEM para vinícolas e mercados internacionais."},
-        {"name": "Orgullo Cruzado", "desc": "Branding, embalagem e e-commerce para uma coleção de vinhos."},
-        {"name": "CAVA x Agro", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro."},
-        {"name": "CAVA x Hotelaria", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos."},
-        {"name": "Festejar.cl", "desc": "Marca, plataforma web e campanhas para um diretório de festas e eventos."},
-        {"name": "Casa Blanca", "desc": "Sistema web de orçamento e reservas para um centro de eventos."},
-        {"name": "Común", "desc": "Identidade, etiquetas e comunicação para uma marca de roupas."}
+        {"name": "Vinícolas", "desc": "Branding, embalagem e projetos OEM para vinícolas e mercados internacionais.", "industry": "Vinho"},
+        {"name": "Orgullo Cruzado", "desc": "Branding, embalagem e e-commerce para uma coleção de vinhos.", "industry": "Vinho e esporte"},
+        {"name": "Empresas agrícolas", "desc": "Estratégia, design e suporte criativo contínuo para a indústria agro.", "industry": "Agro"},
+        {"name": "Hospedagens turísticas", "desc": "Marca, conteúdo e reservas diretas para hospedagens e destinos turísticos.", "industry": "Turismo e hotelaria"},
+        {"name": "Festejar", "desc": "Marca, plataforma web e campanhas para um diretório de festas e eventos.", "industry": "Eventos"},
+        {"name": "Casa Blanca", "desc": "Sistema web de orçamento e reservas para um centro de eventos.", "industry": "Eventos"},
+        {"name": "Común", "desc": "Identidade, etiquetas e comunicação para uma marca de roupas.", "industry": "Moda"}
       ],
       "proj": {"p-elpatron": {"cat": "Suporte contínuo", "desc": "Suporte contínuo de comunicação e conteúdo para uma marca gastronômica."}, "p-nat100": {"desc": "Identidade de marca e sistema de embalagem para uma nova linha de produto."}, "p-awkagin": {"desc": "Identidade de marca e embalagem para um gin premium."}, "p-cuadritos-cover": {"desc": "Sistema de embalagem para uma linha de fruta desidratada."}, "p-lapromesa": {"desc": "Identidade de marca e sistema de embalagem para uma linha de queijos."}, "p-cervezapuerto-cover": {"desc": "Identidade de marca e embalagem para uma cervejaria artesanal."}, "p-copperland": {"desc": "Desenvolvimento de identidade de marca completa."}, "p-vallesecreto-cover": {"cat": "Branding + Rótulos", "desc": "Identidade de marca e sistema de rótulos para vinhos."}, "p-teamo-cover": {"desc": "Identidade de marca e embalagem para uma marca de chá."}, "p-unclemikes-cover": {"desc": "Desenvolvimento de identidade de marca e sistema visual."}, "p-arandanol-cover": {"desc": "Identidade de marca e embalagem para um produto à base de mirtilo."}, "p-palestino-cover": {"desc": "Identidade de marca e embalagem desenvolvidas para este projeto."}, "p-diprosur": {"desc": "Identidade de marca e embalagem para uma linha de panos multiuso profissionais."}, "p-bocalupo": {"desc": "Identidade de marca e embalagem para uma pizzaria."}, "p-wanderers": {"desc": "Rótulo e lata para uma cerveja dedicada à torcida de um clube."}, "p-smilemove": {"cat": "Rebranding + Branding espacial", "desc": "Rebranding e branding espacial para uma clínica de odontologia e fisioterapia."}}
     }
