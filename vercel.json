@@ -85,6 +85,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20DeKulto.dc.html",
+      "destination": "/dekulto",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -206,6 +211,10 @@
     {
       "source": "/smileandmove",
       "destination": "/CAVA%20Smile%20Move.dc.html"
+    },
+    {
+      "source": "/dekulto",
+      "destination": "/CAVA%20DeKulto.dc.html"
     },
     {
       "source": "/contacto",

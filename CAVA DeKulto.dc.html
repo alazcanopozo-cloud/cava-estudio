@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Event snippet for Whatsapp directo conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18175229677/x22tCPOYw-0cEO39z9pD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18175229677"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18175229677');
+</script>
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5SC8KG3L');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./i18n.js"></script>
+<script src="./support.js"></script>
+<script src="./image-slot.js"></script>
+<script>
+(function(){
+  var DARK_VARS = { '--paper':'#0d0d0d', '--text':'#f2f2f0', '--secondary':'#9a9a9a', '--subtle':'#555555', '--line':'rgba(255,255,255,.12)', '--num':'#4d4d4d', '--nav-bg':'rgba(13,13,13,.85)' };
+  var PROPS = ['--paper','--text','--secondary','--subtle','--line','--num','--nav-bg'];
+  window.__cavaApplyTheme = function(t){
+    var root = document.documentElement;
+    root.setAttribute('data-theme', t);
+    PROPS.forEach(function(p){
+      if (t === 'dark') root.style.setProperty(p, DARK_VARS[p]);
+      else root.style.removeProperty(p);
+    });
+  };
+  try {
+    var t = localStorage.getItem('cava-theme') || ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light');
+    window.__cavaApplyTheme(t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SC8KG3L"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<x-dc>
+<helmet>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><text x='50' y='78' font-size='80' text-anchor='middle'>🖤</text></svg>">
+<title>DeKulto · Tsuru no Iwai | Campaña y sistema de venta de entradas | CAVA Estudio</title>
+<meta name="description" content="Cómo diseñamos el cuarto aniversario de DeKulto: la línea gráfica, la landing, la grilla de redes y un sistema propio de venta de entradas con QR y control de acceso en la puerta.">
+<link rel="canonical" href="https://cavaestudio.cl/dekulto">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CAVA Estudio">
+<meta property="og:title" content="DeKulto · Tsuru no Iwai | Campaña y sistema de venta de entradas | CAVA Estudio">
+<meta property="og:description" content="Cómo diseñamos el cuarto aniversario de DeKulto: la línea gráfica, la landing, la grilla de redes y un sistema propio de venta de entradas con QR y control de acceso en la puerta.">
+<meta property="og:url" content="https://cavaestudio.cl/dekulto">
+<meta property="og:image" content="https://cavaestudio.cl/assets/dekulto-og.jpg">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DeKulto · Tsuru no Iwai | Campaña y sistema de venta de entradas | CAVA Estudio">
+<meta name="twitter:description" content="Cómo diseñamos el cuarto aniversario de DeKulto: la línea gráfica, la landing, la grilla de redes y un sistema propio de venta de entradas con QR y control de acceso en la puerta.">
+<meta name="twitter:image" content="https://cavaestudio.cl/assets/dekulto-og.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "DeKulto · Tsuru no Iwai — Campaña + Sistema de venta de entradas",
+  "description": "Cómo diseñamos el cuarto aniversario de DeKulto: la línea gráfica, la landing, la grilla de redes y un sistema propio de venta de entradas con QR y control de acceso en la puerta.",
+  "url": "https://cavaestudio.cl/dekulto",
+  "image": "https://cavaestudio.cl/assets/dekulto-og.jpg",
+  "publisher": { "@type": "Organization", "name": "CAVA Estudio", "url": "https://cavaestudio.cl/", "logo": { "@type": "ImageObject", "url": "https://cavaestudio.cl/assets/logos/cava-horizontal.png" } }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/dk-hero.webp" type="image/webp">
+<style>
+  :root{
+    --paper: #ffffff;
+    --text: #111111;
+    --secondary: #777777;
+    --subtle: #b0b0ab;
+    --line: rgba(0,0,0,.09);
+    --num: #BABABA;
+  }
+  html[data-theme="dark"] {
+    --paper: #0d0d0d;
+    --text: #f2f2f0;
+    --secondary: #9a9a9a;
+    --subtle: #555555;
+    --line: rgba(255,255,255,.12);
+    --num: #4d4d4d;
+    --nav-bg: rgba(13,13,13,.85);
+  }
+  html[data-theme="dark"] .theme-invert { filter: invert(1); }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Inter',sans-serif; }
+  a { color: inherit; }
+  html { scroll-behavior: smooth; }
+  button { font-family:inherit; }
+  @media (max-width: 680px) {
+    .nav-links { display: none !important; }
+    .nav-burger { display: flex !important; align-items:center; justify-content:center; }
+  }
+
+  /* ---- the case follows the site theme: white in light, black in dark (same base as the Awka and Nutz cases) ---- */
+  .cu-stage { --paper:#fff; --alt:#f4f4f1; --text:#111; --secondary:#6f6f6b; --subtle:#9a9a95; --line:rgba(0,0,0,.12); --num:#b4b4b0; --ac:#c2272d; --ac-rgb:194,39,45; --sh:rgba(0,0,0,.22); --ring:rgba(0,0,0,.08); flex:1; display:block; background:var(--paper); color:var(--text); }
+  html[data-theme="dark"] .cu-stage { --paper:#000; --alt:#0b0b0b; --text:#f2f2f0; --secondary:#a6a6a2; --subtle:#5e5e5c; --line:rgba(255,255,255,.14); --num:#5a5a58; --ac:#f0646a; --ac-rgb:240,100,106; --sh:rgba(0,0,0,.7); --ring:rgba(255,255,255,.1); }
+  .cu-wrap { max-width:1440px; margin:0 auto; padding:0 clamp(24px,5vw,64px); }
+  .cu-eyebrow { display:flex; align-items:center; gap:10px; margin:0; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--secondary); }
+  .cu-eyebrow > i { width:6px; height:6px; border-radius:50%; background:var(--ac); animation:cuPing 2.4s ease-out infinite; flex-shrink:0; }
+  .cu-h2 { font-size:clamp(34px,5vw,76px); line-height:.96; letter-spacing:-.04em; font-weight:400; margin:18px 0 0; max-width:900px; }
+
+  /* ---- hero ---- */
+  .cu-hero { position:relative; overflow:hidden; }
+  .cu-hero-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:center; gap:clamp(24px,4vw,72px); min-height:min(900px,calc(100svh - 96px)); }
+  .cu-hero-copy { padding:clamp(36px,5vw,72px) 0; }
+  .cu-back { display:inline-block; margin-bottom:clamp(28px,4vw,48px); font-size:12px; letter-spacing:.04em; color:var(--secondary); text-decoration:none; transition:color .3s ease; }
+  .cu-back:hover { color:var(--text); }
+  .cu-h1 { font-size:clamp(52px,8.4vw,128px); line-height:.9; letter-spacing:-.06em; font-weight:400; margin:clamp(18px,2.4vw,26px) 0 clamp(22px,3vw,34px); }
+  .cu-h1 b { color:var(--ac); font-weight:400; }
+  .cu-line { display:block; overflow:hidden; padding:0 0 .08em; margin-bottom:-.08em; }
+  .cu-line > span { display:block; animation:cuUp 1000ms cubic-bezier(.22,.61,.36,1) both; }
+  .cu-line:nth-child(2) > span { animation-delay:120ms; }
+  .cu-sub { font-size:clamp(15px,1.4vw,19px); line-height:1.5; color:var(--secondary); max-width:440px; margin:0 0 clamp(28px,4vw,44px); }
+  .cu-fade { animation:cuFade 900ms cubic-bezier(.22,.61,.36,1) both; }
+  .cu-fade.d1 { animation-delay:80ms; } .cu-fade.d2 { animation-delay:420ms; } .cu-fade.d3 { animation-delay:560ms; } .cu-fade.d4 { animation-delay:700ms; }
+  .cu-meta { display:grid; grid-template-columns:repeat(4,minmax(0,auto)); justify-content:start; gap:14px clamp(20px,3vw,44px); margin:0 0 clamp(24px,3vw,36px); padding-top:20px; border-top:1px solid var(--line); max-width:640px; }
+  .cu-meta dt { font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--subtle); margin:0 0 6px; }
+  .cu-meta dd { font-size:14px; margin:0; }
+  .cu-scroll { font-size:12px; letter-spacing:.04em; color:var(--secondary); text-decoration:none; transition:color .3s ease; }
+  .cu-scroll:hover { color:var(--text); }
+  .cu-hero-art { position:relative; padding:clamp(8px,2vw,28px) 0; }
+  .cu-glow { position:absolute; left:50%; top:50%; width:118%; aspect-ratio:1; transform:translate(-50%,-50%); border-radius:50%; background:radial-gradient(closest-side, rgba(var(--ac-rgb),.24), rgba(var(--ac-rgb),.07) 58%, rgba(var(--ac-rgb),0) 74%); animation:cuBreath 9s ease-in-out infinite alternate; pointer-events:none; }
+  .cu-card { position:relative; margin:0; border-radius:0; overflow:hidden; background:#e9e5de; box-shadow:0 40px 90px -34px var(--sh), 0 0 0 1px var(--ring); }
+  .cu-card img, .cu-card video { display:block; width:100%; height:auto; }
+  .cu-hero-art .cu-card { max-width:540px; margin-left:auto; margin-right:auto; }
+  .cu-hero .cu-card { animation:cuRise 1500ms cubic-bezier(.22,.61,.36,1) both; }
+  @media (max-width:900px) {
+    .cu-hero-grid { grid-template-columns:minmax(0,1fr); min-height:0; gap:0; }
+    .cu-hero-copy { padding-bottom:0; }
+    .cu-meta { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .cu-hero-art { margin:clamp(20px,6vw,40px) 0 clamp(36px,8vw,64px); }
+  }
+
+  /* ---- reveals ---- */
+  .cu-rv { opacity:0; transform:translateY(22px); transition:opacity 800ms cubic-bezier(.22,.61,.36,1), transform 800ms cubic-bezier(.22,.61,.36,1); }
+  .cu-rv.in { opacity:1; transform:none; }
+  .cu-img { clip-path:inset(0 0 100% 0); transition:clip-path 1300ms cubic-bezier(.22,.61,.36,1) 120ms; }
+  .cu-rv.in .cu-img { clip-path:inset(0 0 0 0); }
+  .cu-img img { transform:scale(1.1); transition:transform 1800ms cubic-bezier(.22,.61,.36,1) 120ms; }
+  .cu-rv.in .cu-img img { transform:none; }
+
+  /* ---- steps ---- */
+  .cu-step { padding:clamp(56px,8vw,120px) 0; border-top:1px solid var(--line); }
+  .cu-step-grid { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(32px,6vw,112px); align-items:start; }
+  .cu-step[data-r="1"] .cu-step-copy { order:2; }
+  .cu-step[data-r="1"] .cu-step-art { order:1; }
+  .cu-step-copy { position:sticky; top:132px; }
+  .cu-num { display:block; font-size:13px; letter-spacing:.1em; color:var(--ac); }
+  .cu-step h3 { font-size:clamp(30px,3.6vw,54px); line-height:1; letter-spacing:-.04em; font-weight:400; margin:14px 0 22px; }
+  .cu-step-copy > p { font-size:clamp(14px,1.15vw,16px); line-height:1.65; color:var(--secondary); max-width:470px; margin:0; }
+  .cu-stack { display:grid; gap:clamp(14px,2vw,24px); }
+  @media (max-width:900px) {
+    .cu-step-grid { grid-template-columns:minmax(0,1fr); gap:28px; }
+    .cu-step[data-r="1"] .cu-step-copy, .cu-step[data-r="1"] .cu-step-art { order:0; }
+    .cu-step-copy { position:static; }
+  }
+
+  /* ---- scene ---- */
+  .cu-scene { background:var(--alt); border-top:1px solid var(--line); padding:clamp(64px,10vw,136px) 0; }
+  .cu-scene-grid { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,8fr); gap:clamp(28px,5vw,88px); align-items:center; }
+  .cu-scene-copy .cu-h2 { font-size:clamp(34px,4.2vw,64px); }
+  .cu-scene-copy p.p { font-size:clamp(14px,1.15vw,16px); line-height:1.65; color:var(--secondary); max-width:420px; margin:20px 0 0; }
+  .cu-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,1.6vw,22px); align-items:center; }
+  @media (max-width:900px) { .cu-scene-grid { grid-template-columns:minmax(0,1fr); } }
+  @media (max-width:560px) { .cu-pair { grid-template-columns:minmax(0,1fr); } }
+
+  /* ---- end ---- */
+  .cu-end { padding:clamp(64px,10vw,136px) 0 clamp(56px,8vw,104px); border-top:1px solid var(--line); overflow:hidden; }
+  .cu-end-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(24px,5vw,80px); align-items:center; }
+  .cu-chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 clamp(32px,4vw,52px); padding:0; list-style:none; }
+  .cu-chips li { border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-size:12px; letter-spacing:.03em; color:var(--secondary); }
+  .cu-label { margin:0; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--subtle); }
+  .cu-cta-h { font-size:clamp(34px,4.8vw,72px); line-height:.98; letter-spacing:-.04em; font-weight:400; margin:0 0 18px; max-width:700px; }
+  .cu-cta-p { font-size:15px; line-height:1.55; color:var(--secondary); max-width:460px; margin:0 0 30px; }
+  .cu-btn { display:inline-block; text-decoration:none; background:var(--text); color:var(--paper); border-radius:999px; padding:15px 30px; font-size:13px; letter-spacing:.03em; transition:opacity .3s ease; }
+  .cu-btn:hover { opacity:.86; }
+  .cu-more { display:inline-block; margin-left:22px; font-size:13px; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:color .3s ease, border-color .3s ease; }
+  .cu-more:hover { color:var(--text); border-color:var(--text); }
+  .cu-tile-wrap { position:relative; display:flex; justify-content:center; }
+  .cu-tile { position:relative; width:100%; max-width:560px; height:auto; align-self:center; border-radius:0; display:block; box-shadow:0 40px 90px -34px var(--sh), 0 0 0 1px var(--ring); }
+  @media (max-width:900px) { .cu-end-grid { grid-template-columns:minmax(0,1fr); } .cu-tile-wrap { order:-1; max-width:420px; margin:0 auto; } .cu-more { margin:18px 0 0; display:table; } }
+
+  @keyframes cuUp { from { transform:translateY(106%); } to { transform:none; } }
+  @keyframes cuFade { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  @keyframes cuRise { from { opacity:0; transform:translateY(34px) scale(1.03); } to { opacity:1; transform:none; } }
+  @keyframes cuBreath { from { transform:translate(-50%,-50%) scale(.94); opacity:.8; } to { transform:translate(-50%,-50%) scale(1.07); opacity:1; } }
+  @keyframes cuPing { 0% { box-shadow:0 0 0 0 rgba(var(--ac-rgb),.6); } 70%,100% { box-shadow:0 0 0 14px rgba(var(--ac-rgb),0); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    html { scroll-behavior:auto; }
+  }
+  /* ---- DeKulto: grids ---- */
+  .cu-two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(10px,1.4vw,18px); align-items:start; }
+  @media (min-width:901px) { .cu-scene-grid.cu-wide { grid-template-columns:minmax(0,4fr) minmax(0,8fr); align-items:start; } .cu-scene-grid.cu-wide .cu-scene-copy { position:sticky; top:132px; } }
+  @media (max-width:560px) { .cu-two.cu-land { grid-template-columns:minmax(0,1fr); } }
+</style>
+</helmet>
+
+<div class="theme-root" style="position:relative; background:var(--paper); color:var(--text); overflow-x:hidden; overflow-x:clip; min-height:100vh; display:flex; flex-direction:column;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
+    <a href="/" style="display:block; line-height:0;">
+      <img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;">
+    </a>
+    <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none; color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+        <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
+          <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
+        </span>
+        {{ themeLabel }}
+      </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyle }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyle }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyle }}" style-hover="color:var(--text);">PT</button>
+      </div>
+    </div>
+    <button class="nav-burger" onClick="{{ toggleMobileMenu }}" aria-label="{{ t.ariaMenu }}" style="display:none; background:none; border:none; padding:4px; cursor:pointer; font-size:20px; line-height:1; color:var(--text);">{{ mobileMenuIcon }}</button>
+  </nav>
+  <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none; color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
+        <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
+          <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
+        </span>
+        {{ themeLabel }}
+      </button>
+      <div role="group" aria-label="{{ t.ariaLang }}" style="display:flex; align-items:center; gap:2px;">
+        <button onClick="{{ setLangEs }}" lang="es" title="Español" aria-pressed="{{ langEsPressed }}" style="{{ langEsStyleM }}" style-hover="color:var(--text);">ES</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangEn }}" lang="en" title="English" aria-pressed="{{ langEnPressed }}" style="{{ langEnStyleM }}" style-hover="color:var(--text);">EN</button>
+        <span style="color:var(--subtle);">/</span>
+        <button onClick="{{ setLangPt }}" lang="pt-BR" title="Português (Brasil)" aria-pressed="{{ langPtPressed }}" style="{{ langPtStyleM }}" style-hover="color:var(--text);">PT</button>
+      </div>
+    </div>
+  </sc-if>
+
+  <main class="cu-stage">
+
+  <!-- HERO -->
+  <section data-key="hero" class="cu-hero">
+    <div class="cu-wrap cu-hero-grid">
+      <div class="cu-hero-copy">
+        <a href="CAVA Estudio.dc.html#trabajos" class="cu-back cu-fade">{{ t.back }}</a>
+        <p class="cu-eyebrow cu-fade d1"><i></i>{{ t.eyebrow }}</p>
+        <h1 class="cu-h1"><span class="cu-line"><span>Tsuru no</span></span><span class="cu-line"><span>Iwai<b>.</b></span></span></h1>
+        <p class="cu-sub cu-fade d2">{{ t.heroSub }}</p>
+        <dl class="cu-meta cu-fade d3">
+          <sc-for list="{{ meta }}" as="m" hint-placeholder-count="4">
+            <div><dt>{{ m.k }}</dt><dd>{{ m.v }}</dd></div>
+          </sc-for>
+        </dl>
+        <a href="#proceso" class="cu-scroll cu-fade d4">{{ t.scroll }}</a>
+      </div>
+      <div class="cu-hero-art">
+        <div class="cu-glow"></div>
+        <figure class="cu-card">
+          <img src="assets/dk-hero.webp" alt="{{ t.heroAlt }}" width="1080" height="1350" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="proceso" data-key="proc" ref="{{ refProc }}" style="padding:clamp(56px,8vw,112px) 0 clamp(8px,2vw,24px); border-top:1px solid var(--line);">
+    <div class="cu-wrap cu-rv {{ clsProc }}">
+      <p class="cu-eyebrow"><i></i>{{ t.procEyebrow }}</p>
+      <h2 class="cu-h2">{{ t.procH2 }}</h2>
+    </div>
+  </section>
+
+  <section class="cu-step" data-r="0" data-key="s1" ref="{{ refS1 }}" style="border-top:0;">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS1 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">01</span>
+        <h3>{{ st1.title }}</h3>
+        <p>{{ st1.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/dk-post-1.webp" alt="{{ pa.p0 }}" width="1080" height="1350" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-post-2.webp" alt="{{ pa.p1 }}" width="1080" height="1350" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-scene" data-key="grilla" ref="{{ refGrilla }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsGrilla }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.grillaEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.grillaH2 }}</h2>
+        <p class="p">{{ t.grillaP }}</p>
+      </div>
+      <div class="cu-two">
+        <figure class="cu-card cu-img"><img src="assets/dk-story-1.webp" alt="{{ ga.g0 }}" width="900" height="1600" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-story-2.webp" alt="{{ ga.g1 }}" width="900" height="1600" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-step" data-r="1" data-key="s2" ref="{{ refS2 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS2 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">02</span>
+        <h3>{{ st2.title }}</h3>
+        <p>{{ st2.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/dk-land-hero.webp" alt="{{ la.l0 }}" width="1280" height="800" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-land-detalles.webp" alt="{{ la.l3 }}" width="1280" height="800" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-scene" data-key="land" ref="{{ refLand }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsLand }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.landEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.landH2 }}</h2>
+        <p class="p">{{ t.landP }}</p>
+      </div>
+      <div class="cu-two cu-land">
+        <figure class="cu-card cu-img"><img src="assets/dk-land-incluye.webp" alt="{{ la.l1 }}" width="1280" height="800" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-land-menu.webp" alt="{{ la.l2 }}" width="1280" height="800" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-step" data-r="0" data-key="s3" ref="{{ refS3 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS3 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">03</span>
+        <h3>{{ st3.title }}</h3>
+        <p>{{ st3.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/dk-form.webp" alt="{{ t.formAlt }}" width="900" height="1560" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-panel.webp" alt="{{ t.panelAlt }}" width="1400" height="217" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-step" data-r="1" data-key="s4" ref="{{ refS4 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS4 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">04</span>
+        <h3>{{ st4.title }}</h3>
+        <p>{{ st4.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/dk-email.webp" alt="{{ t.emailAlt }}" width="1000" height="1397" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/dk-door.webp" alt="{{ t.doorAlt }}" width="1300" height="1366" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cu-scene" data-key="states" ref="{{ refStates }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsStates }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.statesEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.statesH2 }}</h2>
+        <p class="p">{{ t.statesP }}</p>
+      </div>
+      <figure class="cu-card cu-img"><img src="assets/dk-states.webp" alt="{{ t.statesAlt }}" width="1400" height="987" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="cu-step" data-r="0" data-key="s5" ref="{{ refS5 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS5 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">05</span>
+        <h3>{{ st5.title }}</h3>
+        <p>{{ st5.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/dk-foto-equipo.webp" alt="{{ fo.f0 }}" width="1600" height="1200" loading="lazy"></figure>
+        <div class="cu-two"><figure class="cu-card cu-img"><img src="assets/dk-noche-soplete.webp" alt="{{ fo.f1 }}" width="800" height="1422" loading="lazy"></figure><figure class="cu-card cu-img"><img src="assets/dk-noche-sangria.webp" alt="{{ fo.f2 }}" width="800" height="1422" loading="lazy"></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- END -->
+  <section class="cu-end" data-key="end" ref="{{ refEnd }}">
+    <div class="cu-wrap cu-end-grid cu-rv {{ clsEnd }}">
+      <div>
+        <p class="cu-label">{{ t.delivered }}</p>
+        <ul class="cu-chips">
+          <sc-for list="{{ deliv }}" as="c" hint-placeholder-count="6">
+            <li>{{ c.text }}</li>
+          </sc-for>
+        </ul>
+        <h2 class="cu-cta-h">{{ t.ctaH2 }}</h2>
+        <p class="cu-cta-p">{{ t.ctaP }}</p>
+        <a href="{{ waLink }}" target="_blank" class="cu-btn">{{ t.ctaBtn }}</a><a href="CAVA Estudio.dc.html#trabajos" class="cu-more">{{ t.ctaMore }}</a>
+      </div>
+      <div class="cu-tile-wrap">
+        <div class="cu-glow" style="width:120%;"></div>
+        <img class="cu-tile" src="assets/dk-end.webp" alt="{{ t.endAlt }}" width="650" height="650" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer style="padding:clamp(24px,4vw,32px) clamp(24px,5vw,64px); border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; font-size:10px; letter-spacing:0.04em; color:var(--secondary);">
+    <span>© CAVA Estudio {{ currentYear }}</span>
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+      <a href="mailto:contacto@cavaestudio.cl" style="text-decoration:none;" style-hover="color:var(--text);">contacto@cavaestudio.cl</a>
+      <a href="https://www.instagram.com/cava_estudio" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">Instagram</a>
+      <a href="https://www.linkedin.com/company/cava-estudio/" target="_blank" style="text-decoration:none;" style-hover="color:var(--text);">LinkedIn</a>
+    </div>
+    <span>{{ t.footerTag }}</span>
+  </footer>
+
+</div>
+
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { lang: CAVA_I18N.initialLang(), mobileMenuOpen: false, visible: {}, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  _reduceMotion = typeof window !== 'undefined' && !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  _els = {};
+  // Copy in the three languages the site is offered in. `es` is the original text.
+  _i18n = {
+    es: {
+      "footerTag": "Pensar / Decir / Hacer.",
+      "navServices": "SERVICIOS",
+      "navWork": "PORTAFOLIO",
+      "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "navContact": "CONTACTO",
+      "ariaTheme": "Cambiar tema",
+      "ariaMenu": "Abrir menú",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "ariaLang": "Idioma",
+      "back": "← Portafolio",
+      "eyebrow": "Caso de estudio · Campaña + Sistema de entradas",
+      "scroll": "Ver el proceso ↓",
+      "procEyebrow": "Proceso",
+      "delivered": "Qué entregamos",
+      "ctaBtn": "Conversemos →",
+      "ctaMore": "Ver más proyectos",
+      "docTitle": "DeKulto · Tsuru no Iwai | Campaña y sistema de venta de entradas | CAVA Estudio",
+      "docDesc": "Cómo diseñamos el cuarto aniversario de DeKulto: la línea gráfica, la landing, la grilla de redes y un sistema propio de venta de entradas con QR y control de acceso en la puerta.",
+      "heroSub": "El cuarto aniversario de DeKulto: una noche, 80 cupos y un sistema propio para venderla y controlarla.",
+      "heroAlt": "Afiche del menú de Tsuru no Iwai: sashimi de salmón sobre hielo, grullas de origami y el sol rojo",
+      "meta": [
+            {
+                  "k": "Cliente",
+                  "v": "DeKulto"
+            },
+            {
+                  "k": "Servicio",
+                  "v": "Campaña + Sistema de venta de entradas"
+            },
+            {
+                  "k": "Alcance",
+                  "v": "Gráfica, landing, entradas, puerta y redes"
+            },
+            {
+                  "k": "Año",
+                  "v": "2026"
+            }
+      ],
+      "procH2": "De la idea a la puerta.",
+      "steps": [
+            {
+                  "title": "Una grulla, doce pliegues",
+                  "text": "Tsuru no Iwai, la celebración de la grulla, fue el concepto del aniversario: la grulla de origami como símbolo de larga vida y buena fortuna, el sol rojo, el blanco y una tipografía de inspiración japonesa. La línea gráfica se aplicó a afiches, posts, historias, landing y al correo de la entrada, para que todo el recorrido se sintiera como una sola noche."
+            },
+            {
+                  "title": "Una landing que cuenta la noche",
+                  "text": "aniversario.dekulto.cl reúne la historia de la grulla, lo que incluye la entrada, el menú de doce tiempos, los detalles del evento y las preguntas frecuentes. Una cuenta regresiva marca el tiempo y un contador de cupos baja en vivo a medida que se venden las entradas, con un botón de consultas por WhatsApp."
+            },
+            {
+                  "title": "Vender 80 entradas, sin ticketera",
+                  "text": "En lugar de una ticketera externa, construimos un sistema propio de venta, sin comisiones por entrada. Cada compra reserva uno de los 80 cupos y genera un número de pedido; si el pago no se confirma, la reserva se libera sola, así que no hay sobreventa. Quien administra el evento ve en un panel quién reservó, quién avisó que pagó y cuántos cupos quedan, y confirma cada pago con un clic."
+            },
+            {
+                  "title": "De la entrada al ingreso",
+                  "text": "Al confirmar el pago, el sistema asigna un código único y envía la entrada por correo, con su QR. En la puerta, el personal valida desde su propio celular: un escaneo, un ingreso. Si el código ya se usó, avisa a qué hora entró el original; si no existe, lo rechaza. Todo funciona desde el navegador, sin instalar nada."
+            },
+            {
+                  "title": "La noche",
+                  "text": "El 4 de diciembre, la landing, las entradas y la puerta funcionaron como un solo sistema. Cubrimos la noche en foto y video, y con ese material seguimos contando la historia en redes después del evento."
+            }
+      ],
+      "closeAlt": "Ilustración del loro mascota sobre un estadio dibujado, en verde",
+      "endAlt": "Grulla de origami blanca sobre el sol rojo",
+      "deliv": [
+            "Línea gráfica del evento",
+            "Landing con cupos en vivo",
+            "Venta de entradas con QR",
+            "Panel de confirmación de pagos",
+            "Control de acceso en la puerta",
+            "Grilla de contenido",
+            "Cobertura audiovisual"
+      ],
+      "ctaH2": "¿Tienes un evento que llenar?",
+      "ctaP": "Lo diseñamos, lo vendemos y lo controlamos desde la puerta.",
+      "waCase": "Hola CAVA Estudio! Vi el caso de DeKulto y quiero conversar sobre mi proyecto 👋",
+      "grillaEyebrow": "Grilla de expectativa",
+      "grillaH2": "Un calendario para llenar 80 lugares.",
+      "grillaP": "Antes del evento armamos un calendario con posts —afiche, artistas invitados y menú— e historias de venta, con textos pensados para convencer: primero el concepto, luego los invitados y el menú de doce tiempos, y al final el llamado a comprar.",
+      "grillaAlts": [
+            "Historia «Entradas disponibles» con el sol rojo, la grulla de origami, los artistas invitados y el valor de la entrada",
+            "Historia con el salón del restaurante dentro del sol rojo, el kanji de cuarto aniversario y la fecha del evento"
+      ],
+      "postsAlt": [
+            "Afiche de invitado: un saxofonista en blanco y negro dentro del sol rojo, con el kanji de «invitado»",
+            "Afiche de invitada: una DJ en blanco y negro dentro del sol rojo, con el kanji de «invitado»"
+      ],
+      "landEyebrow": "Landing",
+      "landH2": "Todo lo que necesitas saber, en una sola página.",
+      "landP": "Cada sección responde una pregunta: qué incluye la entrada, qué se come en cada tiempo y cómo se entra el día del evento.",
+      "landAlts": [
+            "Landing de Tsuru no Iwai: titular «Una sola noche. 80 cupos. Doce tiempos.» con el kanji de la grulla y grullas de origami",
+            "Sección «Lo que incluye tu entrada» con cuatro tarjetas: 12 tiempos, bebidas incluidas, invitados y música en vivo",
+            "Sección del menú con los primeros ocho tiempos, cada uno con su número en kanji",
+            "Sección de detalles del evento junto a la grilla de 80 cupos, con los lugares vendidos en rojo",
+            "Cuenta regresiva y cupos del evento"
+      ],
+      "formAlt": "Formulario «Compra tu entrada»: nombre, correo, teléfono, restricciones alimentarias y aceptación de términos",
+      "panelAlt": "Panel de pagos con cuatro contadores: vendidas, reservadas, disponibles y avisaron que pagaron",
+      "emailAlt": "Correo de la entrada: «tu lugar está asegurado», con el QR, el código único, la fecha, la hora y el lugar",
+      "doorAlt": "Dos pantallas del validador en la puerta: ingreso del staff y escaneo de QR con los contadores de ingresados, vendidas y total",
+      "statesEyebrow": "Control de acceso",
+      "statesH2": "Verde, amarillo o rojo.",
+      "statesP": "Tres respuestas claras para decidir en un segundo: puede ingresar, ya ingresó o código no válido. Debajo, los contadores muestran cuántas personas han entrado, cuántas entradas se vendieron y el total.",
+      "statesAlt": "Tres resultados del validador: «Puede ingresar» en verde, «Ya ingresó» en amarillo con la hora, y «Código no válido» en rojo",
+      "fotoAlts": [
+            "El equipo de cocina y servicio de DeKulto celebrando detrás de la barra, bajo los peces de mimbre",
+            "Un cocinero flamea con soplete unos rolls de sushi sobre una tabla, con el fuego en primer plano",
+            "Una copa de sangría con naranja junto a unos palillos, con el letrero de DeKulto desenfocado al fondo"
+      ]
+    },
+    en: {
+      "footerTag": "Think / Say / Do.",
+      "navServices": "SERVICES",
+      "navWork": "PORTFOLIO",
+      "navMethod": "METHOD",
+      "navAI": "APPLIED AI",
+      "navContact": "CONTACT",
+      "ariaTheme": "Toggle theme",
+      "ariaMenu": "Open menu",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "ariaLang": "Language",
+      "back": "← Portfolio",
+      "eyebrow": "Case study · Campaign + Ticketing system",
+      "scroll": "See the process ↓",
+      "procEyebrow": "Process",
+      "delivered": "What we delivered",
+      "ctaBtn": "Let’s talk →",
+      "ctaMore": "See more projects",
+      "docTitle": "DeKulto · Tsuru no Iwai | Campaign and ticket sales system | CAVA Estudio",
+      "docDesc": "How we designed DeKulto’s fourth anniversary: the graphic line, the landing page, the social media calendar and a custom ticket sales system with QR codes and door access control.",
+      "heroSub": "DeKulto’s fourth anniversary: one night, 80 seats and a custom system to sell it and control it.",
+      "heroAlt": "Tsuru no Iwai menu poster: salmon sashimi on ice, origami cranes and the red sun",
+      "meta": [
+            {
+                  "k": "Client",
+                  "v": "DeKulto"
+            },
+            {
+                  "k": "Service",
+                  "v": "Campaign + Ticket sales system"
+            },
+            {
+                  "k": "Scope",
+                  "v": "Graphics, landing, tickets, door and social media"
+            },
+            {
+                  "k": "Year",
+                  "v": "2026"
+            }
+      ],
+      "procH2": "From the idea to the door.",
+      "steps": [
+            {
+                  "title": "One crane, twelve folds",
+                  "text": "Tsuru no Iwai, the celebration of the crane, was the anniversary concept: the origami crane as a symbol of long life and good fortune, the red sun, white and a Japanese-inspired typeface. The graphic line ran through posters, posts, stories, the landing page and the ticket email, so the whole journey felt like one night."
+            },
+            {
+                  "title": "A landing page that tells the night",
+                  "text": "aniversario.dekulto.cl brings together the story of the crane, what the ticket includes, the twelve-course menu, the event details and the FAQ. A countdown marks the time and a seat counter drops live as tickets sell, with a WhatsApp button for questions."
+            },
+            {
+                  "title": "Selling 80 tickets, without a ticketing platform",
+                  "text": "Instead of an external ticketing platform, we built a custom sales system, with no per-ticket fees. Every purchase reserves one of the 80 seats and generates an order number; if payment is not confirmed, the reservation releases itself, so there is no overselling. Whoever runs the event sees in a panel who reserved, who said they paid and how many seats are left, and confirms each payment with one click."
+            },
+            {
+                  "title": "From ticket to entry",
+                  "text": "Once payment is confirmed, the system assigns a unique code and emails the ticket with its QR. At the door, staff validate from their own phone: one scan, one entry. If the code was already used, it shows what time the original came in; if it does not exist, it rejects it. Everything runs in the browser, with nothing to install."
+            },
+            {
+                  "title": "The night",
+                  "text": "On 4 December, the landing page, the tickets and the door worked as a single system. We covered the night in photo and video, and used that material to keep telling the story on social media after the event."
+            }
+      ],
+      "closeAlt": "Illustration of the parrot mascot over a drawn stadium, in green",
+      "endAlt": "White origami crane over the red sun",
+      "deliv": [
+            "Event graphic line",
+            "Landing page with live seats",
+            "Ticket sales with QR",
+            "Payment confirmation panel",
+            "Door access control",
+            "Content calendar",
+            "Audiovisual coverage"
+      ],
+      "ctaH2": "Have an event to fill?",
+      "ctaP": "We design it, sell it and control it from the door.",
+      "waCase": "Hi CAVA Estudio! I saw the DeKulto case study and I want to talk about my project 👋",
+      "grillaEyebrow": "Pre-event calendar",
+      "grillaH2": "A calendar to fill 80 seats.",
+      "grillaP": "Before the event we built a calendar with posts —poster, guest artists and menu— and sales stories, with copy written to persuade: first the concept, then the guests and the twelve-course menu, and finally the call to buy.",
+      "grillaAlts": [
+            "“Entradas disponibles” (tickets available) story with the red sun, the origami crane, the guest artists and the ticket price",
+            "Story with the restaurant room inside the red sun, the fourth-anniversary kanji and the event date"
+      ],
+      "postsAlt": [
+            "Guest poster: a saxophonist in black and white inside the red sun, with the kanji for “guest”",
+            "Guest poster: a DJ in black and white inside the red sun, with the kanji for “guest”"
+      ],
+      "landEyebrow": "Landing page",
+      "landH2": "Everything you need to know, on a single page.",
+      "landP": "Each section answers one question: what the ticket includes, what is served in each course and how you get in on the day.",
+      "landAlts": [
+            "Tsuru no Iwai landing page: headline “One single night. 80 seats. Twelve courses.” with the crane kanji and origami cranes",
+            "“What your ticket includes” section with four cards: 12 courses, drinks included, guests and live music",
+            "Menu section with the first eight courses, each with its number in kanji",
+            "Event details section next to the grid of 80 seats, with sold seats in red",
+            "Countdown and seats of the event"
+      ],
+      "formAlt": "“Compra tu entrada” (buy your ticket) form: name, email, phone, dietary restrictions and acceptance of terms",
+      "panelAlt": "Payments panel with four counters: sold, reserved, available and said they paid",
+      "emailAlt": "Ticket email: “your place is secured”, with the QR, the unique code, the date, time and venue",
+      "doorAlt": "Two screens of the door validator: staff sign-in and QR scan with the counters for entered, sold and total",
+      "statesEyebrow": "Access control",
+      "statesH2": "Green, yellow or red.",
+      "statesP": "Three clear answers to decide in a second: can enter, already entered or invalid code. Below, the counters show how many people have come in, how many tickets were sold and the total.",
+      "statesAlt": "Three validator results: “Puede ingresar” (can enter) in green, “Ya ingresó” (already entered) in yellow with the time, and “Código no válido” (invalid code) in red",
+      "fotoAlts": [
+            "DeKulto’s kitchen and service team celebrating behind the counter, under the wicker fish",
+            "A cook sears sushi rolls with a blowtorch on a board, the flame in the foreground",
+            "A glass of sangria with orange next to chopsticks, with the DeKulto sign blurred in the background"
+      ]
+    },
+    pt: {
+      "footerTag": "Pensar / Dizer / Fazer.",
+      "navServices": "SERVIÇOS",
+      "navWork": "PORTFÓLIO",
+      "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "navContact": "CONTATO",
+      "ariaTheme": "Alternar tema",
+      "ariaMenu": "Abrir menu",
+      "themeLight": "Claro",
+      "themeDark": "Escuro",
+      "ariaLang": "Idioma",
+      "back": "← Portfólio",
+      "eyebrow": "Estudo de caso · Campanha + Sistema de ingressos",
+      "scroll": "Ver o processo ↓",
+      "procEyebrow": "Processo",
+      "delivered": "O que entregamos",
+      "ctaBtn": "Vamos conversar →",
+      "ctaMore": "Ver mais projetos",
+      "docTitle": "DeKulto · Tsuru no Iwai | Campanha e sistema de venda de ingressos | CAVA Estudio",
+      "docDesc": "Como projetamos o quarto aniversário do DeKulto: a linha gráfica, a landing page, o calendário de redes e um sistema próprio de venda de ingressos com QR e controle de acesso na porta.",
+      "heroSub": "O quarto aniversário do DeKulto: uma noite, 80 lugares e um sistema próprio para vendê-la e controlá-la.",
+      "heroAlt": "Cartaz do menu do Tsuru no Iwai: sashimi de salmão sobre gelo, tsurus de origami e o sol vermelho",
+      "meta": [
+            {
+                  "k": "Cliente",
+                  "v": "DeKulto"
+            },
+            {
+                  "k": "Serviço",
+                  "v": "Campanha + Sistema de venda de ingressos"
+            },
+            {
+                  "k": "Escopo",
+                  "v": "Gráfica, landing, ingressos, porta e redes"
+            },
+            {
+                  "k": "Ano",
+                  "v": "2026"
+            }
+      ],
+      "procH2": "Da ideia à porta.",
+      "steps": [
+            {
+                  "title": "Um tsuru, doze dobras",
+                  "text": "Tsuru no Iwai, a celebração do tsuru, foi o conceito do aniversário: o tsuru de origami como símbolo de longa vida e boa sorte, o sol vermelho, o branco e uma tipografia de inspiração japonesa. A linha gráfica foi aplicada a cartazes, posts, stories, landing page e ao e-mail do ingresso, para que todo o percurso parecesse uma única noite."
+            },
+            {
+                  "title": "Uma landing page que conta a noite",
+                  "text": "aniversario.dekulto.cl reúne a história do tsuru, o que o ingresso inclui, o menu de doze tempos, os detalhes do evento e as perguntas frequentes. Uma contagem regressiva marca o tempo e um contador de lugares diminui ao vivo conforme os ingressos são vendidos, com um botão de dúvidas por WhatsApp."
+            },
+            {
+                  "title": "Vender 80 ingressos, sem bilheteria externa",
+                  "text": "Em vez de uma plataforma de ingressos externa, construímos um sistema próprio de venda, sem comissão por ingresso. Cada compra reserva um dos 80 lugares e gera um número de pedido; se o pagamento não for confirmado, a reserva é liberada sozinha, então não há venda em excesso. Quem administra o evento vê em um painel quem reservou, quem avisou que pagou e quantos lugares restam, e confirma cada pagamento com um clique."
+            },
+            {
+                  "title": "Do ingresso à entrada",
+                  "text": "Ao confirmar o pagamento, o sistema atribui um código único e envia o ingresso por e-mail, com o QR. Na porta, a equipe valida pelo próprio celular: uma leitura, uma entrada. Se o código já foi usado, mostra a que horas entrou o original; se não existe, é recusado. Tudo funciona no navegador, sem instalar nada."
+            },
+            {
+                  "title": "A noite",
+                  "text": "No dia 4 de dezembro, a landing page, os ingressos e a porta funcionaram como um único sistema. Cobrimos a noite em foto e vídeo e, com esse material, seguimos contando a história nas redes depois do evento."
+            }
+      ],
+      "closeAlt": "Ilustração do papagaio mascote sobre um estádio desenhado, em verde",
+      "endAlt": "Tsuru de origami branco sobre o sol vermelho",
+      "deliv": [
+            "Linha gráfica do evento",
+            "Landing page com lugares ao vivo",
+            "Venda de ingressos com QR",
+            "Painel de confirmação de pagamentos",
+            "Controle de acesso na porta",
+            "Calendário de conteúdo",
+            "Cobertura audiovisual"
+      ],
+      "ctaH2": "Tem um evento para encher?",
+      "ctaP": "Projetamos, vendemos e controlamos desde a porta.",
+      "waCase": "Olá CAVA Estudio! Vi o caso do DeKulto e quero conversar sobre meu projeto 👋",
+      "grillaEyebrow": "Calendário de expectativa",
+      "grillaH2": "Um calendário para encher 80 lugares.",
+      "grillaP": "Antes do evento montamos um calendário com posts —cartaz, artistas convidados e menu— e stories de venda, com textos pensados para convencer: primeiro o conceito, depois os convidados e o menu de doze tempos e, no fim, o convite para comprar.",
+      "grillaAlts": [
+            "Story «Entradas disponibles» (ingressos disponíveis) com o sol vermelho, o tsuru de origami, os artistas convidados e o valor do ingresso",
+            "Story com o salão do restaurante dentro do sol vermelho, o kanji de quarto aniversário e a data do evento"
+      ],
+      "postsAlt": [
+            "Cartaz de convidado: um saxofonista em preto e branco dentro do sol vermelho, com o kanji de «convidado»",
+            "Cartaz de convidada: uma DJ em preto e branco dentro do sol vermelho, com o kanji de «convidado»"
+      ],
+      "landEyebrow": "Landing page",
+      "landH2": "Tudo o que você precisa saber, em uma só página.",
+      "landP": "Cada seção responde a uma pergunta: o que o ingresso inclui, o que se come em cada tempo e como entrar no dia do evento.",
+      "landAlts": [
+            "Landing page do Tsuru no Iwai: título «Uma só noite. 80 lugares. Doze tempos.» com o kanji do tsuru e tsurus de origami",
+            "Seção «O que seu ingresso inclui» com quatro cartões: 12 tempos, bebidas incluídas, convidados e música ao vivo",
+            "Seção do menu com os oito primeiros tempos, cada um com seu número em kanji",
+            "Seção de detalhes do evento ao lado da grade de 80 lugares, com os vendidos em vermelho",
+            "Contagem regressiva e lugares do evento"
+      ],
+      "formAlt": "Formulário «Compra tu entrada» (compre seu ingresso): nome, e-mail, telefone, restrições alimentares e aceite dos termos",
+      "panelAlt": "Painel de pagamentos com quatro contadores: vendidas, reservadas, disponíveis e avisaram que pagaram",
+      "emailAlt": "E-mail do ingresso: «seu lugar está garantido», com o QR, o código único, a data, a hora e o local",
+      "doorAlt": "Duas telas do validador na porta: login da equipe e leitura de QR com os contadores de entradas, vendidas e total",
+      "statesEyebrow": "Controle de acesso",
+      "statesH2": "Verde, amarelo ou vermelho.",
+      "statesP": "Três respostas claras para decidir em um segundo: pode entrar, já entrou ou código inválido. Abaixo, os contadores mostram quantas pessoas entraram, quantos ingressos foram vendidos e o total.",
+      "statesAlt": "Três resultados do validador: «Puede ingresar» (pode entrar) em verde, «Ya ingresó» (já entrou) em amarelo com a hora, e «Código no válido» (código inválido) em vermelho",
+      "fotoAlts": [
+            "A equipe de cozinha e serviço do DeKulto comemorando atrás do balcão, sob os peixes de vime",
+            "Um cozinheiro flameia rolls de sushi com maçarico sobre uma tábua, com o fogo em primeiro plano",
+            "Uma taça de sangria com laranja ao lado de hashis, com a placa do DeKulto desfocada ao fundo"
+      ]
+    }
+  };
+
+  mkRef(key) {
+    if (!this['_ref_' + key]) this['_ref_' + key] = (el) => { this._els[key] = el; };
+    return this['_ref_' + key];
+  }
+  cls(key) { return this.state.visible[key] ? 'in' : ''; }
+
+  _applyLang() {
+    const l = this.state.lang;
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  setLang(l) {
+    CAVA_I18N.persist(l);
+    this.setState({ lang: l });
+    CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
+  }
+
+  componentDidMount() {
+    this._applyLang();
+    const show = (k) => { if (this.state.visible[k]) return; this.setState((s) => ({ visible: { ...s.visible, [k]: true } })); };
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) show(e.target.dataset.key); });
+    }, { threshold: 0.1 });
+    Object.keys(this._els).forEach((k) => {
+      const el = this._els[k];
+      if (!el) return;
+      this._io.observe(el);
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(k);
+    });
+  }
+
+  componentDidUpdate() {
+    // The <helmet> block re-asserts its Spanish <title>/description on every render.
+    this._applyLang();
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+  }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = this._i18n[lang] || this._i18n.es;
+    const dark = this.state.theme === 'dark';
+    return {
+      t,
+      ...CAVA_I18N.vals(this, lang),
+      themeLabel: dark ? t.themeLight : t.themeDark,
+      themeDotLeft: dark ? '13px' : '1px',
+      toggleTheme: () => this.setState((s) => {
+        const next = s.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('cava-theme', next); window.__cavaApplyTheme(next); } catch (e) {}
+        return { theme: next };
+      }),
+      mobileMenuOpen: this.state.mobileMenuOpen,
+      mobileMenuIcon: this.state.mobileMenuOpen ? '✕' : '☰',
+      toggleMobileMenu: () => this.setState((s) => ({ mobileMenuOpen: !s.mobileMenuOpen })),
+      currentYear: new Date().getFullYear(),
+      waLink: 'https://wa.me/56954621640?text=' + encodeURIComponent(t.waCase),
+      meta: t.meta,
+      st1: t.steps[0], st2: t.steps[1], st3: t.steps[2], st4: t.steps[3], st5: t.steps[4],
+      ga: Object.fromEntries(t.grillaAlts.map((x, i) => ['g' + i, x])),
+      pa: Object.fromEntries(t.postsAlt.map((x, i) => ['p' + i, x])),
+      la: Object.fromEntries(t.landAlts.map((x, i) => ['l' + i, x])),
+      fo: Object.fromEntries(t.fotoAlts.map((x, i) => ['f' + i, x])),
+      deliv: t.deliv.map((text) => ({ text })),
+      refProc: this.mkRef('proc'), refS1: this.mkRef('s1'), refS2: this.mkRef('s2'), refS3: this.mkRef('s3'), refS4: this.mkRef('s4'), refS5: this.mkRef('s5'), refGrilla: this.mkRef('grilla'), refLand: this.mkRef('land'), refStates: this.mkRef('states'), refEnd: this.mkRef('end'),
+      clsProc: this.cls('proc'), clsS1: this.cls('s1'), clsS2: this.cls('s2'), clsS3: this.cls('s3'), clsS4: this.cls('s4'), clsS5: this.cls('s5'), clsGrilla: this.cls('grilla'), clsLand: this.cls('land'), clsStates: this.cls('states'), clsEnd: this.cls('end')
+    };
+  }
+}
+</script>
+</body>
+</html>
