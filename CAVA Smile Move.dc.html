@@ -1,6 +1,39 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- Event snippet for Whatsapp directo conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18175229677/x22tCPOYw-0cEO39z9pD',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18175229677"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18175229677');
+</script>
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5SC8KG3L');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./i18n.js"></script>
@@ -26,40 +59,42 @@
 </script>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SC8KG3L"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <x-dc>
 <helmet>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><text x='50' y='78' font-size='80' text-anchor='middle'>🖤</text></svg>">
-<title>Smile & Move — Rebranding y Branding Espacial | CAVA Estudio</title>
-<meta name="description" content="Caso de estudio Smile & Move. Rebranding, identidad visual y lineamientos de aplicación espacial desarrollados por CAVA Estudio para una clínica dental.">
+<title>Smile & Move | Rebranding y branding espacial para una clínica | CAVA Estudio</title>
+<meta name="description" content="Cómo unimos odontología y kinesiología en una sola marca: rebranding de Smile & Move, sistema de color e íconos, papelería, uniformes, propuesta de recepción y redes sociales.">
 <link rel="canonical" href="https://cavaestudio.cl/smileandmove">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="CAVA Estudio">
-<meta property="og:title" content="Smile & Move — Rebranding y Branding Espacial | CAVA Estudio">
-<meta property="og:description" content="Caso de estudio Smile & Move. Rebranding, identidad visual y lineamientos de aplicación espacial desarrollados por CAVA Estudio para una clínica dental.">
+<meta property="og:title" content="Smile & Move | Rebranding y branding espacial para una clínica | CAVA Estudio">
+<meta property="og:description" content="Cómo unimos odontología y kinesiología en una sola marca: rebranding de Smile & Move, sistema de color e íconos, papelería, uniformes, propuesta de recepción y redes sociales.">
 <meta property="og:url" content="https://cavaestudio.cl/smileandmove">
-<meta property="og:image" content="https://cavaestudio.cl/assets/sm-hero.jpg">
+<meta property="og:image" content="https://cavaestudio.cl/assets/smile-og.jpg">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Smile & Move — Rebranding y Branding Espacial | CAVA Estudio">
-<meta name="twitter:description" content="Caso de estudio Smile & Move. Rebranding, identidad visual y lineamientos de aplicación espacial desarrollados por CAVA Estudio para una clínica dental.">
-<meta name="twitter:image" content="https://cavaestudio.cl/assets/sm-hero.jpg">
+<meta name="twitter:title" content="Smile & Move | Rebranding y branding espacial para una clínica | CAVA Estudio">
+<meta name="twitter:description" content="Cómo unimos odontología y kinesiología en una sola marca: rebranding de Smile & Move, sistema de color e íconos, papelería, uniformes, propuesta de recepción y redes sociales.">
+<meta name="twitter:image" content="https://cavaestudio.cl/assets/smile-og.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Smile & Move — Rebranding y Branding Espacial",
-  "description": "Caso de estudio Smile & Move. Rebranding, identidad visual y lineamientos de aplicación espacial desarrollados por CAVA Estudio para una clínica dental.",
+  "@type": "WebPage",
+  "name": "Smile & Move — Rebranding + Branding espacial",
+  "description": "Cómo unimos odontología y kinesiología en una sola marca: rebranding de Smile & Move, sistema de color e íconos, papelería, uniformes, propuesta de recepción y redes sociales.",
   "url": "https://cavaestudio.cl/smileandmove",
-  "image": "https://cavaestudio.cl/assets/sm-hero.jpg",
-  "datePublished": "2026",
-  "author": { "@type": "Organization", "name": "CAVA Estudio", "url": "https://cavaestudio.cl/" },
-  "publisher": { "@type": "Organization", "name": "CAVA Estudio", "logo": { "@type": "ImageObject", "url": "https://cavaestudio.cl/assets/logos/cava-horizontal.png" } },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://cavaestudio.cl/smileandmove" }
+  "image": "https://cavaestudio.cl/assets/smile-og.jpg",
+  "publisher": { "@type": "Organization", "name": "CAVA Estudio", "url": "https://cavaestudio.cl/", "logo": { "@type": "ImageObject", "url": "https://cavaestudio.cl/assets/logos/cava-horizontal.png" } }
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/smile-hero.webp" type="image/webp">
 <style>
   :root{
     --paper: #ffffff;
@@ -79,86 +114,136 @@
     --nav-bg: rgba(13,13,13,.85);
   }
   html[data-theme="dark"] .theme-invert { filter: invert(1); }
-  body { margin: 0; background: var(--paper); scroll-behavior: smooth; font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
   * { box-sizing: border-box; }
-  ::selection { background: rgba(0,0,0,.12); color: var(--text); }
-  .reveal { opacity: 0; transform: translateY(16px); transition: opacity 600ms cubic-bezier(.22,.61,.36,1), transform 600ms cubic-bezier(.22,.61,.36,1); }
-  .reveal.in { opacity: 1; transform: translateY(0); }
-  .reveal > * { opacity: 0; transform: translateY(14px); transition: opacity 550ms cubic-bezier(.22,.61,.36,1), transform 550ms cubic-bezier(.22,.61,.36,1); }
-  .reveal.in > * { opacity: 1; transform: translateY(0); }
-  .reveal.in > *:nth-child(1) { transition-delay: 0ms; }
-  .reveal.in > *:nth-child(2) { transition-delay: 90ms; }
-  .reveal.in > *:nth-child(3) { transition-delay: 180ms; }
-  .reveal.in > *:nth-child(4) { transition-delay: 270ms; }
-  .reveal.in > *:nth-child(n+5) { transition-delay: 360ms; }
-  .stagger-grid > * { opacity: 0; transform: translateY(12px); transition: opacity 500ms cubic-bezier(.22,.61,.36,1), transform 500ms cubic-bezier(.22,.61,.36,1); }
-  .reveal.in .stagger-grid > * { opacity: 1; transform: translateY(0); }
-  .stagger-grid > *:nth-child(1) { transition-delay: 0ms; }
-  .stagger-grid > *:nth-child(2) { transition-delay: 60ms; }
-  .stagger-grid > *:nth-child(3) { transition-delay: 120ms; }
-  .stagger-grid > *:nth-child(4) { transition-delay: 180ms; }
-  .stagger-grid > *:nth-child(5) { transition-delay: 240ms; }
-  .stagger-grid > *:nth-child(n+6) { transition-delay: 300ms; }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal > *, .stagger-grid > * { transition: none !important; opacity: 1 !important; transform: none !important; }
-  }
+  body { margin:0; font-family:'Inter',sans-serif; }
   a { color: inherit; }
-  /* image-slot's dashed empty-state ring is a design-tool affordance, not
-     meant for a published case study — suppress it everywhere on this page. */
-  image-slot::part(ring) { display: none !important; }
-  .split-grid { display:grid; }
-  @media (max-width: 760px) {
-    .split-grid { grid-template-columns: minmax(0,1fr) !important; gap: 24px !important; }
-  }
-  .flow-chain { display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; }
-  .flow-chain span.step { font-size:11px; letter-spacing:0.05em; color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 14px; white-space:nowrap; }
-  .flow-chain span.arrow { color:var(--subtle); font-size:13px; }
-  .before-after { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); }
-  @media (max-width: 680px) {
-    .before-after { grid-template-columns:1fr; }
-  }
-  .before-after figure { margin:0; background:var(--paper); padding:clamp(16px,2.4vw,24px); }
-  .before-after figcaption { font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px; }
-  /* Índice: a native <details> disclosure doubles as the mobile toggle (tap
-     "ÍNDICE" to expand/collapse) with zero extra JS; on desktop it's forced
-     open and pinned via position:sticky, and the chevron/toggle affordance
-     is hidden since there's nothing to collapse. */
-  .index-disclosure summary { list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:10px; letter-spacing:0.06em; color:var(--secondary); }
-  .index-disclosure summary::-webkit-details-marker { display:none; }
-  .index-disclosure .idx-chevron { display:inline-block; font-size:13px; color:var(--subtle); transition:transform 200ms cubic-bezier(.22,.61,.36,1); }
-  .index-disclosure[open] .idx-chevron { transform:rotate(180deg); }
-  .index-list { display:flex; flex-direction:column; margin-top:16px; }
-  .index-list a { display:flex; align-items:baseline; gap:12px; padding:14px 0; border-top:1px solid var(--line); text-decoration:none; color:var(--text); transition:opacity 300ms cubic-bezier(.22,.61,.36,1); }
-  .index-list a:hover { opacity:0.6; }
-  .index-list a .idx-n { font-size:11px; color:var(--secondary); flex-shrink:0; }
-  .index-list a .idx-label { display:block; font-size:15px; margin-bottom:3px; }
-  .index-list a .idx-desc { display:block; font-size:12px; line-height:1.4; color:var(--secondary); }
-  @media (min-width: 761px) {
-    .index-disclosure { position:sticky; top:96px; }
-    .index-disclosure summary { pointer-events:none; }
-    .index-disclosure .idx-chevron { display:none; }
-  }
+  html { scroll-behavior: smooth; }
+  button { font-family:inherit; }
   @media (max-width: 680px) {
     .nav-links { display: none !important; }
     .nav-burger { display: flex !important; align-items:center; justify-content:center; }
   }
-  @media (prefers-reduced-motion: reduce) {
-    a { transition: none !important; }
+
+  /* ---- the case follows the site theme: white in light, black in dark (same base as the Awka and Nutz cases) ---- */
+  .cu-stage { --paper:#fff; --alt:#f4f4f1; --text:#111; --secondary:#6f6f6b; --subtle:#9a9a95; --line:rgba(0,0,0,.12); --num:#b4b4b0; --ac:#645dc4; --ac-rgb:100,93,196; --sh:rgba(0,0,0,.22); --ring:rgba(0,0,0,.08); flex:1; display:block; background:var(--paper); color:var(--text); }
+  html[data-theme="dark"] .cu-stage { --paper:#000; --alt:#0b0b0b; --text:#f2f2f0; --secondary:#a6a6a2; --subtle:#5e5e5c; --line:rgba(255,255,255,.14); --num:#5a5a58; --ac:#a39df0; --ac-rgb:163,157,240; --sh:rgba(0,0,0,.7); --ring:rgba(255,255,255,.1); }
+  .cu-wrap { max-width:1440px; margin:0 auto; padding:0 clamp(24px,5vw,64px); }
+  .cu-eyebrow { display:flex; align-items:center; gap:10px; margin:0; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--secondary); }
+  .cu-eyebrow > i { width:6px; height:6px; border-radius:50%; background:var(--ac); animation:cuPing 2.4s ease-out infinite; flex-shrink:0; }
+  .cu-h2 { font-size:clamp(34px,5vw,76px); line-height:.96; letter-spacing:-.04em; font-weight:400; margin:18px 0 0; max-width:900px; }
+
+  /* ---- hero ---- */
+  .cu-hero { position:relative; overflow:hidden; }
+  .cu-hero-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:center; gap:clamp(24px,4vw,72px); min-height:min(900px,calc(100svh - 96px)); }
+  .cu-hero-copy { padding:clamp(36px,5vw,72px) 0; }
+  .cu-back { display:inline-block; margin-bottom:clamp(28px,4vw,48px); font-size:12px; letter-spacing:.04em; color:var(--secondary); text-decoration:none; transition:color .3s ease; }
+  .cu-back:hover { color:var(--text); }
+  .cu-h1 { font-size:clamp(52px,8.4vw,128px); line-height:.9; letter-spacing:-.06em; font-weight:400; margin:clamp(18px,2.4vw,26px) 0 clamp(22px,3vw,34px); }
+  .cu-h1 b { color:var(--ac); font-weight:400; }
+  .cu-line { display:block; overflow:hidden; padding:0 0 .08em; margin-bottom:-.08em; }
+  .cu-line > span { display:block; animation:cuUp 1000ms cubic-bezier(.22,.61,.36,1) both; }
+  .cu-line:nth-child(2) > span { animation-delay:120ms; }
+  .cu-sub { font-size:clamp(15px,1.4vw,19px); line-height:1.5; color:var(--secondary); max-width:440px; margin:0 0 clamp(28px,4vw,44px); }
+  .cu-fade { animation:cuFade 900ms cubic-bezier(.22,.61,.36,1) both; }
+  .cu-fade.d1 { animation-delay:80ms; } .cu-fade.d2 { animation-delay:420ms; } .cu-fade.d3 { animation-delay:560ms; } .cu-fade.d4 { animation-delay:700ms; }
+  .cu-meta { display:grid; grid-template-columns:repeat(4,minmax(0,auto)); justify-content:start; gap:14px clamp(20px,3vw,44px); margin:0 0 clamp(24px,3vw,36px); padding-top:20px; border-top:1px solid var(--line); max-width:640px; }
+  .cu-meta dt { font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--subtle); margin:0 0 6px; }
+  .cu-meta dd { font-size:14px; margin:0; }
+  .cu-scroll { font-size:12px; letter-spacing:.04em; color:var(--secondary); text-decoration:none; transition:color .3s ease; }
+  .cu-scroll:hover { color:var(--text); }
+  .cu-hero-art { position:relative; padding:clamp(8px,2vw,28px) 0; }
+  .cu-glow { position:absolute; left:50%; top:50%; width:118%; aspect-ratio:1; transform:translate(-50%,-50%); border-radius:50%; background:radial-gradient(closest-side, rgba(var(--ac-rgb),.24), rgba(var(--ac-rgb),.07) 58%, rgba(var(--ac-rgb),0) 74%); animation:cuBreath 9s ease-in-out infinite alternate; pointer-events:none; }
+  .cu-card { position:relative; margin:0; border-radius:0; overflow:hidden; background:#e9e5de; box-shadow:0 40px 90px -34px var(--sh), 0 0 0 1px var(--ring); }
+  .cu-card img, .cu-card video { display:block; width:100%; height:auto; }
+  .cu-hero-art .cu-card { max-width:540px; margin-left:auto; margin-right:auto; }
+  .cu-hero .cu-card { animation:cuRise 1500ms cubic-bezier(.22,.61,.36,1) both; }
+  @media (max-width:900px) {
+    .cu-hero-grid { grid-template-columns:minmax(0,1fr); min-height:0; gap:0; }
+    .cu-hero-copy { padding-bottom:0; }
+    .cu-meta { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .cu-hero-art { margin:clamp(20px,6vw,40px) 0 clamp(36px,8vw,64px); }
   }
+
+  /* ---- reveals ---- */
+  .cu-rv { opacity:0; transform:translateY(22px); transition:opacity 800ms cubic-bezier(.22,.61,.36,1), transform 800ms cubic-bezier(.22,.61,.36,1); }
+  .cu-rv.in { opacity:1; transform:none; }
+  .cu-img { clip-path:inset(0 0 100% 0); transition:clip-path 1300ms cubic-bezier(.22,.61,.36,1) 120ms; }
+  .cu-rv.in .cu-img { clip-path:inset(0 0 0 0); }
+  .cu-img img { transform:scale(1.1); transition:transform 1800ms cubic-bezier(.22,.61,.36,1) 120ms; }
+  .cu-rv.in .cu-img img { transform:none; }
+
+  /* ---- steps ---- */
+  .cu-step { padding:clamp(56px,8vw,120px) 0; border-top:1px solid var(--line); }
+  .cu-step-grid { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(32px,6vw,112px); align-items:start; }
+  .cu-step[data-r="1"] .cu-step-copy { order:2; }
+  .cu-step[data-r="1"] .cu-step-art { order:1; }
+  .cu-step-copy { position:sticky; top:132px; }
+  .cu-num { display:block; font-size:13px; letter-spacing:.1em; color:var(--ac); }
+  .cu-step h3 { font-size:clamp(30px,3.6vw,54px); line-height:1; letter-spacing:-.04em; font-weight:400; margin:14px 0 22px; }
+  .cu-step-copy > p { font-size:clamp(14px,1.15vw,16px); line-height:1.65; color:var(--secondary); max-width:470px; margin:0; }
+  .cu-stack { display:grid; gap:clamp(14px,2vw,24px); }
+  @media (max-width:900px) {
+    .cu-step-grid { grid-template-columns:minmax(0,1fr); gap:28px; }
+    .cu-step[data-r="1"] .cu-step-copy, .cu-step[data-r="1"] .cu-step-art { order:0; }
+    .cu-step-copy { position:static; }
+  }
+
+  /* ---- scene ---- */
+  .cu-scene { background:var(--alt); border-top:1px solid var(--line); padding:clamp(64px,10vw,136px) 0; }
+  .cu-scene-grid { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,8fr); gap:clamp(28px,5vw,88px); align-items:center; }
+  .cu-scene-copy .cu-h2 { font-size:clamp(34px,4.2vw,64px); }
+  .cu-scene-copy p.p { font-size:clamp(14px,1.15vw,16px); line-height:1.65; color:var(--secondary); max-width:420px; margin:20px 0 0; }
+  .cu-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,1.6vw,22px); align-items:center; }
+  @media (max-width:900px) { .cu-scene-grid { grid-template-columns:minmax(0,1fr); } }
+  @media (max-width:560px) { .cu-pair { grid-template-columns:minmax(0,1fr); } }
+
+  /* ---- end ---- */
+  .cu-end { padding:clamp(64px,10vw,136px) 0 clamp(56px,8vw,104px); border-top:1px solid var(--line); overflow:hidden; }
+  .cu-end-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(24px,5vw,80px); align-items:center; }
+  .cu-chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 clamp(32px,4vw,52px); padding:0; list-style:none; }
+  .cu-chips li { border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-size:12px; letter-spacing:.03em; color:var(--secondary); }
+  .cu-label { margin:0; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--subtle); }
+  .cu-cta-h { font-size:clamp(34px,4.8vw,72px); line-height:.98; letter-spacing:-.04em; font-weight:400; margin:0 0 18px; max-width:700px; }
+  .cu-cta-p { font-size:15px; line-height:1.55; color:var(--secondary); max-width:460px; margin:0 0 30px; }
+  .cu-btn { display:inline-block; text-decoration:none; background:var(--text); color:var(--paper); border-radius:999px; padding:15px 30px; font-size:13px; letter-spacing:.03em; transition:opacity .3s ease; }
+  .cu-btn:hover { opacity:.86; }
+  .cu-more { display:inline-block; margin-left:22px; font-size:13px; color:var(--secondary); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:3px; transition:color .3s ease, border-color .3s ease; }
+  .cu-more:hover { color:var(--text); border-color:var(--text); }
+  .cu-tile-wrap { position:relative; display:flex; justify-content:center; }
+  .cu-tile { position:relative; width:100%; max-width:560px; height:auto; align-self:center; border-radius:0; display:block; box-shadow:0 40px 90px -34px var(--sh), 0 0 0 1px var(--ring); }
+  @media (max-width:900px) { .cu-end-grid { grid-template-columns:minmax(0,1fr); } .cu-tile-wrap { order:-1; max-width:420px; margin:0 auto; } .cu-more { margin:18px 0 0; display:table; } }
+
+  @keyframes cuUp { from { transform:translateY(106%); } to { transform:none; } }
+  @keyframes cuFade { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  @keyframes cuRise { from { opacity:0; transform:translateY(34px) scale(1.03); } to { opacity:1; transform:none; } }
+  @keyframes cuBreath { from { transform:translate(-50%,-50%) scale(.94); opacity:.8; } to { transform:translate(-50%,-50%) scale(1.07); opacity:1; } }
+  @keyframes cuPing { 0% { box-shadow:0 0 0 0 rgba(var(--ac-rgb),.6); } 70%,100% { box-shadow:0 0 0 14px rgba(var(--ac-rgb),0); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    html { scroll-behavior:auto; }
+  }
+  /* ---- Smile & Move: grids ---- */
+  .cu-three { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(10px,1.4vw,18px); }
+  .cu-three-wide { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(10px,1.4vw,18px); }
+  .cu-three-wide > :first-child { grid-column:1 / -1; }
+  @media (min-width:901px) { .cu-scene-grid.cu-wide { grid-template-columns:minmax(0,4fr) minmax(0,8fr); align-items:start; } .cu-scene-grid.cu-wide .cu-scene-copy { position:sticky; top:132px; } }
+  @media (max-width:560px) { .cu-three { grid-template-columns:repeat(2,minmax(0,1fr)); } .cu-three > :last-child:nth-child(odd) { grid-column:1 / -1; } .cu-three-wide { grid-template-columns:minmax(0,1fr); } }
 </style>
 </helmet>
 
-<div class="theme-root" style="position:relative; background:var(--paper); color:var(--text); overflow-x:hidden;">
+<div class="theme-root" style="position:relative; background:var(--paper); color:var(--text); overflow-x:hidden; overflow-x:clip; min-height:100vh; display:flex; flex-direction:column;">
 
   <!-- NAV -->
   <nav style="position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:clamp(20px,3vw,32px) clamp(24px,5vw,64px); background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);">
-    <a href="/" style="display:block; line-height:0;"><img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;"></a>
+    <a href="/" style="display:block; line-height:0;">
+      <img src="assets/logos/cava-horizontal.png" alt="CAVA Estudio" class="theme-invert" style="display:block; height:44px; width:auto;">
+    </a>
     <div class="nav-links" style="display:flex; align-items:center; gap:clamp(18px,2.6vw,32px); flex-wrap:wrap; font-size:10px; letter-spacing:0.06em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
-      <a href="#rebranding" onClick="{{ navToRebranding }}" style="text-decoration:none;" style-hover="color:var(--text);">REBRANDING</a>
-      <a href="#sistema" onClick="{{ navToSistema }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSystem }}</a>
-      <a href="#espacio" onClick="{{ navToEspacio }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSpace }}</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none; color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
       <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:10px; letter-spacing:0.06em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
@@ -177,11 +262,11 @@
   </nav>
   <sc-if value="{{ mobileMenuOpen }}" hint-placeholder-val="{{ false }}">
     <div class="mobile-menu" style="position:sticky; top:0; z-index:99; display:flex; flex-direction:column; align-items:flex-end; gap:20px; padding:20px clamp(24px,5vw,64px) 28px; background:var(--nav-bg, rgba(255,255,255,.92)); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); font-size:13px; letter-spacing:0.04em; color:var(--secondary);">
-      <a href="/" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navHome }}</a>
-      <a href="#rebranding" onClick="{{ navToRebranding }}" style="text-decoration:none;" style-hover="color:var(--text);">REBRANDING</a>
-      <a href="#sistema" onClick="{{ navToSistema }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSystem }}</a>
-      <a href="#espacio" onClick="{{ navToEspacio }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navSpace }}</a>
-      <a href="#contacto" onClick="{{ navToContacto }}" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
+      <a href="CAVA Estudio.dc.html#servicios" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navServices }}</a>
+      <a href="CAVA Estudio.dc.html#trabajos" style="text-decoration:none; color:var(--text);">{{ t.navWork }}</a>
+      <a href="CAVA Estudio.dc.html#metodo" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navMethod }}</a>
+      <a href="/inteligencia-aplicada" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navAI }}</a>
+      <a href="/contacto" style="text-decoration:none;" style-hover="color:var(--text);">{{ t.navContact }}</a>
       <button onClick="{{ toggleTheme }}" aria-label="{{ t.ariaTheme }}" style="display:flex; align-items:center; gap:8px; background:none; border:none; padding:0; margin:0; cursor:pointer; font-size:13px; letter-spacing:0.04em; color:var(--secondary); font-family:inherit;" style-hover="color:var(--text);">
         <span style="position:relative; width:26px; height:15px; border-radius:999px; border:1px solid var(--line); display:inline-block; flex-shrink:0;">
           <span style="position:absolute; top:1px; left:{{ themeDotLeft }}; width:11px; height:11px; border-radius:999px; background:var(--text); transition:left 300ms cubic-bezier(.22,.61,.36,1);"></span>
@@ -198,200 +283,170 @@
     </div>
   </sc-if>
 
-  <!-- 01 HERO -->
-  <section id="hero" data-key="hero" ref="{{ refHero }}" style="padding:clamp(48px,9vw,110px) clamp(24px,5vw,64px) clamp(40px,6vw,64px);">
-    <div class="reveal {{ revealClsHero }}" style="{{ revealHero }}">
-      <div style="font-size:10px; letter-spacing:0.08em; color:var(--secondary); margin-bottom:20px;">CAVA CASE STUDY / HEALTH</div>
-      <h1 style="font-size:clamp(52px,8vw,132px); line-height:0.92; letter-spacing:-0.045em; font-weight:400; margin:0 0 clamp(24px,3.5vw,36px);">Smile &amp; Move</h1>
-      <div style="display:flex; gap:clamp(32px,6vw,96px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:15px; line-height:1.5; max-width:460px; color:var(--secondary); margin:0;">{{ t.heroP }}</p>
-        <div style="display:flex; flex-direction:column; gap:6px; font-size:10px; letter-spacing:0.04em; color:var(--secondary); text-align:right; margin-left:auto;">
-          <span>{{ t.heroIndustry }}</span>
-          <span>{{ location }}</span>
-          <span>{{ t.heroTags }}</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <main class="cu-stage">
 
-  <!-- 01B SKIT -->
-  <section data-key="skit" ref="{{ refSkit }}" style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-    <div class="reveal {{ revealClsSkit }}" style="{{ revealSkit }}">
-      <div style="padding:24px clamp(24px,5vw,64px) 0; font-size:10px; letter-spacing:0.08em; color:var(--secondary);">SMILE &amp; MOVE / SKIT</div>
-      <video ref="{{ skitVideoRef }}" muted="muted" loop="loop" playsinline="playsinline" autoplay="autoplay" preload="none" style="display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#000; margin-top:16px;"></video>
-    </div>
-  </section>
-
-  <!-- 01C ÍNDICE -->
-  <section data-key="indice" ref="{{ refIndice }}" style="padding:clamp(40px,6vw,56px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal split-grid {{ revealClsIndice }}" style="{{ revealIndice }}; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(32px,5vw,64px); align-items:start;">
-      <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.projLabel }}</div>
-        <h2 style="font-size:clamp(24px,3vw,38px); line-height:1.15; letter-spacing:-0.02em; font-weight:400; margin:0 0 16px; max-width:520px;">{{ t.projH2 }}</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.projP }}</p>
-      </div>
-      <details class="index-disclosure" open="open">
-        <summary>{{ t.index }} <span class="idx-chevron">⌄</span></summary>
-        <div class="index-list">
-          <sc-for list="{{ tocItems }}" as="toc" hint-placeholder-count="5">
-            <a href="{{ toc.href }}" onClick="{{ navToSection }}" data-key="{{ toc.key }}">
-              <span class="idx-n">{{ toc.n }}</span>
-              <span>
-                <span class="idx-label">{{ toc.label }}</span>
-                <span class="idx-desc">{{ toc.desc }}</span>
-              </span>
-            </a>
+  <!-- HERO -->
+  <section data-key="hero" class="cu-hero">
+    <div class="cu-wrap cu-hero-grid">
+      <div class="cu-hero-copy">
+        <a href="CAVA Estudio.dc.html#trabajos" class="cu-back cu-fade">{{ t.back }}</a>
+        <p class="cu-eyebrow cu-fade d1"><i></i>{{ t.eyebrow }}</p>
+        <h1 class="cu-h1"><span class="cu-line"><span>Smile &amp;</span></span><span class="cu-line"><span>Move<b>.</b></span></span></h1>
+        <p class="cu-sub cu-fade d2">{{ t.heroSub }}</p>
+        <dl class="cu-meta cu-fade d3">
+          <sc-for list="{{ meta }}" as="m" hint-placeholder-count="4">
+            <div><dt>{{ m.k }}</dt><dd>{{ m.v }}</dd></div>
           </sc-for>
-        </div>
-      </details>
+        </dl>
+        <a href="#proceso" class="cu-scroll cu-fade d4">{{ t.scroll }}</a>
+      </div>
+      <div class="cu-hero-art">
+        <div class="cu-glow"></div>
+        <figure class="cu-card">
+          <img src="assets/smile-hero.webp" alt="{{ t.heroAlt }}" width="1080" height="1350" fetchpriority="high">
+        </figure>
+      </div>
     </div>
   </section>
 
-  <!-- 02 EL DESAFÍO -->
-  <section id="desafio" data-key="desafio" ref="{{ refDesafio }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal split-grid {{ revealClsDesafio }}" style="{{ revealDesafio }}; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:clamp(32px,5vw,64px); align-items:start;">
+  <!-- PROCESS -->
+  <section id="proceso" data-key="proc" ref="{{ refProc }}" style="padding:clamp(56px,8vw,112px) 0 clamp(8px,2vw,24px); border-top:1px solid var(--line);">
+    <div class="cu-wrap cu-rv {{ clsProc }}">
+      <p class="cu-eyebrow"><i></i>{{ t.procEyebrow }}</p>
+      <h2 class="cu-h2">{{ t.procH2 }}</h2>
+    </div>
+  </section>
+
+  <!-- 01 BRAND -->
+  <section class="cu-step" data-r="0" data-key="s1" ref="{{ refS1 }}" style="border-top:0;">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS1 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">01</span>
+        <h3>{{ st1.title }}</h3>
+        <p>{{ st1.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/smile-logo.webp" alt="{{ t.logoAlt }}" width="1000" height="1000" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-logo-violeta.webp" alt="{{ t.logoVioletaAlt }}" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 SYSTEM -->
+  <section class="cu-step" data-r="1" data-key="s2" ref="{{ refS2 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS2 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">02</span>
+        <h3>{{ st2.title }}</h3>
+        <p>{{ st2.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/smile-paleta.webp" alt="{{ t.paletaAlt }}" width="790" height="790" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-iconos.webp" alt="{{ t.iconosAlt }}" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS -->
+  <section class="cu-scene" data-key="apps" ref="{{ refApps }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsApps }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.appsEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.appsH2 }}</h2>
+        <p class="p">{{ t.appsP }}</p>
+      </div>
+      <div class="cu-three">
+        <figure class="cu-card cu-img"><img src="assets/smile-papeleria.webp" alt="{{ aa.a0 }}" width="792" height="790" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-uniformes.webp" alt="{{ aa.a1 }}" width="788" height="788" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-rotulo.webp" alt="{{ aa.a2 }}" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SPACE -->
+  <section class="cu-step" data-r="0" data-key="s3" ref="{{ refS3 }}" style="border-top:0;">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS3 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">03</span>
+        <h3>{{ st3.title }}</h3>
+        <p>{{ st3.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/smile-modelo.webp" alt="{{ t.modeloAlt }}" width="1600" height="900" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-render-final.webp" alt="{{ t.renderAlt }}" width="1600" height="900" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECEPTION -->
+  <section class="cu-scene" data-key="rec" ref="{{ refRec }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsRec }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.recEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.recH2 }}</h2>
+        <p class="p">{{ t.recP }}</p>
+      </div>
+      <div class="cu-three-wide">
+        <figure class="cu-card cu-img"><img src="assets/smile-recepcion-1.webp" alt="{{ ra.r0 }}" width="1600" height="900" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-recepcion-2.webp" alt="{{ ra.r1 }}" width="1280" height="720" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-recepcion-3.webp" alt="{{ ra.r2 }}" width="1280" height="720" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 SOCIAL -->
+  <section class="cu-step" data-r="1" data-key="s4" ref="{{ refS4 }}">
+    <div class="cu-wrap cu-step-grid cu-rv {{ clsS4 }}">
+      <div class="cu-step-copy">
+        <span class="cu-num">04</span>
+        <h3>{{ st4.title }}</h3>
+        <p>{{ st4.text }}</p>
+      </div>
+      <div class="cu-step-art cu-stack">
+        <figure class="cu-card cu-img"><img src="assets/smile-post-kine.webp" alt="{{ pa.p0 }}" width="1080" height="1080" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-post-odonto.webp" alt="{{ pa.p1 }}" width="900" height="1600" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEED -->
+  <section class="cu-scene" data-key="feed" ref="{{ refFeed }}">
+    <div class="cu-wrap cu-scene-grid cu-wide cu-rv {{ clsFeed }}">
+      <div class="cu-scene-copy">
+        <p class="cu-eyebrow"><i></i>{{ t.feedEyebrow }}</p>
+        <h2 class="cu-h2">{{ t.feedH2 }}</h2>
+        <p class="p">{{ t.feedP }}</p>
+      </div>
+      <div class="cu-three">
+        <figure class="cu-card cu-img"><img src="assets/smile-feed-1.webp" alt="{{ fa.f0 }}" width="900" height="1125" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-feed-2.webp" alt="{{ fa.f1 }}" width="900" height="1125" loading="lazy"></figure>
+        <figure class="cu-card cu-img"><img src="assets/smile-feed-3.webp" alt="{{ fa.f2 }}" width="900" height="1125" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- END -->
+  <section class="cu-end" data-key="end" ref="{{ refEnd }}">
+    <div class="cu-wrap cu-end-grid cu-rv {{ clsEnd }}">
       <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.chLabel }}</div>
-        <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:520px;">{{ t.chH2 }}</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:480px; margin:0;">{{ t.chP }}</p>
-      </div>
-      <p style="font-size:clamp(19px,2.2vw,27px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0; border-top:1px solid var(--line); padding-top:clamp(24px,3.5vw,32px);">{{ t.chQ }}</p>
-    </div>
-  </section>
-
-  <!-- 03 REBRANDING -->
-  <section id="rebranding" data-key="rebranding" ref="{{ refRebranding }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal {{ revealClsRebranding }}" style="{{ revealRebranding }}">
-      <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px); align-items:center; margin-bottom:clamp(48px,7vw,72px);">
-        <div>
-          <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">REBRANDING</div>
-          <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:480px;">{{ t.rbH2 }}</h2>
-          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:460px; margin:0;">{{ t.rbP }}</p>
-        </div>
-        <image-slot id="sm-new-logo" src="{{ assets.newLogo }}" shape="rect" fit="cover" placeholder="{{ t.altLogo }}" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle);"></image-slot>
-      </div>
-    </div>
-  </section>
-
-  <!-- 04 SISTEMA DE MARCA -->
-  <section id="sistema" data-key="sistemaVisual" ref="{{ refSistemaVisual }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal {{ revealClsSistemaVisual }}" style="{{ revealSistemaVisual }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.sysLabel }}</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 20px; max-width:640px;">{{ t.sysH2 }}</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:600px; margin:0 0 clamp(48px,7vw,72px);">{{ t.sysP }}</p>
-      <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:20px; margin-bottom:clamp(48px,7vw,72px);">
-        <sc-for list="{{ systemAssets }}" as="sa" hint-placeholder-count="5">
-          <div>
-            <image-slot id="{{ sa.id }}" src="{{ sa.img }}" shape="rect" fit="cover" placeholder="{{ sa.label }}" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle); margin-bottom:8px;"></image-slot>
-            <div style="font-size:11px; color:var(--secondary);">{{ sa.label }}</div>
-          </div>
-        </sc-for>
-      </div>
-      <div style="margin-bottom:clamp(48px,7vw,72px);">
-        <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:16px;">{{ t.iconLabel }}</div>
-        <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(90px,1fr)); gap:16px; max-width:440px;">
-          <sc-for list="{{ icons }}" as="ic" hint-placeholder-count="4">
-            <div>
-              <image-slot id="{{ ic.id }}" src="{{ ic.img }}" shape="rect" fit="cover" placeholder="{{ ic.label }}" style="display:block; width:100%; aspect-ratio:1/1; background:var(--subtle); margin-bottom:6px;"></image-slot>
-              <div style="font-size:10px; color:var(--secondary);">{{ ic.label }}</div>
-            </div>
+        <p class="cu-label">{{ t.delivered }}</p>
+        <ul class="cu-chips">
+          <sc-for list="{{ deliv }}" as="c" hint-placeholder-count="6">
+            <li>{{ c.text }}</li>
           </sc-for>
-        </div>
+        </ul>
+        <h2 class="cu-cta-h">{{ t.ctaH2 }}</h2>
+        <p class="cu-cta-p">{{ t.ctaP }}</p>
+        <a href="{{ waLink }}" target="_blank" class="cu-btn">{{ t.ctaBtn }}</a><a href="CAVA Estudio.dc.html#trabajos" class="cu-more">{{ t.ctaMore }}</a>
+      </div>
+      <div class="cu-tile-wrap">
+        <div class="cu-glow" style="width:120%;"></div>
+        <img class="cu-tile" src="assets/smile-end.webp" alt="{{ t.endAlt }}" width="650" height="650" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- 05 MARCA EN EL ESPACIO -->
-  <section id="espacio" data-key="brandingEspacial" ref="{{ refBrandingEspacial }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal split-grid {{ revealClsBrandingEspacial }}" style="{{ revealBrandingEspacial }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px); align-items:start;">
-      <div>
-        <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.spLabel }}</div>
-        <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:480px;">{{ t.spH2 }}</h2>
-        <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:460px; margin:0 0 clamp(32px,4.5vw,44px);">{{ t.spP }}</p>
-        <div class="flow-chain" style="margin-bottom:clamp(40px,6vw,56px);">
-          <span class="step">{{ t.flowRecognize }}</span><span class="arrow">→</span>
-          <span class="step">{{ t.flowGuide }}</span><span class="arrow">→</span>
-          <span class="step">{{ t.flowIntegrate }}</span><span class="arrow">→</span>
-          <span class="step">{{ t.flowKeep }}</span>
-        </div>
-        <div style="border-top:1px solid var(--line); padding-top:clamp(32px,5vw,44px);">
-          <div style="font-size:clamp(36px,6vw,90px); line-height:0.95; letter-spacing:-0.03em; font-weight:400; margin:0 0 4px;">SMILE</div>
-          <div style="font-size:clamp(36px,6vw,90px); line-height:0.95; letter-spacing:-0.03em; font-weight:400; color:var(--secondary); margin:0 0 20px;">&amp;MOVE</div>
-          <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:460px; margin:0;">{{ t.spGoal }}</p>
-        </div>
-      </div>
-      <image-slot id="sm-transicion-bg" src="{{ assets.transicionBg }}" shape="rect" fit="contain" placeholder="{{ t.altComp }}" style="display:block; width:100%; aspect-ratio:1400/2488; background:var(--subtle);"></image-slot>
-    </div>
-  </section>
-
-  <!-- ESPACIO: TEXTOS -->
-  <section data-key="espacioTexto" ref="{{ refEspacioTexto }}" style="padding:clamp(64px,10vw,120px) clamp(24px,5vw,64px) clamp(40px,6vw,56px); border-top:1px solid var(--line);">
-    <div class="reveal split-grid {{ revealClsEspacioTexto }}" style="{{ revealEspacioTexto }}; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,64px);">
-      <div>
-        <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">{{ t.recLabel }}</div>
-        <p style="font-size:clamp(19px,2vw,25px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">{{ t.recP }}</p>
-      </div>
-      <div>
-        <div style="font-size:11px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:14px;">{{ t.modelLabel }}</div>
-        <p style="font-size:clamp(19px,2vw,25px); line-height:1.3; letter-spacing:-0.01em; font-weight:400; margin:0;">{{ t.modelP }}</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ESPACIO: IMÁGENES -->
-  <section data-key="espacioImagenes" ref="{{ refEspacioImagenes }}" style="padding:0 clamp(24px,5vw,64px) clamp(64px,10vw,120px);">
-    <div class="reveal {{ revealClsEspacioImagenes }}" style="{{ revealEspacioImagenes }}">
-      <div class="stagger-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px;">
-        <sc-for list="{{ espacioImages }}" as="ei" hint-placeholder-count="4">
-          <div>
-            <image-slot id="{{ ei.id }}" src="{{ ei.img }}" shape="rect" fit="cover" placeholder="{{ ei.label }}" style="display:block; width:100%; aspect-ratio:4/3; background:var(--subtle); margin-bottom:8px;"></image-slot>
-            <div style="font-size:11px; color:var(--secondary);">{{ ei.label }}</div>
-          </div>
-        </sc-for>
-      </div>
-    </div>
-  </section>
-
-  <!-- 21 RESULTADO -->
-  <section id="resultado" data-key="resultado" ref="{{ refResultado }}" style="padding:clamp(56px,9vw,96px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal {{ revealClsResultado }}" style="{{ revealResultado }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:20px;">{{ t.resLabel }}</div>
-      <h2 style="font-size:clamp(28px,3.6vw,48px); line-height:1.1; letter-spacing:-0.03em; font-weight:400; margin:0 0 24px; max-width:680px;">{{ t.resH2 }}</h2>
-      <p style="font-size:14px; line-height:1.6; color:var(--secondary); max-width:600px; margin:0 0 clamp(40px,6vw,56px);">{{ t.resP }}</p>
-      <div class="flow-chain">
-        <span class="step">{{ t.resTwo }}</span><span class="arrow">→</span>
-        <span class="step">{{ t.resIdentity }}</span><span class="arrow">→</span>
-        <span class="step">{{ t.resSystem }}</span><span class="arrow">→</span>
-        <span class="step">{{ t.resSpace }}</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 22 CIERRE -->
-  <section id="contacto" data-key="contacto" ref="{{ refContacto }}" style="position:relative; overflow:hidden; padding:clamp(56px,8vw,96px) clamp(24px,5vw,64px) clamp(40px,6vw,64px); border-top:1px solid var(--line);">
-    <img src="assets/logos/cava-sintesis.png" alt="" class="theme-invert" style="position:absolute; top:50%; right:clamp(-40px,2vw,40px); transform:translateY(-50%); width:clamp(280px,32vw,440px); height:auto; opacity:0.04; pointer-events:none;">
-    <div class="reveal {{ revealClsContacto }}" style="{{ revealContacto }}; position:relative;">
-      <h2 style="font-size:clamp(30px,4.4vw,60px); line-height:1.05; letter-spacing:-0.035em; font-weight:400; margin:0 0 20px; max-width:860px;">{{ t.ctaH2 }}</h2>
-      <div style="display:flex; gap:clamp(24px,5vw,64px); flex-wrap:wrap; align-items:flex-end; justify-content:space-between;">
-        <p style="font-size:14px; line-height:1.55; max-width:460px; color:var(--secondary); margin:0;">{{ t.ctaP }}</p>
-        <a href="https://wa.me/56954621640?text={{ waMessageSmileMove }}" target="_blank" style="background:var(--text); color:var(--paper); border-radius:999px; padding:9px 16px; font-size:10px; letter-spacing:0.03em; text-decoration:none; display:inline-block; white-space:nowrap; transition:opacity 400ms cubic-bezier(.22,.61,.36,1);" style-hover="opacity:0.7;">{{ t.ctaBtn }}</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 27 CRÉDITOS -->
-  <section data-key="creditos" ref="{{ refCreditos }}" style="padding:clamp(48px,7vw,72px) clamp(24px,5vw,64px); border-top:1px solid var(--line);">
-    <div class="reveal {{ revealClsCreditos }}" style="{{ revealCreditos }}">
-      <div style="font-size:10px; letter-spacing:0.06em; color:var(--secondary); margin-bottom:clamp(28px,4vw,40px);">{{ t.creditsLabel }}</div>
-      <sc-for list="{{ credits }}" as="cr" hint-placeholder-count="5">
-        <div class="split-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,2.4fr); gap:24px; padding:16px 0; border-top:1px solid var(--line);">
-          <div style="font-size:11px; letter-spacing:0.04em; color:var(--secondary);">{{ cr.label }}</div>
-          <div style="font-size:14px; line-height:1.5;">{{ cr.value }}</div>
-        </div>
-      </sc-for>
-    </div>
-  </section>
-
+  </main>
   <footer style="padding:clamp(24px,4vw,32px) clamp(24px,5vw,64px); border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; font-size:10px; letter-spacing:0.04em; color:var(--secondary);">
     <span>© CAVA Estudio {{ currentYear }}</span>
     <div style="display:flex; gap:20px; flex-wrap:wrap;">
@@ -404,314 +459,344 @@
 
 </div>
 
-</x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { lang: CAVA_I18N.initialLang(), visible: { hero: true }, mobileMenuOpen: false, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  state = { lang: CAVA_I18N.initialLang(), mobileMenuOpen: false, visible: {}, theme: (typeof localStorage !== 'undefined' && localStorage.getItem('cava-theme')) || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') };
+  _reduceMotion = typeof window !== 'undefined' && !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  _els = {};
   // Copy in the three languages the site is offered in. `es` is the original text.
   _i18n = {
     es: {
-      "navHome": "INICIO",
-      "navSupport": "SOPORTE",
-      "navContact": "CONTACTO",
       "footerTag": "Pensar / Decir / Hacer.",
-      "navSystem": "SISTEMA",
-      "navSpace": "ESPACIO",
-      "heroP": "Una identidad renovada para construir una experiencia más clara, coherente y reconocible dentro y fuera de la clínica.",
-      "heroIndustry": "Smile & Move — Health / Clínica dental",
-      "heroTags": "Brand Strategy · Rebranding · Visual Identity · Environmental Branding",
-      "projLabel": "EL PROYECTO",
-      "projH2": "De dos disciplinas a una sola experiencia de marca.",
-      "projP": "Smile & Move reúne odontología y kinesiología bajo un mismo techo. CAVA desarrolló un rebranding capaz de unificar ambas disciplinas en un sistema coherente, y lineamientos para llevar esa identidad al espacio físico de la clínica.",
-      "index": "ÍNDICE",
-      "chLabel": "DESAFÍO",
-      "chH2": "Dos disciplinas. Una sola marca.",
-      "chP": "Smile & Move reúne odontología y kinesiología: dos especialidades con necesidades, lenguajes y asociaciones distintas. El desafío era construir una identidad capaz de integrar ambos mundos sin que uno pareciera secundario frente al otro, y suficientemente sólida para trasladarse después al espacio físico de la clínica.",
-      "chQ": "¿Cómo construir una identidad capaz de representar salud, movimiento y sonrisa dentro de un mismo universo?",
-      "rbH2": "Encontrar un lenguaje común.",
-      "rbP": "El rebranding buscó construir un territorio donde odontología y kinesiología pudieran convivir dentro de una misma expresión, sin fragmentarse en dos marcas.",
-      "sysLabel": "SISTEMA DE MARCA",
-      "sysH2": "Una identidad capaz de adaptarse sin fragmentarse.",
-      "sysP": "Paleta, tipografía, iconografía y recursos gráficos ordenados en un mismo sistema, capaz de comunicar cada especialidad manteniendo reconocimiento.",
-      "iconLabel": "ICONOGRAFÍA",
-      "spLabel": "MARCA EN EL ESPACIO",
-      "spH2": "El branding no terminaba en una pantalla.",
-      "spP": "CAVA desarrolló lineamientos para trasladar el nuevo sistema al espacio físico de la clínica. La intención no era llenar el lugar de logotipos: era conseguir que marca, especialidades, arquitectura, señalización y color funcionaran bajo una misma lógica.",
-      "flowRecognize": "RECONOCER",
-      "flowGuide": "ORIENTAR",
-      "flowIntegrate": "INTEGRAR",
-      "flowKeep": "MANTENER CONSISTENCIA",
-      "spGoal": "El objetivo era que cada especialidad pudiera tener expresión propia sin perder la sensación de pertenecer a Smile & Move.",
-      "recLabel": "RECEPCIÓN",
-      "recP": "El primer contacto físico con la marca.",
-      "modelLabel": "MODELO 3D → RENDER FINAL",
-      "modelP": "Del modelo 3D al render final: así se validó la propuesta antes de construirla.",
-      "resLabel": "RESULTADO",
-      "resH2": "Una marca para dos especialidades y una misma experiencia.",
-      "resP": "Smile & Move demuestra cómo el branding puede ayudar a ordenar una propuesta más compleja. La nueva identidad permitió construir un lenguaje común para odontología y kinesiología, y establecer criterios para trasladarlo a los distintos puntos de contacto de la clínica.",
-      "resTwo": "DOS DISCIPLINAS",
-      "resIdentity": "UNA IDENTIDAD",
-      "resSystem": "UN SISTEMA",
-      "resSpace": "UN ESPACIO",
-      "ctaH2": "Una marca no tiene que simplificar lo que una empresa hace. Tiene que ayudar a entenderlo.",
-      "ctaP": "Ayudamos a empresas a transformar propuestas complejas en sistemas de marca claros, coherentes y capaces de vivir en distintos puntos de contacto.",
-      "ctaBtn": "Hablemos de tu marca →",
-      "creditsLabel": "CRÉDITOS",
+      "navServices": "SERVICIOS",
+      "navWork": "PORTAFOLIO",
+      "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "navContact": "CONTACTO",
       "ariaTheme": "Cambiar tema",
       "ariaMenu": "Abrir menú",
-      "altLogo": "Nuevo logotipo Smile & Move",
-      "altComp": "Composición — Smile & Move",
       "themeLight": "Claro",
       "themeDark": "Oscuro",
       "ariaLang": "Idioma",
-      "docTitle": "Smile & Move — Rebranding y Branding Espacial | CAVA Estudio",
-      "docDesc": "Caso de estudio Smile & Move. Rebranding, identidad visual y lineamientos de aplicación espacial desarrollados por CAVA Estudio para una clínica dental.",
-      "waMessage": "Hola CAVA, vi el caso de Smile & Move y me gustaría conversar sobre mi marca.",
-      "toc": [
-        {"label": "Desafío", "desc": "Dos disciplinas. Una sola marca."},
-        {"label": "Rebranding", "desc": "Un logotipo capaz de representar ambos mundos."},
-        {"label": "Sistema de marca", "desc": "Reglas y recursos para adaptarse sin fragmentarse."},
-        {"label": "Marca en el espacio", "desc": "De la pantalla a la fachada, la recepción y la señalética."},
-        {"label": "Resultado", "desc": "Dos disciplinas, una identidad, un sistema, un espacio."}
+      "back": "← Portafolio",
+      "eyebrow": "Caso de estudio · Rebranding + Branding espacial",
+      "scroll": "Ver el proceso ↓",
+      "procEyebrow": "Proceso",
+      "delivered": "Qué entregamos",
+      "ctaBtn": "Conversemos →",
+      "ctaMore": "Ver más proyectos",
+      "docTitle": "Smile & Move | Rebranding y branding espacial para una clínica | CAVA Estudio",
+      "docDesc": "Cómo unimos odontología y kinesiología en una sola marca: rebranding de Smile & Move, sistema de color e íconos, papelería, uniformes, propuesta de recepción y redes sociales.",
+      "heroSub": "Odontología y kinesiología bajo una sola marca. Tu bienestar primero.",
+      "heroAlt": "Logotipo Smile & Move en blanco sobre un fondo violeta con la recepción de la clínica detrás",
+      "meta": [
+            {
+                  "k": "Cliente",
+                  "v": "Smile & Move"
+            },
+            {
+                  "k": "Servicio",
+                  "v": "Rebranding + Branding espacial"
+            },
+            {
+                  "k": "Alcance",
+                  "v": "Identidad, sistema, espacio y redes"
+            },
+            {
+                  "k": "Año",
+                  "v": "2026"
+            }
       ],
-      "sysLabels": ["Versiones del logotipo", "Paleta cromática", "Sistema Visual", "Aplicaciones"],
-      "iconLabels": ["Odontología", "Kinesiología", "Clientes", "Ubicación"],
-      "spaceLabels": ["Recepción", "Muros", "Modelo 3D", "Render final"],
-      "credits": ["PROYECTO", "INDUSTRIA", "UBICACIÓN", "AÑO", "CAVA"],
-      "industry": "Health / Clínica dental",
-      "cavaCredit": "Estrategia de marca · Rebranding · Identidad visual · Sistema de marca · Aplicaciones · Branding espacial · Lineamientos de implementación"
+      "procH2": "Dos disciplinas, una sola experiencia.",
+      "steps": [
+            {
+                  "title": "Dos disciplinas, una sola marca",
+                  "text": "Smile & Move reúne odontología y kinesiología bajo un mismo techo, en Rancagua. El rebranding buscó un lenguaje común para ambas, sin que una pareciera secundaria: un logotipo en dos pesos, con la «&» como puente y un trazo final que dibuja una sonrisa en movimiento. Debajo, la promesa de la marca: «Tu bienestar primero»."
+            },
+            {
+                  "title": "Un sistema que se adapta sin fragmentarse",
+                  "text": "Tres colores Pantone —violeta 2725 C, gris 5507 C y verde Bright Green C— y un set de íconos de línea para Odontología, Kinesiología, Clientes y Ubicación. Cada especialidad puede tener su propia voz sin dejar de pertenecer a la misma marca."
+            },
+            {
+                  "title": "La marca entra a la clínica",
+                  "text": "Llevamos el sistema al espacio físico, con color, materialidad y gráfica integrados en la recepción. Primero armamos un modelo 3D en blanco para resolver la composición y después lo vestimos con la identidad en el render final: así se validó la propuesta antes de construirla."
+            },
+            {
+                  "title": "Redes con la misma voz",
+                  "text": "El perfil de Instagram se armó con la misma lógica: destacados con los íconos del sistema, un carrusel que explica el lenguaje visual y piezas de servicio para odontología y kinesiología con el mismo estilo, para que cada publicación se reconozca como Smile & Move."
+            }
+      ],
+      "closeAlt": "Ilustración del loro mascota sobre un estadio dibujado, en verde",
+      "endAlt": "Logotipo Smile & Move en blanco y verde sobre fondo violeta",
+      "deliv": [
+            "Rebranding y logotipo",
+            "Sistema de color e íconos",
+            "Papelería y uniformes",
+            "Branding espacial",
+            "Propuesta de recepción",
+            "Redes sociales"
+      ],
+      "ctaH2": "¿Tu marca tiene que explicar más de una cosa?",
+      "ctaP": "Cuéntanos qué hace tu empresa y lo ordenamos en una sola identidad.",
+      "waCase": "Hola CAVA Estudio! Vi el caso de Smile & Move y quiero conversar sobre mi proyecto 👋",
+      "logoAlt": "Logotipo Smile & Move en violeta, gris y verde sobre fondo claro, con la frase «Tu bienestar primero»",
+      "logoVioletaAlt": "Versión del logotipo Smile & Move en blanco y verde sobre fondo violeta",
+      "paletaAlt": "Paleta de la marca: Pantone 2725 C, Pantone 5507 C y Pantone Bright Green C junto al logotipo",
+      "iconosAlt": "Íconos de línea de la marca sobre violeta y verde: un diente, una mano con un corazón, un corazón y un marcador de ubicación",
+      "appsEyebrow": "Aplicaciones",
+      "appsH2": "La marca en cada punto de contacto.",
+      "appsP": "Papelería en violeta, gris y verde, uniformes para el equipo clínico y el logotipo en volumen sobre el mesón de recepción.",
+      "appsAlts": [
+            "Papelería de Smile & Move: hoja con membrete, sobres, carpeta, cuaderno y tarjetas en violeta y blanco, con el logotipo",
+            "Dos profesionales de la salud con uniformes violeta y gris verdoso con el logotipo bordado, sobre un fondo con el símbolo de la marca",
+            "Logotipo Smile & Move en volumen sobre un muro: «Smile &» en gris, «mo» en violeta y «ve» en verde"
+      ],
+      "modeloAlt": "Modelo 3D en blanco de la sala de recepción, con el logotipo en volumen en el mesón",
+      "renderAlt": "Render final de la recepción: mesón blanco con el logotipo en volumen, sofá gris, sillas crudas y piso de madera",
+      "recEyebrow": "Recepción",
+      "recH2": "Un espacio que ya se reconoce.",
+      "recP": "La propuesta para la recepción reúne un mesón con el logotipo en volumen, un muro de espejos, sillas en tono crudo y una pieza gráfica de trazos para la sala de espera. Color, materialidad y gráfica trabajan juntos para que la clínica se sienta como la marca.",
+      "recAlts": [
+            "Vista frontal de la recepción con sofá gris, mesón con el logotipo y sillas crudas",
+            "Vista en altura de la recepción con el mesón, la pantalla y el cuadro de trazos en el muro",
+            "Vista baja de la recepción con el mesón, la señal del box de atención y dos sillas"
+      ],
+      "postsAlt": [
+            "Publicación de Kinesiología funcional y recuperativa con el llamado «¡Agenda tu hora!»",
+            "Pieza vertical de Odontología: «Cuidamos tu sonrisa con precisión y confianza»"
+      ],
+      "feedEyebrow": "Redes",
+      "feedH2": "Un carrusel que explica la marca.",
+      "feedP": "Tres piezas encadenadas presentan el lenguaje visual, la identidad sobre fondo violeta y el perfil de la clínica con sus destacados.",
+      "feedAlts": [
+            "Pieza «Lenguaje visual» con el logotipo y un texto sobre el espíritu de la marca",
+            "Logotipo Smile & Move en blanco sobre violeta, con un ícono 3D de corazón",
+            "Perfil de Instagram de Smile & Move en un teléfono, con los destacados Odontología, Kinesiología, Clientes y Ubicación"
+      ]
     },
     en: {
-      "navHome": "HOME",
-      "navSupport": "SUPPORT",
-      "navContact": "CONTACT",
       "footerTag": "Think / Say / Do.",
-      "navSystem": "SYSTEM",
-      "navSpace": "SPACE",
-      "heroP": "A renewed identity to build a clearer, more coherent and more recognizable experience inside and outside the clinic.",
-      "heroIndustry": "Smile & Move — Health / Dental clinic",
-      "heroTags": "Brand Strategy · Rebranding · Visual Identity · Environmental Branding",
-      "projLabel": "THE PROJECT",
-      "projH2": "From two disciplines to a single brand experience.",
-      "projP": "Smile & Move brings dentistry and physiotherapy together under one roof. CAVA developed a rebranding able to unify both disciplines in a coherent system, plus guidelines to bring that identity to the clinic’s physical space.",
-      "index": "INDEX",
-      "chLabel": "CHALLENGE",
-      "chH2": "Two disciplines. One brand.",
-      "chP": "Smile & Move brings together dentistry and physiotherapy: two specialties with different needs, languages and associations. The challenge was to build an identity able to integrate both worlds without one seeming secondary to the other, and solid enough to carry over to the clinic’s physical space.",
-      "chQ": "How do you build an identity able to represent health, movement and smile within a single universe?",
-      "rbH2": "Finding a common language.",
-      "rbP": "The rebranding sought to build a territory where dentistry and physiotherapy could live within a single expression, without splitting into two brands.",
-      "sysLabel": "BRAND SYSTEM",
-      "sysH2": "An identity able to adapt without fragmenting.",
-      "sysP": "Palette, typography, iconography and graphic resources organized in a single system, able to communicate each specialty while keeping recognition.",
-      "iconLabel": "ICONOGRAPHY",
-      "spLabel": "BRAND IN SPACE",
-      "spH2": "The branding didn’t end on a screen.",
-      "spP": "CAVA developed guidelines to bring the new system into the clinic’s physical space. The intention was not to fill the place with logos: it was to make brand, specialties, architecture, signage and color work under a single logic.",
-      "flowRecognize": "RECOGNIZE",
-      "flowGuide": "GUIDE",
-      "flowIntegrate": "INTEGRATE",
-      "flowKeep": "KEEP CONSISTENCY",
-      "spGoal": "The goal was for each specialty to have its own expression without losing the sense of belonging to Smile & Move.",
-      "recLabel": "RECEPTION",
-      "recP": "The first physical contact with the brand.",
-      "modelLabel": "3D MODEL → FINAL RENDER",
-      "modelP": "From 3D model to final render: this is how the proposal was validated before building it.",
-      "resLabel": "RESULT",
-      "resH2": "One brand for two specialties and a single experience.",
-      "resP": "Smile & Move shows how branding can help organize a more complex offering. The new identity made it possible to build a common language for dentistry and physiotherapy, and to set criteria for carrying it across the clinic’s different touchpoints.",
-      "resTwo": "TWO DISCIPLINES",
-      "resIdentity": "ONE IDENTITY",
-      "resSystem": "ONE SYSTEM",
-      "resSpace": "ONE SPACE",
-      "ctaH2": "A brand doesn’t have to simplify what a company does. It has to help people understand it.",
-      "ctaP": "We help companies turn complex offerings into brand systems that are clear, coherent and able to live across different touchpoints.",
-      "ctaBtn": "Let’s talk about your brand →",
-      "creditsLabel": "CREDITS",
+      "navServices": "SERVICES",
+      "navWork": "PORTFOLIO",
+      "navMethod": "METHOD",
+      "navAI": "APPLIED AI",
+      "navContact": "CONTACT",
       "ariaTheme": "Toggle theme",
       "ariaMenu": "Open menu",
-      "altLogo": "New Smile & Move logo",
-      "altComp": "Composition — Smile & Move",
       "themeLight": "Light",
       "themeDark": "Dark",
       "ariaLang": "Language",
-      "docTitle": "Smile & Move — Rebranding and Spatial Branding | CAVA Estudio",
-      "docDesc": "Smile & Move case study. Rebranding, visual identity and spatial application guidelines developed by CAVA Estudio for a dental clinic.",
-      "waMessage": "Hi CAVA, I saw the Smile & Move case study and I’d like to talk about my brand.",
-      "toc": [
-        {"label": "Challenge", "desc": "Two disciplines. One brand."},
-        {"label": "Rebranding", "desc": "A logo able to represent both worlds."},
-        {"label": "Brand system", "desc": "Rules and resources to adapt without fragmenting."},
-        {"label": "Brand in space", "desc": "From the screen to the façade, reception and signage."},
-        {"label": "Result", "desc": "Two disciplines, one identity, one system, one space."}
+      "back": "← Portfolio",
+      "eyebrow": "Case study · Rebranding + Spatial branding",
+      "scroll": "See the process ↓",
+      "procEyebrow": "Process",
+      "delivered": "What we delivered",
+      "ctaBtn": "Let’s talk →",
+      "ctaMore": "See more projects",
+      "docTitle": "Smile & Move | Rebranding and spatial branding for a clinic | CAVA Estudio",
+      "docDesc": "How we brought dentistry and physiotherapy under a single brand: the Smile & Move rebrand, colour and icon system, stationery, uniforms, a reception proposal and social media.",
+      "heroSub": "Dentistry and physiotherapy under a single brand. Your wellbeing first.",
+      "heroAlt": "Smile & Move logo in white on a violet background with the clinic reception behind it",
+      "meta": [
+            {
+                  "k": "Client",
+                  "v": "Smile & Move"
+            },
+            {
+                  "k": "Service",
+                  "v": "Rebranding + Spatial branding"
+            },
+            {
+                  "k": "Scope",
+                  "v": "Identity, system, space and social media"
+            },
+            {
+                  "k": "Year",
+                  "v": "2026"
+            }
       ],
-      "sysLabels": ["Logo versions", "Color palette", "Visual system", "Applications"],
-      "iconLabels": ["Dentistry", "Physiotherapy", "Clients", "Location"],
-      "spaceLabels": ["Reception", "Walls", "3D model", "Final render"],
-      "credits": ["PROJECT", "INDUSTRY", "LOCATION", "YEAR", "CAVA"],
-      "industry": "Health / Dental clinic",
-      "cavaCredit": "Brand strategy · Rebranding · Visual identity · Brand system · Applications · Spatial branding · Implementation guidelines"
+      "procH2": "Two disciplines, one experience.",
+      "steps": [
+            {
+                  "title": "Two disciplines, one brand",
+                  "text": "Smile & Move brings dentistry and physiotherapy under one roof, in Rancagua. The rebrand looked for a shared language for both, without either one feeling secondary: a wordmark in two weights, with the “&” as a bridge and a final stroke that draws a smile in motion. Underneath, the brand promise: “Tu bienestar primero” (your wellbeing first)."
+            },
+            {
+                  "title": "A system that adapts without breaking apart",
+                  "text": "Three Pantone colours —violet 2725 C, grey 5507 C and Bright Green C— and a set of line icons for Dentistry, Physiotherapy, Clients and Location. Each specialty can have its own voice without ceasing to belong to the same brand."
+            },
+            {
+                  "title": "The brand steps into the clinic",
+                  "text": "We took the system into the physical space, with colour, materials and graphics built into the reception. First we made a white 3D model to solve the composition, then dressed it with the identity in the final render: that is how the proposal was validated before anything was built."
+            },
+            {
+                  "title": "Social media with the same voice",
+                  "text": "The Instagram profile follows the same logic: highlights with the system’s icons, a carousel that explains the visual language, and service pieces for dentistry and physiotherapy in the same style, so every post reads as Smile & Move."
+            }
+      ],
+      "closeAlt": "Illustration of the parrot mascot over a drawn stadium, in green",
+      "endAlt": "Smile & Move logo in white and green on a violet background",
+      "deliv": [
+            "Rebrand and logo",
+            "Colour and icon system",
+            "Stationery and uniforms",
+            "Spatial branding",
+            "Reception proposal",
+            "Social media"
+      ],
+      "ctaH2": "Does your brand have to explain more than one thing?",
+      "ctaP": "Tell us what your company does and we will bring it together in a single identity.",
+      "waCase": "Hi CAVA Estudio! I saw the Smile & Move case and I'd like to talk about my project 👋",
+      "logoAlt": "Smile & Move logo in violet, grey and green on a light background, with the line “Tu bienestar primero”",
+      "logoVioletaAlt": "Smile & Move logo in white and green on a violet background",
+      "paletaAlt": "The brand palette: Pantone 2725 C, Pantone 5507 C and Pantone Bright Green C next to the logo",
+      "iconosAlt": "Brand line icons on violet and green: a tooth, a hand holding a heart, a heart and a location pin",
+      "appsEyebrow": "Applications",
+      "appsH2": "The brand at every touchpoint.",
+      "appsP": "Stationery in violet, grey and green, uniforms for the clinical team, and the logo in relief on the reception desk.",
+      "appsAlts": [
+            "Smile & Move stationery: letterhead, envelopes, folder, notebook and cards in violet and white, with the logo",
+            "Two health professionals in violet and grey-green scrubs with the logo embroidered, over a background with the brand symbol",
+            "Smile & Move logo in relief on a wall: “Smile &” in grey, “mo” in violet and “ve” in green"
+      ],
+      "modeloAlt": "White 3D model of the reception room, with the logo in relief on the desk",
+      "renderAlt": "Final reception render: white desk with the logo in relief, grey sofa, off-white chairs and a wooden floor",
+      "recEyebrow": "Reception",
+      "recH2": "A space you already recognise.",
+      "recP": "The reception proposal brings together a desk with the logo in relief, a mirror wall, off-white chairs and a graphic piece of strokes for the waiting room. Colour, materials and graphics work together so the clinic feels like the brand.",
+      "recAlts": [
+            "Front view of the reception with a grey sofa, the desk with the logo and off-white chairs",
+            "High-angle view of the reception with the desk, the screen and the stroke artwork on the wall",
+            "Low-angle view of the reception with the desk, the treatment room sign and two chairs"
+      ],
+      "postsAlt": [
+            "Post for functional and recovery physiotherapy with the call “¡Agenda tu hora!” (book your appointment)",
+            "Vertical dentistry piece: “Cuidamos tu sonrisa con precisión y confianza” (we care for your smile with precision and confidence)"
+      ],
+      "feedEyebrow": "Social media",
+      "feedH2": "A carousel that explains the brand.",
+      "feedP": "Three linked pieces present the visual language, the identity on a violet background and the clinic’s profile with its highlights.",
+      "feedAlts": [
+            "“Lenguaje visual” (visual language) piece with the logo and a text about the spirit of the brand",
+            "Smile & Move logo in white on violet, with a 3D heart icon",
+            "Smile & Move Instagram profile on a phone, with the highlights Dentistry, Physiotherapy, Clients and Location"
+      ]
     },
     pt: {
-      "navHome": "INÍCIO",
-      "navSupport": "SUPORTE",
-      "navContact": "CONTATO",
       "footerTag": "Pensar / Dizer / Fazer.",
-      "navSystem": "SISTEMA",
-      "navSpace": "ESPAÇO",
-      "heroP": "Uma identidade renovada para construir uma experiência mais clara, coerente e reconhecível dentro e fora da clínica.",
-      "heroIndustry": "Smile & Move — Saúde / Clínica odontológica",
-      "heroTags": "Estratégia de marca · Rebranding · Identidade visual · Branding ambiental",
-      "projLabel": "O PROJETO",
-      "projH2": "De duas disciplinas a uma única experiência de marca.",
-      "projP": "A Smile & Move reúne odontologia e fisioterapia sob o mesmo teto. A CAVA desenvolveu um rebranding capaz de unificar as duas disciplinas em um sistema coerente, além de diretrizes para levar essa identidade ao espaço físico da clínica.",
-      "index": "ÍNDICE",
-      "chLabel": "DESAFIO",
-      "chH2": "Duas disciplinas. Uma só marca.",
-      "chP": "A Smile & Move reúne odontologia e fisioterapia: duas especialidades com necessidades, linguagens e associações distintas. O desafio era construir uma identidade capaz de integrar os dois mundos sem que um parecesse secundário em relação ao outro, e sólida o bastante para ser levada depois ao espaço físico da clínica.",
-      "chQ": "Como construir uma identidade capaz de representar saúde, movimento e sorriso dentro de um mesmo universo?",
-      "rbH2": "Encontrar uma linguagem comum.",
-      "rbP": "O rebranding buscou construir um território onde odontologia e fisioterapia pudessem conviver dentro de uma mesma expressão, sem se fragmentar em duas marcas.",
-      "sysLabel": "SISTEMA DE MARCA",
-      "sysH2": "Uma identidade capaz de se adaptar sem se fragmentar.",
-      "sysP": "Paleta, tipografia, iconografia e recursos gráficos organizados em um mesmo sistema, capaz de comunicar cada especialidade mantendo o reconhecimento.",
-      "iconLabel": "ICONOGRAFIA",
-      "spLabel": "MARCA NO ESPAÇO",
-      "spH2": "O branding não terminava em uma tela.",
-      "spP": "A CAVA desenvolveu diretrizes para levar o novo sistema ao espaço físico da clínica. A intenção não era encher o lugar de logotipos: era conseguir que marca, especialidades, arquitetura, sinalização e cor funcionassem sob uma mesma lógica.",
-      "flowRecognize": "RECONHECER",
-      "flowGuide": "ORIENTAR",
-      "flowIntegrate": "INTEGRAR",
-      "flowKeep": "MANTER CONSISTÊNCIA",
-      "spGoal": "O objetivo era que cada especialidade pudesse ter expressão própria sem perder a sensação de pertencer à Smile & Move.",
-      "recLabel": "RECEPÇÃO",
-      "recP": "O primeiro contato físico com a marca.",
-      "modelLabel": "MODELO 3D → RENDER FINAL",
-      "modelP": "Do modelo 3D ao render final: assim a proposta foi validada antes de ser construída.",
-      "resLabel": "RESULTADO",
-      "resH2": "Uma marca para duas especialidades e uma mesma experiência.",
-      "resP": "A Smile & Move mostra como o branding pode ajudar a organizar uma proposta mais complexa. A nova identidade permitiu construir uma linguagem comum para odontologia e fisioterapia, e estabelecer critérios para levá-la aos diferentes pontos de contato da clínica.",
-      "resTwo": "DUAS DISCIPLINAS",
-      "resIdentity": "UMA IDENTIDADE",
-      "resSystem": "UM SISTEMA",
-      "resSpace": "UM ESPAÇO",
-      "ctaH2": "Uma marca não precisa simplificar o que uma empresa faz. Ela precisa ajudar a entender.",
-      "ctaP": "Ajudamos empresas a transformar propostas complexas em sistemas de marca claros, coerentes e capazes de viver em diferentes pontos de contato.",
-      "ctaBtn": "Vamos falar da sua marca →",
-      "creditsLabel": "CRÉDITOS",
-      "ariaTheme": "Alterar tema",
+      "navServices": "SERVIÇOS",
+      "navWork": "PORTFÓLIO",
+      "navMethod": "MÉTODO",
+      "navAI": "IA APLICADA",
+      "navContact": "CONTATO",
+      "ariaTheme": "Alternar tema",
       "ariaMenu": "Abrir menu",
-      "altLogo": "Novo logotipo Smile & Move",
-      "altComp": "Composição — Smile & Move",
       "themeLight": "Claro",
       "themeDark": "Escuro",
       "ariaLang": "Idioma",
-      "docTitle": "Smile & Move — Rebranding e Branding Espacial | CAVA Estudio",
-      "docDesc": "Estudo de caso Smile & Move. Rebranding, identidade visual e diretrizes de aplicação espacial desenvolvidos pela CAVA Estudio para uma clínica odontológica.",
-      "waMessage": "Olá CAVA, vi o caso da Smile & Move e gostaria de conversar sobre a minha marca.",
-      "toc": [
-        {"label": "Desafio", "desc": "Duas disciplinas. Uma só marca."},
-        {"label": "Rebranding", "desc": "Um logotipo capaz de representar os dois mundos."},
-        {"label": "Sistema de marca", "desc": "Regras e recursos para se adaptar sem se fragmentar."},
-        {"label": "Marca no espaço", "desc": "Da tela à fachada, à recepção e à sinalização."},
-        {"label": "Resultado", "desc": "Duas disciplinas, uma identidade, um sistema, um espaço."}
+      "back": "← Portfólio",
+      "eyebrow": "Estudo de caso · Rebranding + Branding espacial",
+      "scroll": "Ver o processo ↓",
+      "procEyebrow": "Processo",
+      "delivered": "O que entregamos",
+      "ctaBtn": "Vamos conversar →",
+      "ctaMore": "Ver mais projetos",
+      "docTitle": "Smile & Move | Rebranding e branding espacial para uma clínica | CAVA Estudio",
+      "docDesc": "Como reunimos odontologia e fisioterapia em uma só marca: rebranding da Smile & Move, sistema de cor e ícones, papelaria, uniformes, proposta de recepção e redes sociais.",
+      "heroSub": "Odontologia e fisioterapia sob uma só marca. Seu bem-estar em primeiro lugar.",
+      "heroAlt": "Logotipo Smile & Move em branco sobre fundo violeta com a recepção da clínica ao fundo",
+      "meta": [
+            {
+                  "k": "Cliente",
+                  "v": "Smile & Move"
+            },
+            {
+                  "k": "Serviço",
+                  "v": "Rebranding + Branding espacial"
+            },
+            {
+                  "k": "Escopo",
+                  "v": "Identidade, sistema, espaço e redes"
+            },
+            {
+                  "k": "Ano",
+                  "v": "2026"
+            }
       ],
-      "sysLabels": ["Versões do logotipo", "Paleta cromática", "Sistema visual", "Aplicações"],
-      "iconLabels": ["Odontologia", "Fisioterapia", "Clientes", "Localização"],
-      "spaceLabels": ["Recepção", "Paredes", "Modelo 3D", "Render final"],
-      "credits": ["PROJETO", "INDÚSTRIA", "LOCALIZAÇÃO", "ANO", "CAVA"],
-      "industry": "Saúde / Clínica odontológica",
-      "cavaCredit": "Estratégia de marca · Rebranding · Identidade visual · Sistema de marca · Aplicações · Branding espacial · Diretrizes de implementação"
+      "procH2": "Duas disciplinas, uma só experiência.",
+      "steps": [
+            {
+                  "title": "Duas disciplinas, uma só marca",
+                  "text": "A Smile & Move reúne odontologia e fisioterapia sob o mesmo teto, em Rancagua. O rebranding buscou uma linguagem comum para ambas, sem que uma parecesse secundária: um logotipo em dois pesos, com o «&» como ponte e um traço final que desenha um sorriso em movimento. Embaixo, a promessa da marca: «Tu bienestar primero» (seu bem-estar em primeiro lugar)."
+            },
+            {
+                  "title": "Um sistema que se adapta sem se fragmentar",
+                  "text": "Três cores Pantone —violeta 2725 C, cinza 5507 C e verde Bright Green C— e um conjunto de ícones de linha para Odontologia, Fisioterapia, Clientes e Localização. Cada especialidade pode ter a sua própria voz sem deixar de pertencer à mesma marca."
+            },
+            {
+                  "title": "A marca entra na clínica",
+                  "text": "Levamos o sistema para o espaço físico, com cor, materialidade e gráfica integrados à recepção. Primeiro montamos um modelo 3D em branco para resolver a composição e depois o vestimos com a identidade no render final: assim a proposta foi validada antes de ser construída."
+            },
+            {
+                  "title": "Redes com a mesma voz",
+                  "text": "O perfil do Instagram seguiu a mesma lógica: destaques com os ícones do sistema, um carrossel que explica a linguagem visual e peças de serviço para odontologia e fisioterapia no mesmo estilo, para que cada publicação seja reconhecida como Smile & Move."
+            }
+      ],
+      "closeAlt": "Ilustração do papagaio mascote sobre um estádio desenhado, em verde",
+      "endAlt": "Logotipo Smile & Move em branco e verde sobre fundo violeta",
+      "deliv": [
+            "Rebranding e logotipo",
+            "Sistema de cor e ícones",
+            "Papelaria e uniformes",
+            "Branding espacial",
+            "Proposta de recepção",
+            "Redes sociais"
+      ],
+      "ctaH2": "A sua marca precisa explicar mais de uma coisa?",
+      "ctaP": "Conte o que a sua empresa faz e reunimos tudo em uma só identidade.",
+      "waCase": "Olá CAVA Estudio! Vi o caso da Smile & Move e quero conversar sobre o meu projeto 👋",
+      "logoAlt": "Logotipo Smile & Move em violeta, cinza e verde sobre fundo claro, com a frase «Tu bienestar primero»",
+      "logoVioletaAlt": "Versão do logotipo Smile & Move em branco e verde sobre fundo violeta",
+      "paletaAlt": "Paleta da marca: Pantone 2725 C, Pantone 5507 C e Pantone Bright Green C ao lado do logotipo",
+      "iconosAlt": "Ícones de linha da marca sobre violeta e verde: um dente, uma mão com um coração, um coração e um marcador de localização",
+      "appsEyebrow": "Aplicações",
+      "appsH2": "A marca em cada ponto de contato.",
+      "appsP": "Papelaria em violeta, cinza e verde, uniformes para a equipe clínica e o logotipo em volume sobre o balcão da recepção.",
+      "appsAlts": [
+            "Papelaria da Smile & Move: papel timbrado, envelopes, pasta, caderno e cartões em violeta e branco, com o logotipo",
+            "Dois profissionais de saúde com uniformes violeta e cinza esverdeado com o logotipo bordado, sobre um fundo com o símbolo da marca",
+            "Logotipo Smile & Move em volume sobre uma parede: «Smile &» em cinza, «mo» em violeta e «ve» em verde"
+      ],
+      "modeloAlt": "Modelo 3D em branco da sala de recepção, com o logotipo em volume no balcão",
+      "renderAlt": "Render final da recepção: balcão branco com o logotipo em volume, sofá cinza, cadeiras off-white e piso de madeira",
+      "recEyebrow": "Recepção",
+      "recH2": "Um espaço que já se reconhece.",
+      "recP": "A proposta para a recepção reúne um balcão com o logotipo em volume, uma parede de espelhos, cadeiras em tom off-white e uma peça gráfica de traços para a sala de espera. Cor, materialidade e gráfica trabalham juntas para que a clínica se pareça com a marca.",
+      "recAlts": [
+            "Vista frontal da recepção com sofá cinza, balcão com o logotipo e cadeiras off-white",
+            "Vista de cima da recepção com o balcão, a tela e o quadro de traços na parede",
+            "Vista de baixo da recepção com o balcão, a placa do box de atendimento e duas cadeiras"
+      ],
+      "postsAlt": [
+            "Publicação de Fisioterapia funcional e recuperativa com o chamado «¡Agenda tu hora!» (agende seu horário)",
+            "Peça vertical de Odontologia: «Cuidamos tu sonrisa con precisión y confianza» (cuidamos do seu sorriso com precisão e confiança)"
+      ],
+      "feedEyebrow": "Redes",
+      "feedH2": "Um carrossel que explica a marca.",
+      "feedP": "Três peças encadeadas apresentam a linguagem visual, a identidade sobre fundo violeta e o perfil da clínica com seus destaques.",
+      "feedAlts": [
+            "Peça «Lenguaje visual» (linguagem visual) com o logotipo e um texto sobre o espírito da marca",
+            "Logotipo Smile & Move em branco sobre violeta, com um ícone 3D de coração",
+            "Perfil do Instagram da Smile & Move em um celular, com os destaques Odontologia, Fisioterapia, Clientes e Localização"
+      ]
     }
   };
-  _els = {};
-
-  // Confirm before publishing: exact city and project year. Both are
-  // defined once here and bound via {{ }} everywhere they appear, so
-  // filling them in is a one-line edit.
-  _location = 'Rancagua, Chile';
-  _projectYear = '2026';
-
-  // Central asset registry: every image/video this case study needs, keyed
-  // by name. All empty until Smile & Move material is delivered — fill in
-  // a value here to swap a placeholder for the real asset everywhere it's used.
-  _assets = {
-    newLogo: 'assets/sm-logo.jpg',
-    skitVideo: 'assets/sm-skit.mp4',
-    system1: 'assets/sm-logo-version.jpg', system2: 'assets/sm-paleta.jpg', system3: 'assets/sm-hero.jpg', system6: 'assets/sm-aplicaciones.jpg',
-    iconTooth: 'assets/sm-icon-tooth.jpg', iconHeart: 'assets/sm-icon-heart.jpg', iconHand: 'assets/sm-icon-hand.jpg', iconPin: 'assets/sm-icon-pin.jpg',
-    transicionBg: 'assets/sm-composicion.jpg',
-    reception: 'assets/sm-reception.jpg',
-    detail3: 'assets/sm-detail-muros.jpg',
-    spaceLineamiento: 'assets/sm-modelo3d.jpg', spaceImplementacion: 'assets/sm-render-final.jpg'
-  };
-
-  reveal(key) {
-    const v = this.state.visible[key];
-    return v ? 'opacity:1;transform:translateY(0px);' : 'opacity:0;transform:translateY(16px);';
-  }
-
-  revealCls(key) {
-    return this.state.visible[key] ? 'in' : '';
-  }
 
   mkRef(key) {
     if (!this['_ref_' + key]) this['_ref_' + key] = (el) => { this._els[key] = el; };
     return this['_ref_' + key];
   }
-
-  scrollToKey(key) {
-    const el = this._els[key];
-    if (!el) return;
-    const top = el.getBoundingClientRect().top + window.scrollY - 12;
-    window.scrollTo({ top, behavior: 'smooth' });
-  }
-
-  _observeLazyVideo(el) {
-    if (!this._ioVideo) {
-      this._ioVideo = new IntersectionObserver((entries) => {
-        entries.forEach((e) => {
-          const v = e.target;
-          if (!e.isIntersecting) return;
-          const src = v.dataset.lazySrc;
-          if (src && v.getAttribute('src') !== src) v.src = src;
-          if (v.paused) v.play().catch(() => {});
-        });
-      }, { rootMargin: '200px' });
-    }
-    this._ioVideo.observe(el);
-  }
-
-  componentDidMount() {
-    this._applyLang();
-    this._ioReveal = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) this.setState((s) => ({ visible: { ...s.visible, [e.target.dataset.key]: true } }));
-      });
-    }, { threshold: 0.15 });
-    Object.keys(this._els).forEach((k) => { if (this._els[k]) this._ioReveal.observe(this._els[k]); });
-    Object.keys(this._els).forEach((k) => {
-      const el = this._els[k];
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight && r.bottom > 0) this.setState((s) => ({ visible: { ...s.visible, [k]: true } }));
-    });
-
-    [0, 300, 1000].forEach((ms) => setTimeout(() => this._fixImageSlotAlt(), ms));
-  }
-
-  _fixImageSlotAlt() {
-    document.querySelectorAll('image-slot[placeholder]').forEach((slot) => {
-      const img = slot.shadowRoot && slot.shadowRoot.querySelector('.frame img');
-      const label = slot.getAttribute('placeholder');
-      if (img && label && img.alt !== label) img.alt = label;
-    });
-  }
-
-  componentWillUnmount() {
-    if (this._ioReveal) this._ioReveal.disconnect();
-    if (this._ioVideo) this._ioVideo.disconnect();
-  }
+  cls(key) { return this.state.visible[key] ? 'in' : ''; }
 
   _applyLang() {
     const l = this.state.lang;
@@ -724,16 +809,34 @@ class Component extends DCLogic {
     CAVA_I18N.applyMeta(this._i18n[l] || this._i18n.es, l);
   }
 
+  componentDidMount() {
+    this._applyLang();
+    const show = (k) => { if (this.state.visible[k]) return; this.setState((s) => ({ visible: { ...s.visible, [k]: true } })); };
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) show(e.target.dataset.key); });
+    }, { threshold: 0.1 });
+    Object.keys(this._els).forEach((k) => {
+      const el = this._els[k];
+      if (!el) return;
+      this._io.observe(el);
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(k);
+    });
+  }
+
   componentDidUpdate() {
     // The <helmet> block re-asserts its Spanish <title>/description on every render.
     this._applyLang();
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
   }
 
   renderVals() {
     const lang = this.state.lang;
     const t = this._i18n[lang] || this._i18n.es;
     const dark = this.state.theme === 'dark';
-    const a = this._assets;
     return {
       t,
       ...CAVA_I18N.vals(this, lang),
@@ -744,92 +847,23 @@ class Component extends DCLogic {
         try { localStorage.setItem('cava-theme', next); window.__cavaApplyTheme(next); } catch (e) {}
         return { theme: next };
       }),
-      currentYear: new Date().getFullYear(),
       mobileMenuOpen: this.state.mobileMenuOpen,
       mobileMenuIcon: this.state.mobileMenuOpen ? '✕' : '☰',
       toggleMobileMenu: () => this.setState((s) => ({ mobileMenuOpen: !s.mobileMenuOpen })),
-      navToSection: (e) => { e.preventDefault(); const key = e.currentTarget.dataset.key; this.setState({ mobileMenuOpen: false }); this.scrollToKey(key); },
-      navToRebranding: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.scrollToKey('rebranding'); },
-      navToSistema: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.scrollToKey('sistemaVisual'); },
-      navToEspacio: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.scrollToKey('brandingEspacial'); },
-      navToContacto: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.scrollToKey('contacto'); },
-      location: this._location,
-      projectYear: this._projectYear,
-      waMessageSmileMove: encodeURIComponent(t.waMessage),
-      assets: a,
-      revealHero: this.reveal('hero'),
-      revealSkit: this.reveal('skit'),
-      revealIndice: this.reveal('indice'),
-      revealDesafio: this.reveal('desafio'),
-      revealRebranding: this.reveal('rebranding'),
-      revealSistemaVisual: this.reveal('sistemaVisual'),
-      revealBrandingEspacial: this.reveal('brandingEspacial'),
-      revealEspacioTexto: this.reveal('espacioTexto'),
-      revealEspacioImagenes: this.reveal('espacioImagenes'),
-      revealResultado: this.reveal('resultado'),
-      revealContacto: this.reveal('contacto'),
-      revealCreditos: this.reveal('creditos'),
-      revealClsHero: this.revealCls('hero'),
-      revealClsSkit: this.revealCls('skit'),
-      revealClsIndice: this.revealCls('indice'),
-      revealClsDesafio: this.revealCls('desafio'),
-      revealClsRebranding: this.revealCls('rebranding'),
-      revealClsSistemaVisual: this.revealCls('sistemaVisual'),
-      revealClsBrandingEspacial: this.revealCls('brandingEspacial'),
-      revealClsEspacioTexto: this.revealCls('espacioTexto'),
-      revealClsEspacioImagenes: this.revealCls('espacioImagenes'),
-      revealClsResultado: this.revealCls('resultado'),
-      revealClsContacto: this.revealCls('contacto'),
-      revealClsCreditos: this.revealCls('creditos'),
-      refHero: this.mkRef('hero'),
-      refSkit: this.mkRef('skit'),
-      skitVideoRef: (el) => { if (el && a.skitVideo && el.getAttribute('src') !== a.skitVideo) { el.src = a.skitVideo; el.play().catch(() => {}); } },
-      refIndice: this.mkRef('indice'),
-      refDesafio: this.mkRef('desafio'),
-      refRebranding: this.mkRef('rebranding'),
-      refSistemaVisual: this.mkRef('sistemaVisual'),
-      refBrandingEspacial: this.mkRef('brandingEspacial'),
-      refEspacioTexto: this.mkRef('espacioTexto'),
-      refEspacioImagenes: this.mkRef('espacioImagenes'),
-      refResultado: this.mkRef('resultado'),
-      refContacto: this.mkRef('contacto'),
-      refCreditos: this.mkRef('creditos'),
-      tocItems: [
-        { key: 'desafio', href: '#desafio' },
-        { key: 'rebranding', href: '#rebranding' },
-        { key: 'sistemaVisual', href: '#sistema' },
-        { key: 'brandingEspacial', href: '#espacio' },
-        { key: 'resultado', href: '#resultado' }
-      ].map((x, i) => ({ n: String(i + 1).padStart(2, '0'), ...x, ...t.toc[i] })),
-      systemAssets: [
-        { id: 'sm-sys-1', img: a.system1 },
-        { id: 'sm-sys-2', img: a.system2 },
-        { id: 'sm-sys-3', img: a.system3 },
-        { id: 'sm-sys-6', img: a.system6 }
-      ].map((x, i) => ({ ...x, label: t.sysLabels[i] })),
-      icons: [
-        { id: 'sm-icon-1', img: a.iconTooth },
-        { id: 'sm-icon-2', img: a.iconHeart },
-        { id: 'sm-icon-3', img: a.iconHand },
-        { id: 'sm-icon-4', img: a.iconPin }
-      ].map((x, i) => ({ ...x, label: t.iconLabels[i] })),
-      espacioImages: [
-        { id: 'sm-reception', img: a.reception },
-        { id: 'sm-detail-muros', img: a.detail3 },
-        { id: 'sm-lineamiento', img: a.spaceLineamiento },
-        { id: 'sm-implementacion', img: a.spaceImplementacion }
-      ].map((x, i) => ({ ...x, label: t.spaceLabels[i] })),
-      credits: [
-        { value: 'Smile & Move' },
-        { value: t.industry },
-        { value: this._location },
-        { value: this._projectYear },
-        { value: t.cavaCredit }
-      ].map((x, i) => ({ label: t.credits[i], ...x }))
+      currentYear: new Date().getFullYear(),
+      waLink: 'https://wa.me/56954621640?text=' + encodeURIComponent(t.waCase),
+      meta: t.meta,
+      st1: t.steps[0], st2: t.steps[1], st3: t.steps[2], st4: t.steps[3],
+      aa: Object.fromEntries(t.appsAlts.map((x, i) => ['a' + i, x])),
+      ra: Object.fromEntries(t.recAlts.map((x, i) => ['r' + i, x])),
+      pa: Object.fromEntries(t.postsAlt.map((x, i) => ['p' + i, x])),
+      fa: Object.fromEntries(t.feedAlts.map((x, i) => ['f' + i, x])),
+      deliv: t.deliv.map((text) => ({ text })),
+      refProc: this.mkRef('proc'), refS1: this.mkRef('s1'), refS2: this.mkRef('s2'), refS3: this.mkRef('s3'), refS4: this.mkRef('s4'), refApps: this.mkRef('apps'), refRec: this.mkRef('rec'), refFeed: this.mkRef('feed'), refEnd: this.mkRef('end'),
+      clsProc: this.cls('proc'), clsS1: this.cls('s1'), clsS2: this.cls('s2'), clsS3: this.cls('s3'), clsS4: this.cls('s4'), clsApps: this.cls('apps'), clsRec: this.cls('rec'), clsFeed: this.cls('feed'), clsEnd: this.cls('end')
     };
   }
 }
-
 </script>
 </body>
 </html>
