@@ -90,6 +90,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20vivOzen.dc.html",
+      "destination": "/vivozen",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -215,6 +220,10 @@
     {
       "source": "/dekulto",
       "destination": "/CAVA%20DeKulto.dc.html"
+    },
+    {
+      "source": "/vivozen",
+      "destination": "/CAVA%20vivOzen.dc.html"
     },
     {
       "source": "/contacto",
