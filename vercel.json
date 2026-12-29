@@ -95,6 +95,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20Casa%20Bambu.dc.html",
+      "destination": "/casa-bambu",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -224,6 +229,10 @@
     {
       "source": "/vivozen",
       "destination": "/CAVA%20vivOzen.dc.html"
+    },
+    {
+      "source": "/casa-bambu",
+      "destination": "/CAVA%20Casa%20Bambu.dc.html"
     },
     {
       "source": "/contacto",
