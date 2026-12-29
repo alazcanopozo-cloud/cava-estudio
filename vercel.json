@@ -100,6 +100,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20Thiefs%20Film.dc.html",
+      "destination": "/thiefs-film",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -233,6 +238,10 @@
     {
       "source": "/casa-bambu",
       "destination": "/CAVA%20Casa%20Bambu.dc.html"
+    },
+    {
+      "source": "/thiefs-film",
+      "destination": "/CAVA%20Thiefs%20Film.dc.html"
     },
     {
       "source": "/contacto",
