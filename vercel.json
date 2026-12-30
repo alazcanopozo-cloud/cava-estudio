@@ -110,6 +110,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20Tazza%20Mia.dc.html",
+      "destination": "/tazza-mia",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -251,6 +256,10 @@
     {
       "source": "/saaachei",
       "destination": "/CAVA%20Saaachei.dc.html"
+    },
+    {
+      "source": "/tazza-mia",
+      "destination": "/CAVA%20Tazza%20Mia.dc.html"
     },
     {
       "source": "/contacto",
