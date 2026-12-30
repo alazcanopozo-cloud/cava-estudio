@@ -105,6 +105,11 @@
       "permanent": true
     },
     {
+      "source": "/CAVA%20Saaachei.dc.html",
+      "destination": "/saaachei",
+      "permanent": true
+    },
+    {
       "source": "/CAVA%20Contacto.dc.html",
       "destination": "/contacto",
       "permanent": true
@@ -242,6 +247,10 @@
     {
       "source": "/thiefs-film",
       "destination": "/CAVA%20Thiefs%20Film.dc.html"
+    },
+    {
+      "source": "/saaachei",
+      "destination": "/CAVA%20Saaachei.dc.html"
     },
     {
       "source": "/contacto",
